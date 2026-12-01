@@ -1,0 +1,873 @@
+{
+  "topics": [
+    {
+      "id": "fed-rate-path-nov29",
+      "topic": "Fed货币政策与利率路径",
+      "topic_tag": "fed",
+      "title": "强数据固化12月加息，9家机构点阵聚焦25bp节奏",
+      "summary": "9家卖方一致预期Fed 12月与明年1月各加25bp至4.25-4.50%，2027年按兵不动。核心分歧在2027年核心PCE回落幅度(2.0-2.7%)及AI/股市财富效应减弱是否拖累增长。Barclays、Nomura强调Q3 GDP上修至4%+、10月核心PCE 3.3%让Fed无退路；市场定价Fed最终路径偏鸽，长端收益率仅小幅下行。",
+      "bullets": [
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "美国增长通胀双强，Fed put行权价很低",
+          "details": "Barclays Global Eco: 美国增长与通胀双强，Fed put行权价很低，维持12月和1月各加25bps。Q3 GDP上修0.9pp至环比年化4.3%(一致预期3.5%)，消费4.2%、商业固定投资16.1%，私人国内最终购买5.8%为2021年初以来最快；10月核心PCE yoy 3.3%、3mo年化3.6%，未满足Warsh杰克逊霍尔'明确且足够快'的降息基准。2026年Q4/Q4 GDP预测上调0.2pp至2.7%，核心PCE今明两年3.3%/2.6%不变。",
+          "important": true
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "12月加息不可避免，预计12月和明年3月各加25bp",
+          "details": "Nomura: 强数据让Fed维持鹰派、避险持续。11月消费者信心'就业充裕'比例大升，Q3实际GDP上修至4%以上，10月核心PCE yoy 3.3%(预期3.2%，9月3.1%)，除非12/4非农远低于预期，12月加息不可避免，并可能上调点阵图、暗示1月再加。Nomura预计Fed 12月和明年3月各加一次。仅靠两次加息压住通胀需要美股继续下跌，长端UST将向联邦基金利率靠拢，类似1997-1998年和1999-2000年周期后段的牛平。",
+          "important": false
+        },
+        {
+          "actor": "UBS/Citi/Jefferies/BofA/GS",
+          "actor_type": "Analyst",
+          "text": "主流路径：12月+1月各25bp，2027年核心PCE回落至2.5%附近",
+          "details": "UBS: 核心PCE回落至2.5%附近才可能再加。Citi: 12月加25bp不看非农；1月或3月再加看就业，2027年降息；维持SFRH7 put spread。BofA: 信用股下跌可提前结束加息；3/18或4/28最早交易见顶，触发线IG CDX超80bp、SPX低于6845。Jefferies: 12月、1月各加25bp，3月第三次加息可能高于只加一次，预测表Fed funds 1Q27升至4.38%。MS: 市场定价相对Fed最终路径过鸽，金融条件已近2022年底，市场替Fed完成紧缩。",
+          "important": false
+        },
+        {
+          "actor": "Goolsbee",
+          "actor_type": "Central-Bank",
+          "text": "AI融资网络不透明本身就不是好信号",
+          "details": "Goolsbee称AI融资网络不透明，会计常识是好消息不会藏着，不透明本身就不是好信号。",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "小型金融冲击或促Fed转鸽",
+          "details": "Nomura Macro Strategy: Fed正接近暂停加息，市场加息预期仍有下行空间；小型金融冲击可能促成Fed转鸽。参议院听证12/3，国会反对政府介入科技公司。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Barclays",
+        "Nomura",
+        "UBS",
+        "Citi",
+        "BofA",
+        "Jefferies",
+        "GS",
+        "MS",
+        "JPM"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "us-equity-strategy-nov29",
+      "topic": "美国股指策略",
+      "topic_tag": "earnings",
+      "title": "SPX目标6910-9000大分化，GS看8700上行25.9%",
+      "summary": "9家机构17份周报对SPX分歧扩大：Jef 26年底6910(下调)、Jef 27年底9000；GS 12M 8700(+25.9%)、2027升至8700；UBS 8000。多家认为SPX自10月高点回撤8%不足以让Fed停加息，去杠杆近尾声但2027回报不及今年。情绪-1.6、VIX 36接近2018年12月低点。板块偏好偏工业/医疗/超大云，对AI capex放缓中的受益者。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "SPX 2027年升至8700，去杠杆近尾声",
+          "details": "GS Portfolio Strategy: SPX 2027年升至8700，较现价上行25.9%，回报转正但趋势仍在，2027回报不及今年；SPX跌破7000，但11个板块中7个仍为正。盈利：2027年EPS增速放缓至18%，基准远期PE 18x，高利率和AI不确定性压制估值。FICC & Equities (Pasquariello)：明年SPX EPS增速18% YoY，AI是火箭燃料，每$50B AI capex约对应EPS 1pp。",
+          "important": true
+        },
+        {
+          "actor": "MS",
+          "actor_type": "Analyst",
+          "text": "情绪-1.6，VIX 36与2018年12月低点相当",
+          "details": "MS US Equity Strategy: 战术上4月以来最多，趁弱刻风险，情绪-1.6、VIX 36与2018年12月低点相当。股价隐含2027年EPS约-6%，MS预测+14%，远期PE 16.4x，低于19.0-19.6x公允区间。VIX 36、HF净杠杆41%，出清程度同2018年12月，2018年12月净杠杆为42%。单单AI capex放缓不会打断扩张，已充分计价。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "条件触发：软着陆则SPX低于7000可买",
+          "details": "BofA Global Investment Strategy: 条件触发：软着陆则SPX低于7000可买，先保本。净68%股指卖出，Breadth Rule或数日内触发。一致预期2027年EPS增长超15%过高，软着陆需EPS增10%以上，$387×18x为6969。价格已投降但仓位降幅不足，未给买入信号，4周创纪录流入$310B，FMS现金3.6%卖出信号。家庭财富和AI capex双驱动减弱，或转衰退循环。超大云2027年FCF -$283B，capex $1300B。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "抛售是买入机会，SPX 2026年8000、2027年9000",
+          "details": "Jefferies US Equity Strategy: 抛售是买入机会，SPX 2026年8000、2027年9000；VIX达40后3个月SPX、QQQ正收益概率超90%。SPX EPS 2026年$373、2027年$450(+20.8%)。板块：下沉市值、坚守质量、偏好周期、超配医疗，小盘YTD领先R1000 316bp，估值和防御因子有效。",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "预期11/30当周股市走弱，2027年Q1持平后上涨",
+          "details": "Nomura Macro Strategy: 预期11/30当周股市走弱，2027年Q1持平后上涨。政府介入好消退，信用担忧升级、数据推高加息预期。消费尚不能和科技并列成为复苏双引擎，美国工资增长放缓。9月TIC外资买美股$67.1B，11/16-20基金买$2.1B，前一周大规模逢低买入$7.4B。Fed不放弃加息则科技融资担忧再起，科技CDS续阔；政府介入后科技股急涨但CDS几乎未改善。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "SPX自10月高点回撤8%，不足以让Fed停加息",
+          "details": "JPM US Economics: SPX自10月高点回撤8%，不足以让Fed停加息；通胀高于目标更紧迫，但盯AI投资。3Q利润年化增19%，预期2027向非科技扩散；风险是估值下降冲击盈利和融资。hyperscaler信用利差升至年内高点，资产价格、盈利与信贷负向循环是最清晰风险。本周关注耐用品、核心PCE和Williams讲话。FICC & Equities (Pasquariello)：战术上逢低买入、逢高卖出延续原计划，未给点位止损。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "image_indexes": [
+        4
+      ],
+      "importance": 3,
+      "sources": [
+        "GS",
+        "MS",
+        "BofA",
+        "Jefferies",
+        "Nomura",
+        "JPM",
+        "UBS",
+        "Citi",
+        "Barclays"
+      ],
+      "date": "2026-11-30",
+      "image_urls": [
+        "/uploads/2026-11-30/d977cf9485f7.jpg"
+      ]
+    },
+    {
+      "id": "us-bonds-rates-nov29",
+      "topic": "美债与利率",
+      "topic_tag": "rates",
+      "title": "10y年底预测5.0-5.05%，长端跟随短端下行",
+      "summary": "美债周报：UBS/Citi/Nomura/Jefferies预期10y年底5.0-5.05%，GS看12个月下降-27bp至4.6%。曲线牛平，UST 11/16当周牛陡、11/23当周牛平。资金面：预期RMP以$10B/月恢复，报税季前升至$20B后停，TGA 11/30见顶约$1033B。9月外资长期UST持仓增$156B。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "10y现4.9%，预期12个月降至4.6%",
+          "details": "GS Portfolio Strategy: 10y现4.9%，预期12个月降至4.6%。GS表列12个月变动-27bp。FICC & Equities (Pasquariello)：做多5年期美债，UST是风险资产好搭档；此轮是对共识仓位的压力，不是对美国资产的公投。",
+          "important": true
+        },
+        {
+          "actor": "UBS/Citi/Nomura/Jefferies",
+          "actor_type": "Analyst",
+          "text": "10y年底一致看5.0-5.05%",
+          "details": "UBS 10y年底5.05；GS 12M 4.6↓0.1；Citi 5.0；Nomura 5.0；JPM 5.05；Jefferies 5.5。Citi US Economics: 股市与UST收益率同步下行，Fed边际鹰派终将限用加息幅度；股债同步下行格局约束Fed。Jefferies Global Equity Strategy: AI risk-off中长端无更多避险买盘；10Y 4Q26 5.5%。Nomura NA Economics: 10y 2026年末5.05%、2027年末升至5.20%，风险：Fed信誉受损、地缘升级恶化财政。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "油价小幅回落，长端收益率仅小幅下行",
+          "details": "Barclays Global Synthesis: 油价小幅回落，长端收益率仅小幅下行。风险资产大跌，GT30仅较近期高点低25bp。油价仍在$90/bbl上方区间震荡。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "曲线预期belly跑赢，2s5s走平、5s30s陡化",
+          "details": "Citi US Rates Strategy: 预期belly跑赢，2s5s走平、5s30s陡化；维持bull flattener。前端绑定派Fed，belly对risk-off更敏感。10y年底5.00%，久期仅倾向中性；维持多30y BE。资管TY净多占OI 50.9%为2007年来最高；重申卖CMS straddle，曲线vol隐含/实现比100%-150%，风险溢价高。",
+          "important": false
+        },
+        {
+          "actor": "MS",
+          "actor_type": "Analyst",
+          "text": "UST曲线11/16当周牛陡、11/23当周牛平",
+          "details": "MS US Equity Strategy: 曲线走平、信用利差走阔，显示金融条件已收紧。UST曲线11/16当周牛陡、11/23当周牛平。两周美国30y swap spread均走弱。",
+          "important": false
+        },
+        {
+          "actor": "资金面",
+          "actor_type": "Analyst",
+          "text": "9月外资买美国债券$123.3B，日本卖出$12.9B",
+          "details": "UBS: 预期RMP以$10B/月恢复，报税季前升至$20B后停，2027年末准备金仍近$3000B，TGA约$950B。Citi: 月末SOFR或再高于IORB约5bp，年底资金面获支撑，TGA或超$1000B，准备金走低叠加coupon结算。Barclays: 下周初SOFR或破区间上限；预期12月中旬RMP以$10B/月重启，TGA 11/30见顶$1033B，准备金降至约$2850B。Citi: 9月外资长期UST持仓增$156B，预期外资需求保持强劲，实际收益率处于吸引水平。BofA: 债券基金流出$7.4B为2025年4月以来首次最大。JPM: 9月TIC长期资本净流入$155.3B(前值$285B)，外资购买美国长期证券$186.7B；12月bill净供给约-$138B，1月中旬起转为净增；12月3日公布3年$58B、10年$39B、30年$22B招标，拍卖日分别为12月7、8、10日。Nomura: 9月外资买美国债券$123.3B，日本卖出$12.9B，8月为$153.8B，Q3月均$104.3B。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT",
+        "IEF"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "GS",
+        "UBS",
+        "Citi",
+        "Nomura",
+        "Jefferies",
+        "Barclays",
+        "MS",
+        "JPM",
+        "BofA"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "us-economy-nov29",
+      "topic": "美国经济数据",
+      "topic_tag": "macro-other",
+      "title": "Q3 GDP上修至4%+，10月核心PCE 3.3%最高",
+      "summary": "共同判断Q3增长很强、核心通胀仍3%以上，12月加息基本确定。核心分歧在12月后还加几次(0-2次)、2027年核心PCE回落幅度(2.0-2.7%)、AI投资和股市财富效应减弱是否拖累增长。11月非农预期85-100K、失业率4.1%。10月零售控制组平减指数0.4%为9月两倍。",
+      "bullets": [
+        {
+          "actor": "UBS/JPM/Barclays",
+          "actor_type": "Analyst",
+          "text": "Q3 GDP预测上修至4.0-4.3%",
+          "details": "UBS: Q3 GDP预测上修至4.0%，Q4 1.6%；2027年增速放缓。Citi: Q3 GDP上修至4.3%，增长高度依赖AI投资。Barclays: Q3 GDP预测上修至4.2%，Q4 tracking 2.1%，有上行风险。JPM: 3Q GDP上修至4.3%，4Q预测2.0%。GS Macro: GDP 2026年2.4%、2027年2.5%，物价下行风险是权益财富效应反转。Jefferies: GDP 2026年2.6%、2027年2.4%。MS: 增长放缓但继续扩张，回调不预示衰退，2027年进口设备抵扣更大，2028年净贡献放缓有限。Nomura: Q4 tracking由3.2%下调至2.6%，AI投资和股市财富效应两个支撑开始减弱。",
+          "important": true
+        },
+        {
+          "actor": "通胀数据",
+          "actor_type": "Analyst",
+          "text": "10月核心PCE yoy 3.3%为2023年末以来最高",
+          "details": "UBS: 核心PCE 11月再升至3.30%；2026年3.2%、2027年2.5%，晚春夏税效应消退，能源基数抬高后才明显回落。Citi: 核心PCE 2026年3.2%、2027年2.4%，近几月偏强，1-2月残季节性和运输成本才向商品传导。Citi US Rates: shelter回升值得Fed警惕，加息近期仍在桌上，大城市房租在高利率下依然偏热。Barclays: core PCE 2026Q4 3.3%、2027Q4 2.6%、2028Q4 2.2%，10月零售控制组平减指数0.4%为9月两倍。JPM: 10月core PCE同比3.3%为2023年末以来最高，core PCE 4Q26 3.4% saar，2027年末2.7%。Jefferies: 11月headline CPI约-0.15%，明年4-5月headline低于2%，季调能源商品环比跌超10%，拖累35-40bp。MS: 通胀前景取决于生产率，生产率上行则回落两2%。Nomura: 上调2027年末核心PCE至2.7%(原2.3%)，AI芯片紧张、燃动成本、工资去通胀停滞。",
+          "important": false
+        },
+        {
+          "actor": "就业数据",
+          "actor_type": "Analyst",
+          "text": "11月非农预期85-100K、失业率4.1%",
+          "details": "UBS: 失业率2026Q4 4.1%、2027Q4 4.3%，非农月均51K(2027)，生产率提升将逐步抑制招聘和工资压力。Citi: 11月非农100K、失业率4.1%，2027年初或降至3.9%-4.0%，劳动力差值由4.8升至12.4，续请处于高位。Citi US Rates: 近两周就业数据一致偏鸽，短期难见周期拐点，NFP 165K、失业率小幅下行。BofA Flow Show: 衰退信号：初请超250K且IG利差超100bp。Barclays: 非农月均2026Q4 88K、2027H2 25K、2028E 0K，初请与信用差是最佳衰退信号。JPM: 预期11月非农100K、失业率4.1%；10月165K，6个月均值82K更近趋势。Jefferies: NFP 2027年均-14K、1Q27 -63K；2027年底失业率4.1%，季调4Q26 22K，就业增长近停滞。MS: 裁员迹象有限，衰退需Fed更紧缩，认为Fed无此意愿。Nomura: 11月非农85K、失业率4.1%，2027年末降至3.9%，劳动力差值12.4为2025年5月以来最高。",
+          "important": false
+        },
+        {
+          "actor": "其他政策议题",
+          "actor_type": "Analyst",
+          "text": "Section 301覆盖14个经济体，有效关税率回到约10%",
+          "details": "UBS: 12/11拨款到期，基准短期CR，但有全面停摆风险，12项拨款法案无一完成。Citi: 特习深圳会晤新承诺少；Warsh工作组或改革点阵图，稀土出口仍比解放日前低18%。JPM: Section 301覆盖14个经济体，有效关税率回到约10%，税率大体与IEEPA相当，听证会1月25日。MS Global Equity Strategy: 美国迟早实行正式金融抑制，净利息与福利支出占联邦收入98.4%。Nomura: 301关税复制IEEPA，未见升级；有效税率8%-9%，除越南、印度、新加坡外税率持平或略低。Barclays: USTR依301条款拟对14个贸易伙伴加征关税，中国大部分商品最高20%、谈判破裂或升至40%；美国占中国出口份额已从2018年19%降至约10%。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "UBS",
+        "Citi",
+        "BofA",
+        "Barclays",
+        "JPM",
+        "GS",
+        "Jefferies",
+        "MS",
+        "Nomura"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "ai-capex-credit-nov29",
+      "topic": "AI融资与信用传导",
+      "topic_tag": "ai",
+      "title": "AI capex见顶与信用传导成2027主要断层",
+      "summary": "多家卖方聚焦AI叙事风险：GS称市场按AI capex见顶交易，2027主要断层在此；JPM称hyperscaler信用利差升至年内高点，资产价格、盈利与信贷负向循环最清晰；MS认为单AI capex放缓不会打断扩张。Jefferies重点监测AI相关信用利差(CRWV债收益率约17%)。Nomura警告小型金融冲击可能促Fed转鸽。配合SALP基金费后亏65%和Anthropic 2027 run rate $1tn预测。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "市场按AI capex见顶交易，2027主要断层在此",
+          "details": "GS Portfolio Strategy: 市场按AI capex见顶交易，2027年主要断层在此。AI进入新阶段，capex放缓削弱基建盈利提振，2028年盈利不确定性是主要下行风险。融资成本上升暴露capex损害ROIC，ROIC已下修。Credit Strategy: 多超大云和数据中心，空neocloud，维持空BDC，IG全收益率近6%，年末发行放缓改善技术面。FICC & Equities: AI复合体CDS走阔，建议股票操作者做信用对冲，市场走强带来更多供给，供给似无尽头。",
+          "important": true
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "hyperscaler信用利差升至年内高点",
+          "details": "JPM US Economics: hyperscaler信用利差升至年内高点，资产价格、盈利与信贷负向循环是最清晰风险。BofA Global Investment Strategy: 家庭财富和AI capex双驱动减弱，或转衰退循环。超大云2027年FCF -$283B，capex $1300B。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "SOX纳指高点跌40%、15%，AI信用利差是关键",
+          "details": "Jefferies Greed & Fear: SOX和纳指已较高点跌40%、15%，跌势加剧时宏观交易应押注紧缩转宽松，AI相关信用利差是关键监测指标，CRWV债收益率约17%。GREED and fear / EM Quant: 市场按AI capex见顶交易，2027主要断层在此，数据中心投资约占SPX 2027年收入5%。",
+          "important": false
+        },
+        {
+          "actor": "Leopold Aschenbrenner",
+          "actor_type": "KOL",
+          "text": "SALP Q3费后亏65%，预测AI labs 2027年底run rate超$1tn",
+          "details": "Leopold Aschenbrenner的SALP发Q3投资者信：费后亏65%，预测AI labs 2027年底run rate超$1tn。160页的信引发广泛讨论：@Dr_Gingerballs评Anthropic营销，基金在Anthropic赚15x，7月爆仓后几乎是唯一有可观收益头寸，软件归零、Tesla和SPCX、黄金、房地产、ASML、MSFT Office、iPhone都被看衰。Anna Wong：不太相信技术优势能直接跳到经济支配，Leopold的信更像垄断，ANT的内部模型吞并有护城河的业务、拿走大部分租金。",
+          "important": false
+        },
+        {
+          "actor": "Gavin Baker",
+          "actor_type": "KOL",
+          "text": "前沿市场结构是未来两三年科技投资最重要变量",
+          "details": "Gavin Baker: SALP信最重要的假设是RSI让前沿模型形成有定价权的寡头；前沿市场结构可能是未来两三年科技投资最重要的变量。若模型层更竞争，智能定价接近成本，剩余价值流向算力、客户和有分发能力的incumbents，而不是实验室；信里提到的很多incumbents会兴旺而非消亡；Anthropic、OpenAI相对其他模型对手做得越好，对几乎所有其他公司越不利，尤其AI infra和应用。Kelan：信有研究深度但不令人信服；如果信是对的，赢家只有Anthropic。",
+          "important": false
+        },
+        {
+          "actor": "OpenRouter",
+          "actor_type": "Corporate",
+          "text": "今年每token有效价格下降83%",
+          "details": "OpenRouter: 今年每token有效价格下降83%，47%来自缓存改进，30%来自工作负载转向更便宜的open-weight模型。OpenRouter 11/26：2026年token量44x，总支出7.6x，10月初以来支出只小幅上升，Q4至今弹性1.2；2026年早些时候为5.4-5.5；2024年12月、2025年11月也曾降到约1后回升。",
+          "important": false
+        },
+        {
+          "actor": "Musk",
+          "actor_type": "Corporate",
+          "text": "Google表示有意租用更多xAI算力",
+          "details": "Musk: Google表示有意租用更多'我们的'算力，'Not sure who will buy more, but Google has expressed interest in renting more compute from us'.",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "小型金融冲击可能促Fed转鸽",
+          "details": "Nomura Macro Strategy: 当前与2018年12月-2020年2月、1998年10月-2000年3月的周期末期相似，股市调整尚未定价衰退，但Fed恢复降息可能需先出现一次'决定性金融冲击'：若源自超大规模厂商或AI芯片商则衰退不可避免，更可能是小型neocloud或科技相关基金倒闭；没有冲击Fed或不降息，后续经济和股市复苏将弱于前两次。历史两次周期末期科技股领涨超1y，其后消费和金融跟上。",
+          "important": false
+        },
+        {
+          "actor": "P Equity Research",
+          "actor_type": "KOL",
+          "text": "市场已接近基本面下行情景但未见典型见顶特征",
+          "details": "P Equity Research: 市场定价已接近'fundamental downtrend'情景，但库存、产能、交期、长约价格四项指标都未显示典型见顶特征；AI需求结构性增长下，部分环节走软5%-10%也不足以逆转买方情绪，未来三四个月出现较大EPS下修的概率低。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "CRWV",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "META",
+        "TSLA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "GS",
+        "JPM",
+        "Jefferies",
+        "BofA",
+        "Nomura",
+        "MS"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-shanghai-blackwell-nov29",
+      "topic": "Nvidia上海数据中心",
+      "topic_tag": "ai",
+      "title": "Bloomberg：Blackwell机柜装在上海数据中心",
+      "summary": "Bloomberg披露Nvidia Blackwell机柜(GB200、GB300)装在与Alice Huang关联的上海'长三角项目'数据中心，由Gigabyte组装；上海硕耀质押获贷¥96M、上海科展以GB200抵押获贷¥90M，设施关联受美国贸易限制的新加坡Megaspeed；数据中心总裁康伟是Alice Huang丈夫。同日Jefferies援引NVDA新加坡子公司12mo营收$104B(yoy+72%、约全球一半)，同日Megaspeed等七家东盟关联公司被列入实体清单。",
+      "bullets": [
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "Nvidia Blackwell机柜装在Alice Huang关联的上海数据中心",
+          "details": "Bloomberg: Nvidia Blackwell机柜装在与Alice Huang关联的上海数据中心，贷款和监管文件显示GB200、GB300机柜装在上海'长三角项目'，由Gigabyte组装；上海硕耀以其质押获贷¥96M，上海科展以GB200抵押获贷¥90M，设施关联受美国贸易限制的新加坡Megaspeed；数据中心总裁康伟是Alice Huang的丈夫。",
+          "important": true
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "NVDA新加坡子公司12mo营收$104B，约占全球一半",
+          "details": "Jefferies Greed & Fear: NVDA新加坡子公司12mo营收$104B、yoy+72%、约占全球一半，同日Megaspeed等七家东盟关联公司被列入实体清单，黄仁勋国会证词或冲击市场。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "特朗普介入NVDA董事会推动纳指近+7%",
+          "details": "Barclays: 特朗普介入NVDA董事会、黄仁勋复职带来NVDA单日+30%、纳指近+7%(2025年4月以来最大)，但SEC和国会调查仍在，AI担忧未消散。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Bloomberg",
+        "Jefferies",
+        "Barclays"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "mideast-oil-saudi-houthi-nov29",
+      "topic": "沙特-胡塞冲突/油市",
+      "topic_tag": "oil",
+      "title": "胡塞袭击沙特东部气厂，Ras Tanura重启装载",
+      "summary": "胡塞称袭击沙特东部省两座气厂，Ghawar、Uthmaniyah一带夜间大面积放空燃烧。11月29日早间Sentinel-1 SAR显示Ras Tanura的Sea Islands码头和Ju'aymah SPM重新装原油。UBS Hormuz Tracker：11/26沙特阿美400K b/d吉赞炼厂部分停产，此前550K b/d拉斯坦努拉炼厂遇袭致终端装载暂停。Trump已再派航母赴中东。OPEC+周日会议讨论2027年1月起新产能目标，伊拉克争议产能评估。",
+      "bullets": [
+        {
+          "actor": "胡塞/沙特",
+          "actor_type": "Foreign-Gov",
+          "text": "胡塞袭击沙特东部省两座气厂，Ras Tanura已重启装载",
+          "details": "胡塞称袭击沙特东部省两座气厂；Ghawar、Uthmaniyah一带夜间大面积放空燃烧；11月29日早间Copernicus Sentinel-1 SAR图像显示，Ras Tanura的Sea Islands码头和Ju'aymah的SPM均重新开始装原油。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "再派航母赴中东，威胁打Pickaxe Mountain",
+          "details": "Trump已再派一艘航母赴中东；若伊朗恢复打击将打Pickaxe Mountain，称未见那里有'real activity'，更希望达成协议。",
+          "important": false
+        },
+        {
+          "actor": "UBS Hormuz Tracker",
+          "actor_type": "Analyst",
+          "text": "11/26沙特阿美400K b/d吉赞炼厂部分停产",
+          "details": "UBS Hormuz Tracker: 沙特与胡塞互袭明显增多，支撑油价：11/26沙特阿美400K b/d吉赞炼厂部分停产，此前550K b/d拉斯坦努拉炼厂遇袭致终端装载暂停。巴基斯坦主持沙特、土耳其三边防务会谈，地区紧张态势加剧。流量边际回升但月度水平仍低：霍尔木兹及旁路路线原油和成品油出口7d均值回升至12.1M b/d，但11月迄今均值13.2M b/d，远低于10月15.7M b/d；海湾原油装载上周仅6.1M b/d、接近9月以来最低，11月均值7.6M b/d(10月9.3M b/d)，伊朗原油装载为零，成品油装载回到1.5M b/d以上仍低于正常3M b/d。旁路延布上周3.7M b/d，延布+富查伊拉5.5M b/d(10月5.7M b/d)。",
+          "important": false
+        },
+        {
+          "actor": "OPEC+",
+          "actor_type": "Foreign-Gov",
+          "text": "周日会议讨论2027年1月起新目标，伊拉克质疑评估",
+          "details": "OPEC+周日会议讨论各国可持续产能评估并定2027年1月起新目标，伊拉克质疑其产能低于5M b/d的评估、称可达5.2M b/d，最新报道称2027年初目标或维持不变。",
+          "important": false
+        },
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "沙特起火点目前读数更像运营性放空",
+          "details": "JH: 沙特起火点目前读数看，大规模运营性放空仍是更可能的解释，等29日数据确认。Abqaiq读数约1 MW，对大型原油处理厂属常规；导弹或无人机引发大火通常读数在数十到数百MW；热点位于东侧放空区，不在核心处理厂。",
+          "important": false
+        },
+        {
+          "actor": "Rory Johnston",
+          "actor_type": "KOL",
+          "text": "伊拉克退出OPEC对油价非常利空",
+          "details": "Rory Johnston: 应关注伊拉克与OPEC的外交；OPEC能扛过UAE退出，但伊拉克也退出就不好说。伊拉克靠每桶$30-40的深度折扣恢复出口，选择量而非价，这对伊拉克继续留在OPEC不算利好。OPEC若瓦解，短期对油价非常利空。",
+          "important": false
+        },
+        {
+          "actor": "Sparta",
+          "actor_type": "KOL",
+          "text": "2027年Q1柴油会有麻烦",
+          "details": "Sparta: 2027年Q1柴油会有麻烦，美国炼厂开工很好，欧洲可能也是，但仍可能不足以建起Q1所需库存；这还没算中东或俄罗斯的新袭击(James Noel-Beswick解释，附Leonidas AI广告)。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "XLE",
+        "USO"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "新闻",
+        "UBS",
+        "KOL"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "china-a-share-policy-nov29",
+      "topic": "A股政策底",
+      "topic_tag": "policy",
+      "title": "国常会单列投融资改革，国家队加速买入",
+      "summary": "国常会三周内第二次讨论资本市场，单列投融资改革，明确国家队角色、要求充足流动性。平均维持担保比例降至241%接近240%历史政策干预阈值；融资保证金最低比例由100%降至80%。国家队ETF 10-11月购买约¥700B，2H26迄今净流入¥1.1T(1H26净流出¥1.5T)。多家KOL认为是强烈政策底信号，但'924很难复制'。",
+      "bullets": [
+        {
+          "actor": "JPM China Equity",
+          "actor_type": "Analyst",
+          "text": "政策底更坚实，国家队ETF 2H26净流入¥1.1T",
+          "details": "JPM China Equity: 政策底更坚实，保持反弹仓位：国常会三周内第二次讨论资本市场，单列投融资改革，明确国家队角色、要求充足流动性；市场平均维持担保比例降至241%，接近240%的历史政策干预阈值，叠加融资保证金最低比例由100%降至80%、央行与证监会联合会议、国家队加速买入，政策方向一致。国家队ETF购买10-11月约¥700B，2H26迄今净流入¥1.1T(1H26净流出¥1.5T)，历史上大规模ETF流入多对应底部、随后3mo指数平均涨4-6%；MSCI China和沪深300市盈率8.8x/11.2x，仅高于2024年9月低点3%/6%，仓位轻。",
+          "important": true
+        },
+        {
+          "actor": "JPM China Equity",
+          "actor_type": "Analyst",
+          "text": "偏好A股优于H股，AI本地化领涨",
+          "details": "AI本地化股票领涨初步反弹，MSCI China A股IT市盈率由6月底47x降至16x、处十年低点；继续偏好A股优于H股，因其更受益于AI本地化和国家队直接支持、对地缘和全球流动性收紧敏感度低。更广泛的第二波上涨需额外财政刺激、盈利企稳和内需改善。",
+          "important": false
+        },
+        {
+          "actor": "宏观边际MacroMargin",
+          "actor_type": "KOL",
+          "text": "国常会定调或是12月政治局会议意思，但924难复制",
+          "details": "宏观边际MacroMargin: 这次国常会对资本市场的定调，很大概率就是即将召开的12月政治局会议的意思；但924很难复制，924条件很苛刻，这次短时间内集不齐。",
+          "important": false
+        },
+        {
+          "actor": "丹湖渔翁/市值风云/调研纪要小组",
+          "actor_type": "KOL",
+          "text": "估值资金情绪政策四底共振，预期两周无大利空",
+          "details": "市值风云: A股调整导火索是外部因素，这些因素已边际收敛；估值、资金、情绪、政策四底共振，向下空间有限。丹湖渔翁: 这次反弹可以与2024年9月24日媲美，预期未来两周没有大利空，唯一可能的是美国MATCH法案。调研纪要小组: 国常会'朝会午发、直提国家队+充足流动性'，是强烈的政策底信号。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "ASHR"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "JPM",
+        "KOL"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "taiwan-equity-flows-nov29",
+      "topic": "台湾股市资金流",
+      "topic_tag": "earnings",
+      "title": "QFII卖出创纪录$104B，国家队18B+ETF 42B承接",
+      "summary": "TAIEX YTD +36%但从10月峰值回撤20%，隐含波动率升至44%。QFII YTD净卖出创纪录$104B(TSMC为首)，但散户/ETF/国家队承接：国有银行自10月中净买$18B(11月$12B)，ETF过去7周净流入$42B(偏杠杆)，杠杆ETF AUM升至$14B(占自由流通0.9%)。融资余额由$28B峰值降至$17B，一年低位，但46%个股仍低于130%维持保证金阈值。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "QFII YTD净卖出$104B(TSMC为首)，但国内资金承接",
+          "details": "Exhibit 5: QFII已卖出记录$104B YTD，TSMC和其他科技股领跌，部分被$15B非科技买入抵消。TSMC YTD -78,517，其他科技-29,096，金融+5,415，其他非科技+9,093。Exhibit 6: 外资持股仍集中在科技，TSMC外资持股68%、Taiwan 46%、其他科技37%、金融24%、其他非科技21%(金融和选定板块3-4年高位)。",
+          "important": true
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "台湾国有银行10月中以来净买$18B，11月$12B",
+          "details": "Exhibit 3: 国有银行(Bank of Taiwan、Cooperative、Mega、First、Hua Nan)自10月中净买入超过$18B台湾股票，含11月$12B，提供额外国内流动性backstop。市场下跌时买入增加。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "ETF过去7周净流入$42B，杠杆ETF AUM $14B",
+          "details": "Exhibit 7: 散户过去7周通过ETF加仓约$42B，尤其活跃和杠杆产品，显示继续逢低买入和风险偏好。Broad-Mkt YTD 49,860，Dividend 1,108，Active 28,487，Leveraged 9,083，Total 91,813。Exhibit 11: 杠杆ETF敞口升至$14B(占市场自由流通0.9%)，接近历史峰值。Exhibit 12: 杠杆ETF AUM在波动升高中因续流入上升，显示继续逢低买入和杠杆胃口。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "融资余额由$28B峰值降至$17B一年低位",
+          "details": "Exhibit 8: 融资余额由$28B峰值降至$17B，融资敞口占自由流通一年低位。Exhibit 9: 聚合维持保证金比(MMR)回升至150%，追随近期强制去杠杆和市场复苏。Exhibit 10: 46%个股仍低于130%维持保证金阈值，占ex-TSMC自由流通3%。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "TAIEX YTD +36%但从10月峰值回撤20%，隐波升至44%",
+          "details": "Exhibit 1: TAIEX仍YTD +36%尽管从10月峰值回撤20%；隐含波动率升至44%，降低市场风险调整回报吸引力。Exhibit 4: 空头兴趣率保持高位，尽管收紧了做空限制，可能反映在配额急剧减少前建立的头寸。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "EWT",
+        "TSM"
+      ],
+      "image_indexes": [
+        2
+      ],
+      "importance": 2,
+      "sources": [
+        "GS"
+      ],
+      "date": "2026-11-30",
+      "image_urls": [
+        "/uploads/2026-11-30/217d9f17f8c9.jpg"
+      ]
+    },
+    {
+      "id": "global-equity-flows-positioning-nov29",
+      "topic": "全球股票资金流与仓位",
+      "topic_tag": "earnings",
+      "title": "美股11月月度流入创纪录$150B+，HF VIP过去6月跑输14pp",
+      "summary": "EPFR显示美股11月月度流入升至历史峰值$150B+，EM/Dev.Asia/Europe温和。但Hedge Fund VIP过去6个月跑输SPX 14pp(11月)，为2008年12月-13pp、2022年5月-15pp以来最差之一。GS Prime Book显示HF US Net Flow转负，单股被卖出。US Fundamental L/S Gross杠杆降至205.1%(12个一年百分位)，Net升至46.7%(11百分位)。",
+      "bullets": [
+        {
+          "actor": "EPFR/GS",
+          "actor_type": "Analyst",
+          "text": "美股11月月度流入创纪录$150B+",
+          "details": "Exhibit 20: 美股1月月度基金流入(含MTD加周度数据)跳升至约$150B+，远高于EM(约+70B)、Europe(+10B)、Dev.Asia(约-10B)。属历史峰值级别单月流入。",
+          "important": true
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "Hedge Fund VIP过去6月跑输SPX 14pp，纪录级",
+          "details": "Exhibit 3: Rolling 6-month excess return of Hedge Fund VIPs vs S&P 500：11月26日-14pp，Jun '26 +10pp，May '22 -15pp，Sep '20 +30pp，Dec '08 -13pp。回撤为纪录中最差之一。",
+          "important": false
+        },
+        {
+          "actor": "GS Prime Book",
+          "actor_type": "Analyst",
+          "text": "US Fundamental L/S Gross杠杆降至12百分位",
+          "details": "Risk Exposures (as of COB Nov 25th): US Fundamental L/S Gross leverage fell -1.6 pts to 205.1% (12th percentile one-year), while US Fundamental L/S Net leverage rose +1.8pts to 46.7% (11th percentile one-year). November MTD Chg: Gross -9.8pt, Net -0.4pt. 2026 YTD Chg: Gross -13.5pt, Net -8.2pt。Long/Short Ratio L/S 1.589。板块20天净买入：Health Care(+2.3σ)、Utilities(+1.4σ)、Macro Products(+1.8σ)、Real Estate(+1.0σ)最多买入；Industrials(-2.7σ)、Staples(-2.4σ)、Comm Svcs(-2.3σ)、Financials(-1.9σ)、Materials(-1.7σ)、Info Tech最多卖出。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "长期牛市成熟，上周卖盘来自系统性资金",
+          "details": "Jurrien Timmer: 长期牛市已很成熟，短期动能难恢复，半导体需要时间企稳，资金流没有恐慌迹象，上周卖盘来自系统性资金(managed futures、vol targeting等)。",
+          "important": false
+        },
+        {
+          "actor": "ABCトレーダー/Dan Niles",
+          "actor_type": "KOL",
+          "text": "HF已转向非AI，回补AI仓位可能成圣诞行情动力",
+          "details": "ABCトレーダー: 对冲基金已转向非AI，回补AI仓位可能成为圣诞行情的动力，周起进入年末行情，12/9和12/18是两座大山，结果决定有无圣诞行情。Dan Niles: 12月9日Fed会议临近应更谨慎；Q4财报季AI相关Q1指引可能走低，Q1之后AI交易应回到正轨。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "HF已降仓但长期资金积极逢低买入",
+          "details": "Barclays Black Friday Trade: 对冲基金和系统性策略已降仓，但长期资金积极逢低买入，投降不完整，若基本面弱到迫使真实资金卖出仍有下行。今年估值下调幅度为非衰退期最大之一，历史上非衰退年份下调后次年EPS增长中位数8%、股票回报9%；金融条件或收紧至明年，后续上涨需靠盈利，预计2027年盈利增速放缓但仍高于长期均值。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "image_indexes": [
+        0,
+        1,
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "GS",
+        "EPFR",
+        "KOL",
+        "Barclays"
+      ],
+      "date": "2026-11-30",
+      "image_urls": [
+        "/uploads/2026-11-30/23bfc4d2d5ca.png",
+        "/uploads/2026-11-30/33724a569bf3.png",
+        "/uploads/2026-11-30/151f6c16e035.jpg"
+      ]
+    },
+    {
+      "id": "gs-asset-allocation-nov29",
+      "topic": "GS 12M资产配置",
+      "topic_tag": "macro-other",
+      "title": "GS超配股债、低配信用，上调Gold至超配$4610",
+      "summary": "GS 3mo和12mo均超配股票和10Y国债、低配信用，现金和商品中性。12mo目标：SPX 8700(+22.4%)、TOPIX 4500、UST 10Y 4.64%、Gold $4610/oz(上调至超配)、Brent $80/bbl、USDCNY 6.30、EURUSD 1.15。强调美国科技权重和前10大集中度已超2000年但个股相关性60年低位，风格分散优于区域分散。长期组合应更偏债和Gold(1950以来最优权重38%/11%)。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "12M超配SPX 8700(+22.4%)、TOPIX 4500、UST、Gold",
+          "details": "GS Asset Allocation: 3mo和12mo均超配股票和10Y国债、低配信用，现金和商品中性。12mo目标：SPX 8700(现7183，总回报22.4%)、TOPIX 4500(现3750)、UST 10Y 4.64%(现4.86%)、Gilt 10Y 4.82%、Gold $4610/oz(现$3577/oz，上调至超配)、Brent $80/bbl(现$97/bbl)、USDCNY 6.30、EURUSD 1.15。区域超配SPX、TOPIX，低配欧股；债券看好UST和Gilt、低配JGB，信用内部相对偏好美元IG。",
+          "important": true
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "名义增长将随AI capex见顶和能源冲击消退触顶",
+          "details": "名义增长将随AI capex见顶和能源冲击消退触顶，但若主要由通胀回落驱动，SPX随后12mo回报中位数更高；预计2027年全球GDP 2.8%、美国2.5%，美国CPI从3.5%降至2.5%，股债相关性下降改善60/40。跨资产情绪和仓位降至2025年4月以来最低，RAI 1，低于2才是更好买点。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "美国科技集中度超2000年但相关性低，风格分散优于区域",
+          "details": "美国科技权重和前10大集中度已超2000年，但个股两两相关性处60年低位，风格分散优于区域分散；历次TMT跌超10%且跑输SPX超5%时Gold平均+9.8%、S&P GSCI +23.7%，低波、高股息、价值跑赢。长期中性基准应更偏债和Gold，1950年以来最优权重美债38%、Gold 11%，当前世界组合仅19%/6%。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "美元2y收益率驱动，近期负风险情绪利多美元",
+          "details": "Barclays: 股市波动的驱动因素也很重要。我们发现今年美元走强很大程度上可以用2年期收益率上升来解释(我们认为AI是其中很大一部分原因)。最近，负面风险情绪发挥了更大作用。这两者都对美元有利，足以盖过2026年更均衡的全球股票回报和AI担忧。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "GLD",
+        "TLT",
+        "EWJ"
+      ],
+      "image_indexes": [
+        5
+      ],
+      "importance": 2,
+      "sources": [
+        "GS",
+        "Barclays"
+      ],
+      "date": "2026-11-30",
+      "image_urls": [
+        "/uploads/2026-11-30/1ca0e7a7794f.jpg"
+      ]
+    },
+    {
+      "id": "boj-jgb-nov29",
+      "topic": "日本央行与JGB",
+      "topic_tag": "fed",
+      "title": "Nomura预计BoJ 12月和明年3月各加25bp至1.75%",
+      "summary": "Nomura预计BoJ 12月和明年3月各加25bps至终端1.75%，风险规避加剧则第二次推迟至4月或更晚。JGB曲线仍定价终端约2%，2Y/5Y将回落收敛至1.75%而非先上行，全面下调10Y及以内预测。11/26 2Y/5Y/10Y/30Y为1.74%/2.06%/2.68%/3.96%；2027年3月预测1.75%/1.75%/2.40%/3.35%。超长端尽管供需改善仍将跑输，10年以上趋平推迟。",
+      "bullets": [
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "BoJ 12月和明年3月各加25bp至终端1.75%",
+          "details": "Nomura: 预计BoJ 12月和明年3月各加25bps至终端1.75%，风险规避加剧则第二次推迟至4月或更晚；JGB曲线仍定价终端约2%，2Y/5Y将回落收敛至1.75%而非先上行，全面下调10Y及以内预测。11/26 2Y/5Y/10Y/30Y为1.74%/2.06%/2.68%/3.96%，2027年3月预测1.75%/1.75%/2.40%/3.35%；避险下牛平集中在2-10年段，超长端尽管供需改善仍将跑输，10年以上趋平推迟。",
+          "important": true
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "日本对海外冲击最敏感，美国科技金融冲击将消解加息预期",
+          "details": "Nomura Late Cycle: 日本对海外冲击最敏感，主要国家中仅日本曲线比2025年4月解放日前后更陡，市场定价BoJ 12月加息概率71%、终端(2y远期OIS)1.96%，美国科技部门一旦出现金融冲击，BoJ加息预期将迅速消失。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "EWJ"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Nomura"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "jef-greed-fear-nov29",
+      "topic": "Jefferies Greed & Fear组合",
+      "topic_tag": "macro-other",
+      "title": "美国家庭股票敞口创纪录48%，建议增持Gold",
+      "summary": "Jefferies Greed & Fear强调美国家庭直接持有美股42%、含间接60%，股票占家庭金融资产创纪录48%，AI capex见顶将带来强烈的财富毁灭型通缩。长端UST因财政问题在衰退中也可能下不来。外资12mo净买美股$945B。组合重新纳入ICICI银行(4%)，增持Capricorn Metals、Gold Fields各1pp，减持腾讯、三星电子、Kioxia。",
+      "bullets": [
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "美国家庭股票敞口创纪录48%，AI capex见顶=财富毁灭通缩",
+          "details": "Jefferies Greed & Fear: 美国家庭直接持有美股42%、含间接60%，股票占家庭金融资产创纪录48%，AI capex见顶将带来强烈的财富毁灭型通缩；房市无法缓冲(10月成屋签约mom 4.7%、yoy 16.7%，再融资指数较3月高点67%)，长端UST因财政问题在衰退中也可能下不来。外国官方持美债占比从2011年底36.4%降至11.5%，但外资12mo净买美股$945B，若美股占MSCI ACWI 67.2%已见顶，将是巨大资本错配。",
+          "important": true
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "建议增持Gold，能源股是唯一可用对冲",
+          "details": "Fed仍鹰(Cook称当前利率不足以降通胀，市场定价12月加25bps、2027年上半年再加50bps，10月核心PCE yoy 3.3%为2023年11月以来最高)，但SOX和纳指已较高点跌40%、15%，跌势加剧时宏观交易应押注紧缩转宽松，AI相关信用利差是关键监测指标(CRWV债收益率约17%)。Gold下跌是筹现金的流动性抛售，偿付担忧将迫使Warsh迅速转向，建议增持Gold，能源股是唯一可用对冲。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "组合重新纳入ICICI 4%，增持Gold股减持腾讯三星",
+          "details": "组合上重新纳入ICICI银行(4%)，增持Capricorn Metals、Gold Fields各1pp，减持腾讯、三星电子、Kioxia等。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GLD",
+        "XLE",
+        "IBN",
+        "TCEHY"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "Jefferies"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    },
+    {
+      "id": "misc-other-nov29",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "SpaceX-特斯拉合并传闻/美空军Cloud One被黑/韩国扩基金",
+      "summary": "其他未归入主叙事的分散事件：WSJ报SpaceX与特斯拉洽谈全股票合并；美空军Cloud One云平台遭黑；Anthropic成立21人密码学事件审查组；NYT新AI专栏作者未披露Anthropic投资方资助；德州解除1800+数据中心项目审批冻结；韩国扩就市基金规模；KOL关于AI与就业/存储股看多等。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "SpaceX与特斯拉洽谈全股票合并，或溢价20%",
+          "details": "WSJ: SpaceX与特斯拉在谈全股票合并，或需给特斯拉股东至少约20%溢价。",
+          "important": true
+        },
+        {
+          "actor": "美空军",
+          "actor_type": "US-Executive",
+          "text": "美空军Cloud One云平台遭黑客入侵",
+          "details": "美空军'Cloud One'云平台遭黑客入侵，入侵在过去一个月系统升级时发现，可能危及战术、人事、后勤数据；联邦调查局国家犯罪信息中心、国防部、国土安全部、中央情报局和国家情报总监办公室、财政部近期都遭到入侵。SAP确认遭网络攻击，称未发现客户业务数据被访问。",
+          "important": false
+        },
+        {
+          "actor": "Anthropic/Franz Bruckhoff",
+          "actor_type": "Corporate",
+          "text": "Anthropic成立21人密码学事件审查组，RSA 2048破解传言",
+          "details": "Franz Bruckhoff发帖称有传言某前沿实验室破解了2048位RSA，Musk回复也听好几个人这么说。Anthropic工程师公布Cryptography Incident Review Group，集结21位密码学家，负责就如何披露密码学被破解提供建议，以及破解后如何补救。",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT新任AI专栏作者未披露Anthropic投资方资助",
+          "details": "NYT新任AI专栏作者Jasmine Sun曾拿Anthropic投资方资助，报道时未披露。",
+          "important": false
+        },
+        {
+          "actor": "Tom's Hardware",
+          "actor_type": "新闻",
+          "text": "德州解除1800+数据中心项目审批冻结",
+          "details": "据Tom's Hardware 11月27日报道，德州解除1800多个数据中心项目的审批冻结，开发商加速申请许可，赶在2027年1月新州长Gina Hinojosa上任前。",
+          "important": false
+        },
+        {
+          "actor": "韩国",
+          "actor_type": "Foreign-Gov",
+          "text": "韩国确认将扩大就市基金规模",
+          "details": "韩国确认将扩大就市基金规模。",
+          "important": false
+        },
+        {
+          "actor": "Fishtown Capital/Yet another commodity guy",
+          "actor_type": "KOL",
+          "text": "存储股看多：Sandisk $71做多2%仓位，SK Hynix 1.5x FCF",
+          "details": "Fishtown Capital: 在$71做多Sandisk($SNDK)，2%仓位，风险收益不对称。情绪彻底出清，一个月从$166跌下来，回到1月水平；此后已还债并签下大量带高底价的长约，2028年产量已签约67%。与把现金投向扩产的$MU不同，Sandisk回报股东；next 2 years现金流约为市值的75%+，合约延伸到29-30。Yet another commodity guy: 存储股开始显得便宜，韩国存储公司回购验证了这一点。算上现金和已签长约销售，SK Hynix股价约为下一年自由现金流的1.5x；存储价格终会下跌，但没人会对存储厂商的LTA违约，Jensen尤其不会；韩国存储公司若聪明，可回购一半流通股，仍有现金建新厂。",
+          "important": false
+        },
+        {
+          "actor": "Ethan Kho/Michael Watson",
+          "actor_type": "KOL",
+          "text": "前Citadel MD称Equity L/S三年内消亡",
+          "details": "Ethan Kho: 论点：前Citadel MD Michael Watson称'Equity long short is dead in 3 years'，三年内long-short pod的流程环节会被完全自动化，process alpha消失；junior analysts 'were always screwed'，netting risk加上PM薪酬结构不变，会'kill a lot of funds'。",
+          "important": false
+        },
+        {
+          "actor": "180K/太阳照常升起",
+          "actor_type": "KOL",
+          "text": "AI对经济冲击是供给侧冲击，人与人交换变为人与AI交换",
+          "details": "180K: AI不该追求普及，价值来自少数高价值用户的使用深化；冲击还没到，是因为AI原生人和AI原生公司的建制需要时间。太阳照常升起: AI对经济的冲击本质是供给侧冲击，'人与人的交换'变成'人与AI的交换'，交换消失带来就业问题。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan/Lucas",
+          "actor_type": "KOL",
+          "text": "Leo与Cathie Wood/Saylor类比：周期顶部all-in杠杆",
+          "details": "Andy Constan: 逐页读Leopold信的笔记串首帖：自称AI信徒；用'fully paid for'的长期call管理组合仍在使用融资杠杆，整个基金可能归零；关键是名义敞口和delta名义敞口相对AUM的比例。Lucas: 每个周期都有人all-in杠杆押对主题被奉为天才：2021年Cathie Wood、2024年Saylor、2026年Leo；前两位现在普遍被看作运气好。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TSLA",
+        "SNDK",
+        "MU"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "WSJ",
+        "新闻",
+        "KOL"
+      ],
+      "date": "2026-11-30",
+      "image_urls": []
+    }
+  ]
+}
