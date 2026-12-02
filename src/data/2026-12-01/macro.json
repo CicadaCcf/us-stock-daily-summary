@@ -1,0 +1,712 @@
+{
+  "topics": [
+    {
+      "id": "trump-iran-israel-nov27",
+      "topic": "美伊/以色列局势",
+      "topic_tag": "geo",
+      "title": "特朗普称以新政府成立前不再打击伊朗；贝森特预告更多对伊制裁",
+      "summary": "特朗普称在以色列新政府组成前不应再打击伊朗。贝森特将于12月10日召集金融监管机构讨论网安/AI/危机准备，并预告未来两周针对伊朗（含国有Bank Sepah英国子公司）还会有更多扣押与关闭。KOL ELE判断美伊局势是开战以来对美最有利窗口，霍尔木兹封锁影响主要落在伊朗自身。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "特朗普：以色列新政府组成前不应再打击伊朗",
+          "details": "Trump表示在以色列新政府组成前不应再对伊朗发动打击。",
+          "important": true
+        },
+        {
+          "actor": "Bessent",
+          "actor_type": "US-Executive",
+          "text": "贝森特12/10召集监管机构；预告两周内更多对伊制裁",
+          "details": "Politico援引知情人士称，财政部长贝森特将于12月10日召集金融监管机构，讨论网络安全、AI与危机准备；在国有塞帕银行(Bank Sepah)英国子公司因制裁走向管理程序后，未来两周还将有\"更多关闭与扣押\"针对伊朗。",
+          "important": false
+        },
+        {
+          "actor": "ELE",
+          "actor_type": "KOL",
+          "text": "美伊局势是开战以来对美最有利窗口",
+          "details": "ELE：美伊局势是开战以来对美国最有利的时候，平息方向不会变。霍尔木兹封锁的影响主要落在伊朗：12月中旬前后放到湾外海上的原油库存也将耗尽，外汇来源快断；湾岸国家原油出口（含绕行路线）基本恢复到战前；IEA展望显示27年供给过剩，油价开始回落。",
+          "important": false
+        },
+        {
+          "actor": "Javier Blas",
+          "actor_type": "KOL",
+          "text": "Blas：OPEC+现在靠战争约束产量，不靠政治协议",
+          "details": "Javier Blas：OPEC+现在靠战争约束产量，不是靠成员间的政治协议；伊拉克在复制阿联酋的路子。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Semafor",
+        "Politico"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "us-congress-cr-iran-nvda-hearing-nov27",
+      "topic": "美国国会",
+      "topic_tag": "policy",
+      "title": "CR谈判僵持；黄仁勋周二赴国会作证，情报委被排除",
+      "summary": "政府资金12月11日到期，CR谈判僵持，民主党拟限制伊朗战争拨款。Jensen Huang周二赴国会作证，仅HFAC与中国特委会质询，情报委员会被排除，不排除行政特权。",
+      "bullets": [
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "政府资金12/11到期，民主党拟限制伊朗战争拨款",
+          "details": "政府资金Dec 11到期，CR谈判僵持，民主党拟限制伊朗战争拨款。",
+          "important": true
+        },
+        {
+          "actor": "Politico",
+          "actor_type": "新闻",
+          "text": "黄仁勋周二赴国会作证，情报委被移出",
+          "details": "Jensen Huang周二赴国会作证：仅HFAC与China Committee质询，情报委员会被排除，不排除行政特权。Politico：众院情报委主席Crawford、首席民主党人Himes不再参加周二对黄的问话，周二只剩外委会Mast、Meeks和中国特委会Moolenaar、Khanna四人。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Politico"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "china-policy-nov27",
+      "topic": "中国/亚洲",
+      "topic_tag": "geo",
+      "title": "中国对腿式机器人实施出口管制；劝阻股票抛售；金正恩访华",
+      "summary": "中国商务部对部分腿式机器人物项实施出口管制，12/29施行，回应美方对中国机器人限制。中国官员近期警告量化、保险等资产管理公司避免大量抛售股票。金正恩周二乘火车抵京，为其执政以来首次对华国事访问。",
+      "bullets": [
+        {
+          "actor": "中国商务部",
+          "actor_type": "Foreign-Gov",
+          "text": "中国对部分腿式机器人物项实施出口管制，12/29施行",
+          "details": "中国商务部、海关总署对部分腿式机器人相关物项实施出口管制，12月29日起施行；以回应美方机器人限制：FCC 7月28日把外国产先进机器人列入涵盖清单；路透称美国拟把机器人大脑纳入出口限制。",
+          "important": true
+        },
+        {
+          "actor": "中国监管",
+          "actor_type": "Foreign-Gov",
+          "text": "中国官员警告量化/保险等勿大量抛售股票",
+          "details": "知情人士透露，中国官员最近几周警告量化交易员、保险公司和其他资产管理公司避免大量抛售股票，以支撑遭受重创的市场。",
+          "important": false
+        },
+        {
+          "actor": "金正恩",
+          "actor_type": "Foreign-Gov",
+          "text": "金正恩首次对华国事访问",
+          "details": "金正恩周二乘火车抵达北京，这是其执政以来首次对中国进行国事访问。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "路透"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-governance-trump-family-nov27",
+      "topic": "英伟达治理/特朗普家族关联",
+      "topic_tag": "ai",
+      "title": "特朗普家族与英伟达近十处关联；NVDA董事会考虑扩容",
+      "summary": "Semafor独家：NVDA董事会考虑扩大规模或替换部分董事以回应缺乏实质监督的批评。NYT披露特朗普家族与英伟达近十处关联，特朗普本人自2025年1月起至少80笔买入NVDA股债、累计最高约$80.5M。特朗普有关入股英伟达的表态应被认真对待，但尚未向公司提出。",
+      "bullets": [
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT：特朗普家族与英伟达近十处关联",
+          "details": "NYT：财务文件显示特朗普家族与英伟达有近十处关联。特朗普本人自2025年1月起至少80笔买入英伟达股票和债券，累计最高约$80.5M；特朗普还持有CoreWeave股债，英伟达是其最大股东之一；小特朗普所在的1789 Capital与英伟达多次同轮投资Skild AI、Reflection AI、Crusoe、Ayar Labs、SpaceX；埃里克·特朗普任American Bitcoin首席战略官，其控股方Hut 8在得州建数据中心用英伟达新系统。",
+          "important": true
+        },
+        {
+          "actor": "Semafor",
+          "actor_type": "新闻",
+          "text": "NVDA董事会考虑扩容或替换部分董事",
+          "details": "Semafor独家：NVDA董事会考虑扩容或替换部分董事，董事会在考虑扩大规模或替换部分董事，以回应缺乏实质监督的批评。",
+          "important": false
+        },
+        {
+          "actor": "Semafor",
+          "actor_type": "新闻",
+          "text": "白宫高官：特朗普入股英伟达表态应认真对待",
+          "details": "Semafor援引多名白宫高官与顾问称，特朗普虽常把向寻求政府支持的私营企业索取纳税人回报停留在设想层面，但其有关入股英伟达的表态应认真对待；不过他尚未向公司提出该想法。",
+          "important": false
+        },
+        {
+          "actor": "NVDA",
+          "actor_type": "Corporate",
+          "text": "NVDA扩大国安/出口合规：非美neocloud须用Fleet Intelligence",
+          "details": "NVDA扩大国安与出口管制合规：非美neocloud须用Fleet Intelligence。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "CRWV"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "NYT",
+        "Semafor",
+        "Politico"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "ai-infra-capex-gpu-nov27",
+      "topic": "AI基建/算力市场",
+      "topic_tag": "ai",
+      "title": "GPU租赁价格争议、云厂商capex压力、SpaceX德州数据中心",
+      "summary": "The Information称部分Nvidia先进服务器芯片多年期租赁价格几周内跌30-40%，但KOL反驳并指远期市场低估租金。穆迪警告5大云+CoreWeave 2027 capex或超$1tn。Megaspeed内部记录显示$13.3bn合同，含阿里巴巴与浪潮关联方。SpaceX用4.3GW Bloom燃料电池为$24B德州数据中心供电。美国远程算力限制或削减中国约1/4高端GPU租赁需求。",
+      "bullets": [
+        {
+          "actor": "穆迪",
+          "actor_type": "Analyst",
+          "text": "穆迪：五大云+CoreWeave 2027 capex或超$1tn",
+          "details": "穆迪：五大云巨头与CoreWeave 2027年资本开支或超$1tn，债务与租赁承诺压力上升，五大云厂商年中调整后债务为$770bn，另有大多未计入其债务口径的$2.8tn承诺，包括尚未开始的$1tn数据中心租赁。",
+          "important": true
+        },
+        {
+          "actor": "The Information",
+          "actor_type": "新闻",
+          "text": "部分NVDA先进服务器芯片多年期租赁价格几周内跌30-40%",
+          "details": "The Information：部分Nvidia先进服务器芯片多年期租赁价格几周内跌30%到40%。",
+          "important": false
+        },
+        {
+          "actor": "Warren Pies",
+          "actor_type": "KOL",
+          "text": "Pies反驳：B200指数自9月底涨22%，不宜当真",
+          "details": "Warren Pies：The Information这篇文章难以当真，文中引用的是Ornn B200在11/8到11/24之间的跌幅，同一指数自9月底以来涨了22%。",
+          "important": false
+        },
+        {
+          "actor": "Herman Jin",
+          "actor_type": "KOL",
+          "text": "Jin：GPU租赁远期市场低估租金，算力过剩言过其实",
+          "details": "Herman Jin：GPU租赁远期市场低估了实际租金，算力过剩的说法夸大。Silicon Data数据：远期市场隐含的GPU租金远低于客户实际付给云厂商的价格（引stevehou：过去一年GPU租赁市场一直低估租金，类似hiking周期里债市低估短端利率）；2027年东南亚释放的中国客户产能较少，不改变供应紧张，对北美多年期take-or-pay合同定价影响很小；东南亚价格可能上涨；短期现货价可能承压，部分运营商因流动性卖GPU，但称glut牵强。",
+          "important": false
+        },
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "Megaspeed内部记录显示约$13.3bn合同，涉阿里/浪潮",
+          "details": "路透报道，Megaspeed内部记录显示约$13.3bn的合同、交易与协议，包括与阿里巴巴新加坡子公司的算力安排，以及向浪潮关联Aivres的采购。",
+          "important": false
+        },
+        {
+          "actor": "SpaceX",
+          "actor_type": "Corporate",
+          "text": "SpaceX拟用4.3GW Bloom燃料电池为$24B德州数据中心供电",
+          "details": "SpaceX(SPCX)拟用4.3 GW Bloom Energy(BE)燃料电池为德州$24B数据中心供电。",
+          "important": false
+        },
+        {
+          "actor": "大摩/FUNDA",
+          "actor_type": "Analyst",
+          "text": "美国远程算力限制或削中国1/4高端GPU租赁需求",
+          "details": "美国远程算力限制或削减中国约四分之一国际租用高端GPU需求，大摩下调东南亚数据中心容量预测15%；FUNDA估计，美国远程算力限制可能消除每年1.1–1.5GW的中国对国际租用先进GPU需求，约占中国GPU需求的22–23%。",
+          "important": false
+        },
+        {
+          "actor": "Silicon Data",
+          "actor_type": "新闻",
+          "text": "B200/H100租金冲高，远期曲线上移但隐含回落",
+          "details": "Silicon Data：B200每小时租金11月升至~$7.20、H100升至~$3，均创新高；Nov 29 2026远期曲线显示B200在2027年初触及$7.20后回落至2027年底$6.05、H100 2027年2月前见$3.1后缓降至$2.6。LLM Token指数自2025/12/1以来综合-45.9%、Open +6.9%、Proprietary +77.4%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "CRWV",
+        "BE"
+      ],
+      "image_indexes": [
+        1,
+        2,
+        3
+      ],
+      "importance": 3,
+      "sources": [
+        "The Information",
+        "Reuters",
+        "Moody's",
+        "Silicon Data"
+      ],
+      "date": "2026-12-01",
+      "image_urls": [
+        "/uploads/2026-12-01/26e13ca22482.jpg",
+        "/uploads/2026-12-01/98ef188fd981.jpg",
+        "/uploads/2026-12-01/8df673573893.jpg"
+      ]
+    },
+    {
+      "id": "anthropic-crypto-nov27",
+      "topic": "后量子密码事件",
+      "topic_tag": "ai",
+      "title": "Anthropic发布破解抗量子加密的论文，OpenAI叫停相关研究",
+      "summary": "Anthropic推迟下代模型预训练≥6周，宣布找到\"破解\"抗量子加密的方法；随后发表lattice cryptography论文称对现行安全系统无实际威胁，建议继续向PQC过渡。审议组认同。OpenAI的Mark Chen 11/12已要求研究员停止用AI处理可能破解密码学的数学题。FBI启动90天Countershift网络防护行动。",
+      "bullets": [
+        {
+          "actor": "Anthropic",
+          "actor_type": "Corporate",
+          "text": "Anthropic发lattice论文，推迟预训练≥6周",
+          "details": "Anthropic推迟下一代模型预训练至少6wk；据Guardian，其将宣布找到\"破解\"抗量子加密的方法。Anthropic发布lattice cryptography论文，表示其理论性格密码研究对现行安全系统不构成实际威胁，并建议继续向后量子加密过渡。",
+          "important": true
+        },
+        {
+          "actor": "OpenAI",
+          "actor_type": "Corporate",
+          "text": "OpenAI叫停AI破解密码学数学问题的研究",
+          "details": "The Information援引11月12日内部信息称，OpenAI的Mark Chen已要求研究人员停止使用公司AI处理可能破解密码学的数学问题，并将相关工作改为按需知密。新披露的指示称，防御方应在突破泄露给攻击者之前获悉；OpenAI拒绝置评。",
+          "important": false
+        },
+        {
+          "actor": "CIRG/WSJ",
+          "actor_type": "新闻",
+          "text": "审议组：Anthropic结果未破坏NIST标准",
+          "details": "密码学事件审议组称，Anthropic的格密码结果并未破坏现行NIST标准：新攻击需要极不现实的海量量子资源。该组织建议继续向后量子加密过渡，采用可行范围内最高安全级别并使用更多样的设计（CIRG, WSJ）。",
+          "important": false
+        },
+        {
+          "actor": "Dmitri Alperovitch",
+          "actor_type": "KOL",
+          "text": "Alperovitch：若确认将进入密码学原语存续危机",
+          "details": "Dmitri Alperovitch：论文发布后得到确认；攻击对lattice-based后量子密码可行，且加大密钥长度也无法缓解，如果确认，将进入密码学原语能否存续的深度不确定时代。",
+          "important": false
+        },
+        {
+          "actor": "FBI",
+          "actor_type": "US-Executive",
+          "text": "FBI启动90天Countershift网络防护行动",
+          "details": "联邦调查局启动为期90天的网络防护行动Countershift，动员全部55个外勤办公室，协助企业、公用事业和地方政府抵御AI赋能攻击（Axios）。",
+          "important": false
+        },
+        {
+          "actor": "David Gross (Bain Capital)",
+          "actor_type": "Analyst",
+          "text": "Bain：AI网络攻击迫使企业重建冗余，带来投资机会",
+          "details": "贝恩资本的David Gross对FT表示，AI网络攻击正迫使企业重建成本高昂的冗余，而这类安全支出本身也是投资机会（FT）。",
+          "important": false
+        },
+        {
+          "actor": "Peter Berezin",
+          "actor_type": "KOL",
+          "text": "Berezin：前沿实验室对开源权重模型仍领先约半年",
+          "details": "Peter Berezin：前沿实验室对开源权重模型仍保持约半年(six-month)领先；若前沿进展放缓，领先可能很快缩小。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Guardian",
+        "The Information",
+        "WSJ",
+        "FT",
+        "Axios"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "kol-equities-nov27",
+      "topic": "KOL观点-美股/宏观",
+      "topic_tag": "macro-other",
+      "title": "KOL：反弹像熊市超卖；Fed应pause；2027年股票供给增加",
+      "summary": "Ed Bradford与Mark Minervini认为当前反弹类似2022年3月熊市超卖反弹，指数可能回测低点。Trade_the_Matrix提醒2027年权益供给加大。Duality Research看好复苏setup但需更宽松金融条件。Eric Wallerstein认为当前水平不触发Fed put但Fed应pause至Q2。",
+      "bullets": [
+        {
+          "actor": "Eric Wallerstein",
+          "actor_type": "KOL",
+          "text": "Wallerstein：当前水平不触发Fed put，Fed应pause至Q2",
+          "details": "Eric Wallerstein：当前水平不会触发Fed put，但Fed应该pause，大概率Q2前pause。商品价格、AUD/CAD和通胀互换都指向Fed应该pause（附图）。",
+          "important": true
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "Bradford：参照2022年3月，反弹后抛售可能继续",
+          "details": "Ed Bradford：可参照2022年3月，当时强劲反弹回到200 DMA，之后抛售继续。",
+          "important": false
+        },
+        {
+          "actor": "Mark Minervini",
+          "actor_type": "KOL",
+          "text": "Minervini：近期反弹像周期熊市超卖反弹，可能回测低点",
+          "details": "Mark Minervini：近期反弹像周期性熊市里的超卖反弹，至少要回撤整理，部分指数可能回测低点。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "2027年权益市场将迎来大量供给",
+          "details": "Trade_the_Matrix：2027年权益市场将迎来大量供给。",
+          "important": false
+        },
+        {
+          "actor": "Duality Research",
+          "actor_type": "KOL",
+          "text": "Duality：复苏setup越来越有吸引力，还差宽松金融条件",
+          "details": "Duality Research论点：市场复苏的setup越来越有吸引力，还差一块：更宽松的金融条件。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "gs-us-daily-nov27",
+      "topic": "GS US Daily",
+      "topic_tag": "earnings",
+      "title": "GS：11月GSAI反弹14.5至63.6，中期选举或偏负面",
+      "summary": "11月GSAI反弹14.5至63.6，几乎抹平9-10月15.6累跌；新订单+34.1、出货+4.0、就业+8.1；价格高企但工资回落。40%分析师预期中期选举对部分板块偏负面，GS认为对数据中心建设仅温和风险；特朗普最新关税提案使有效关税率+1.4pp。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "11月GSAI反弹14.5至63.6，抹平9-10月跌幅",
+          "details": "11月GSAI反弹14.5至63.6，几乎抹平9-10月累计15.6的跌幅：新订单+34.1至63.6、出货+4.0至62.1、就业+8.1至58.7，订单减库存差扩大25.3至18.6；但GS制造业/服务业调查追踪指数分别降0.9至55.0、降0.4至53.3，就业分项仍上升。",
+          "important": true
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "原材料/产出价格大涨，79%企业预期竞争对手3mo内提价",
+          "details": "价格高企、制造业更明显：原材料价格85.0（+5.0）、产出价格87.5（+5.7），工资67.9（-3.5），经名义偏差调整后活动仍稳健。费城联储调查中制造业42%、服务业56%企业称客户价格敏感度上升，能预期成本的企业中79%/68%预期竞争对手提价，中位在3mo内。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "40%分析师认为中选偏负面；关税将抬升有效税率1.4pp",
+          "details": "40%分析师预期中期选举影响偏负面（数据中心、AI情绪、药价、经纪/加密），GS认为对数据中心建设仅是温和风险；预期特朗普最新关税提案使有效关税率提高1.4pp。互联网、软件、能源服务和半导体公司已或计划加快capex和数据中心项目，以规避明年监管阻力。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Goldman Sachs"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "ubs-us-daily-nov27",
+      "topic": "UBS US Daily",
+      "topic_tag": "fed",
+      "title": "UBS：12月FOMC预期10-2加息25bps；美股战术低点可能已现",
+      "summary": "UBS预期12月FOMC以10-2投票加息25bps至4.00-4.25%并上调点阵图，SEP暗示2027再加一次。周五非农预期~85K。美股早期预警信号升至+2.4σ，未来1mo涨5%相对跌5%的净概率从18%升至39.7%。个股上调GS/EVR/AFRM至买入，LLY TP上调至$1720。",
+      "bullets": [
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：12月FOMC预期10-2加息25bps至4.00-4.25%",
+          "details": "预期12月FOMC以10-2投票加息25bps至4.00%-4.25%并上调点阵图，SEP至少暗示2027年再加一次（不排除少数人假设需加4次）；周五非农预期约85K，为会前最后主要数据。实际支出随OBBBA提振先升后降，扩张高度依赖AI建设和相关股市财富，而后者承压；新关税被视为重建法院驳回的税率和协议。",
+          "important": true
+        },
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "美股战术低点可能已现：预警信号+2.4σ",
+          "details": "美股战术低点可能已现：早期预警信号升至+2.4个标准差，未来1mo上涨5%相对下跌5%的净概率从18%升至39.7%，历史上读数超+1个标准差后SPX 1mo回报约4%，但波动率仍高于系统性加仓所需水平。个股上调GS（TP $1010）、EVR（TP $360）、AFRM（TP $90）至买入，LLY TP从$1625上调至$1720。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GS",
+        "EVR",
+        "AFRM",
+        "LLY"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "UBS"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "barclays-jpm-rates-2027",
+      "topic": "2027年利率/融资展望",
+      "topic_tag": "rates",
+      "title": "Barclays/JPM：2027年UST收益率\"高位但可持续\"，前松后紧",
+      "summary": "Barclays预计2027年底UST 2Y/10Y/30Y为4.5%/5.0%/5.4%，Q1仍有上行风险，Q2起消退；中性利率上调至3.5-3.75%。JPM Global Rates预计Fed 2026/12、2027/1、3月各加25bps至4.50-4.75%后按兵不动。JPM Funding：2027融资前松后紧，TGA先降后升，T-bill占比升至25%；回购/SOFR指标分化。",
+      "bullets": [
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "Barclays：2027底UST 2Y/10Y/30Y=4.5/5.0/5.4%",
+          "details": "预计2027年底UST 2Y/10Y/30Y为4.5%/5.0%/5.4%，Q1仍有加息和收益率上行风险、Q2起消退，2s10s年内由前端回落驱动陡峭化、10Y守在5%附近。长期名义中性利率上调至3.5%-3.75%（实际1.5%-1.75%），高于市场远期定价3.0%-3.5%；期限溢价则因久期供给减少、波动率下降、股债相关性改善而下行，两者相抵，收益率\"高位但更可持续\"。",
+          "important": true
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "2027净附息发行降至$1.03T，T-bill占可售债务25%",
+          "details": "2027年净附息发行从$1.19T降至$1.03T，净T-bill约$1.87T、占可售债务升至25%，10Y等价久期供给从$781B降至$620B（约-20%）；私人投资者持有约75%（十年前约50%），边际买家更价格敏感。AI是双向风险：capex持续收缩可令10Y跌向4.25%，生产率惊喜可推至5.5%；财政滑坡为期限溢价右尾，赤字/GDP每升1pp推高长端20-30bps，30Y互换利差公允-70至-75bps、现约-60bps，隐含赤字约5.5%。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM Funding：2027前松后紧，TGA先降后升",
+          "details": "2027年融资\"前松后紧\"：TGA从当前$892B降至3月$700B、8月$400B，年底回升至$1T；准备金从$3.002T升至9月$3.524T，年底回落至$2.803T。SOFR在Q3前多数时间低于IORB，Q4起更频繁高于IORB，CP/CD-OIS利差边际走阔；SRP可抑制回购利率过度上行，重启RMP非基准。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "2027货币市场供应+$1.9T；回购清算新规3月纳入SOFR",
+          "details": "2027年货币市场总供应（不含Fed）增$1.901T（约9%）至$21.972T，其中T-bill（不含SOMA）增$1.011T至$7.863T，而MMF资产仅增约$500B（6%），供需缺口扩大。回购清算新规约$300B将纳入SOFR计算、DVP占比升约5pp，日常影响有限；认为3月SOFR/FF基差定价偏低、有走阔空间（回归模型解释力71%）。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM Global Rates：Fed再加75bps至4.50-4.75%后按兵",
+          "details": "预计Fed 2026年12月、2027年1月和3月各加25bps至4.50%-4.75%后按兵不动；UST 2Y从4.61%升至Q1 4.90%、年底回落至4.60%，10Y从4.91%升至Q1 5.10%、年底4.95%，建议持有2s/5s平坦化并构建2s/5s/10s蝶式。2027年净私人借款$2.226T、约一半为T-bill，需求缺口$646B（2026年$615B）；预计债务上限2月底前触及，X日或在11月。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Barclays",
+        "JPM"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "db-gold-nov27",
+      "topic": "DB黄金展望",
+      "topic_tag": "rates",
+      "title": "DB：黄金牛市未结束，2027Q4目标$5000/oz",
+      "summary": "DB维持超共识看多：Gold 2027Q4目标$5000/oz、2028Q4 $6250/oz，较现货~$3640上行~35%、高于共识9%。Silver 2027Q4目标$57.5/oz（低于共识7%），10月以来跌33%，经波动率调整后周期性跑输Gold。近期暴跌被归于美元荒下市场功能障碍而非需求坍塌。",
+      "bullets": [
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB：Gold 2027Q4 $5000/oz，2028Q4 $6250/oz",
+          "details": "黄金牛市未结束，维持超共识看多：Gold 2027Q4目标$5000/oz、2028Q4 $6250/oz，较现货约$3640/oz上行约35%、高于共识9%；Silver 2027Q4目标$57.5/oz（低于共识7%），10月以来已跌33%、超卖，但经波动率调整后将周期性跑输Gold。",
+          "important": true
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "近期暴跌是美元荒导致的功能障碍，非需求坍塌",
+          "details": "近期暴跌是美元荒下的市场功能障碍而非需求坍塌：ETF持仓未现2013式清算，卖盘主要来自杠杆基金和趋势交易者；2026年金价与实际利率重新挂钩源于金融需求主导和极端持仓，2020年以来实际利率解释力已大幅下降。四大驱动为美债熊市（实际回撤超过1970年代）、地缘碎片化下的储备多元化、价值储藏功能捕获和流动性修复。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "历史上Fed高波动中加息多为周期最后一次",
+          "details": "历史上Fed在高波动和商品下跌中加息（2000年5月、2006年6月、2018年12月）均为该轮最后一次加息，金价对应局部或周期低点；美国净利息支出占联邦收入约20%、为二战后新高，继续加息将加大财政和就业压力，市场对2028年宽松的预期将逐步支撑黄金。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GLD",
+        "SLV"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Deutsche Bank"
+      ],
+      "date": "2026-12-01",
+      "image_urls": []
+    },
+    {
+      "id": "hsbc-multi-asset-nov27",
+      "topic": "HSBC Multi-Asset",
+      "topic_tag": "macro-other",
+      "title": "HSBC：延长股票超配，仓位发出强买信号",
+      "summary": "HSBC：系统化投资者仓位降至接近\"解放日\"低点，1mo去杠杆为2020年3月以来最大。Fed鹰派表态近2023初以来最强，12月鸽派意外门槛低。配置：全球股票+5%、美股+3%、EM股票+1%、Gold+1%、EM美元债超配；DM政府债-3%、现金-5%。SPX自10/6峰值跌幅2/3来自NVDA/MU/AVGO。",
+      "bullets": [
+        {
+          "actor": "HSBC",
+          "actor_type": "Analyst",
+          "text": "HSBC：系统化仓位降至近\"解放日\"低点，强买信号",
+          "details": "短期情绪与仓位框架发出强烈买入信号，延长股票超配、预计年底前反弹：系统化投资者（CTA、动量、波动率目标、风险平价）仓位降至接近解放日低点，1mo去杠杆幅度为2020年3月以来最大，动量信号对美股尤其科技接近最大空头，跨资产看跌/看涨比、VIX期货曲线倒挂等指标处多年低点；SPX自10/6峰值以来市值跌幅近三分之二来自NVDA、MU、AVGO，调整高度集中。",
+          "important": true
+        },
+        {
+          "actor": "HSBC",
+          "actor_type": "Analyst",
+          "text": "Fed鹰派近2023初以来最强，12月鸽派意外门槛低",
+          "details": "Fed鹰派表态接近2023年初以来最强，12月鸽派意外门槛低，裂解价差和食品价格下跌将缓解未来数月通胀数据，可能形成12月金发姑娘背景；但美国劳动力仪表盘重新走强、AI相关进口价格压力仍高，H1 UST和DM收益率区间震荡。",
+          "important": false
+        },
+        {
+          "actor": "HSBC",
+          "actor_type": "Analyst",
+          "text": "配置：全球股+5%、美股+3%、Gold+1%、DM债-3%、现金-5%",
+          "details": "配置：全球股票超配+5%、美股+3%、EM股票+1%，维持美国和亚洲最大超配、关闭欧股低配；Gold上调至超配+1%，延长EM美元债超配；资金来自DM政府债低配-3%（JGB-2%、欧元区核心-1%），现金低配-5%。主要风险是长线仓位仍未到2022/23年悲观水平，进一步出清空间有限。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AVGO"
+      ],
+      "image_indexes": [
+        4
+      ],
+      "importance": 2,
+      "sources": [
+        "HSBC"
+      ],
+      "date": "2026-12-01",
+      "image_urls": [
+        "/uploads/2026-12-01/a83a8568ff27.jpg"
+      ]
+    },
+    {
+      "id": "credit-spreads-ccc-nov27",
+      "topic": "信用利差/高收益",
+      "topic_tag": "rates",
+      "title": "CCC级高收益有效收益率飙至18.7%；信用利差走阔",
+      "summary": "CCC及以下级美国高收益公司债有效收益率升至18.7%，接近2020年峰值19.8%，远高于2022年17.2%、2025年峰值15.2%与近期低点12.0%。企业信用利差（ICE BofAML口径）回升，高收益利差近月回拉至约350bps区域。",
+      "bullets": [
+        {
+          "actor": "Fed/ICE Data",
+          "actor_type": "新闻",
+          "text": "CCC级高收益收益率升至18.7%，逼近2020峰值",
+          "details": "CCC及以下级美国高收益公司债有效收益率升至18.7%，接近2020年峰值19.8%。历史对比：2022年17.2%、2025年峰值15.2%、近期低点12.0%、2021年低点6.5%。数据来源：Federal Reserve, ICE Data Indices（经TKL图表）。",
+          "important": true
+        },
+        {
+          "actor": "ICE BofAML",
+          "actor_type": "新闻",
+          "text": "企业信用利差回升，高收益OAS反弹",
+          "details": "Corporate Credit Spreads（截至11/26）：高收益OAS近月反弹至约350bps（高于近年低点约300bps），投资级OAS维持约80-90bps较低水平；利差水平仍远低于2009年峰值（HY~2000bps，IG~640bps）与2020年（HY~880bps，IG~300bps）（Scott Grannis blog）。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "HYG",
+        "JNK"
+      ],
+      "image_indexes": [
+        0,
+        6
+      ],
+      "importance": 2,
+      "sources": [
+        "Federal Reserve",
+        "ICE BofAML",
+        "The Kobeissi Letter"
+      ],
+      "date": "2026-12-01",
+      "image_urls": [
+        "/uploads/2026-12-01/787db3178c9e.jpg",
+        "/uploads/2026-12-01/4fa8a39d848b.jpg"
+      ]
+    },
+    {
+      "id": "gasoline-crack-spread-nov27",
+      "topic": "汽油裂解价差",
+      "topic_tag": "oil",
+      "title": "RBOB-WTI裂解价差近几个月显著回落",
+      "summary": "JPM：RBOB汽油与WTI原油价差（周度）近几个月快速回落，从26年秋约$60峰值回落至约$20-22水平，接近2024-25大部分时间的中枢区间。",
+      "bullets": [
+        {
+          "actor": "JPM Global Research",
+          "actor_type": "Analyst",
+          "text": "RBOB-WTI裂解价差从~$60回落至~$20",
+          "details": "Gasoline crack spreads have been falling over the last few months：RBOB汽油与WTI原油价差（周度）从26年峰值约$60-63回落至近期约$20-22，接近2022-25中枢区间，远低于2022年春约$60峰值与2023年中约$44高点（J.P. Morgan Global Research, J.P. Morgan Asset Management）。",
+          "important": true
+        },
+        {
+          "actor": "HSBC",
+          "actor_type": "Analyst",
+          "text": "裂解价差与食品价格下跌将缓和未来通胀",
+          "details": "HSBC指出，裂解价差和食品价格下跌将缓解未来数月通胀数据，可能形成12月金发姑娘背景，支持12月FOMC鸽派意外门槛走低。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "USO",
+        "UGA"
+      ],
+      "image_indexes": [
+        5
+      ],
+      "importance": 1,
+      "sources": [
+        "JPM"
+      ],
+      "date": "2026-12-01",
+      "image_urls": [
+        "/uploads/2026-12-01/c8c8d64cbb60.png"
+      ]
+    },
+    {
+      "id": "sp500-tech-weight-nov27",
+      "topic": "标普500科技权重",
+      "topic_tag": "earnings",
+      "title": "GS：科技+通信权重创纪录，市值45%、盈利43%",
+      "summary": "Goldman Sachs Exhibit 13：标普500中科技与通信服务板块合计市值权重升至45%、盈利权重43%，均创纪录新高，超过2000年科技泡沫峰值（市值约42%）。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "科技+通信权重创新高：市值45%、盈利43%",
+          "details": "GS Exhibit 13：标普500中Information Technology与Communication Services板块合计权重创纪录新高：市值权重升至45%、盈利权重43%，超过2000年科技泡沫峰值（市值~42%）。1980年二者合计权重约15-18%（Compustat, Goldman Sachs Global Investment Research，经ISABELNET）。",
+          "important": true
+        },
+        {
+          "actor": "HSBC",
+          "actor_type": "Analyst",
+          "text": "SPX 10/6以来跌幅近2/3来自NVDA/MU/AVGO",
+          "details": "HSBC指出，SPX自10/6峰值以来市值跌幅近三分之二来自NVDA、MU、AVGO，显示科技权重上升同时也放大指数波动的集中度。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "XLK",
+        "XLC"
+      ],
+      "image_indexes": [
+        5
+      ],
+      "importance": 1,
+      "sources": [
+        "Goldman Sachs"
+      ],
+      "date": "2026-12-01",
+      "image_urls": [
+        "/uploads/2026-12-01/c8c8d64cbb60.png"
+      ]
+    }
+  ]
+}
