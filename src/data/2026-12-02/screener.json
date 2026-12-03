@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-02T21:31:43+00:00",
+  "source": "polygon.io + claude",
+  "ref_date": "2026-12-02",
+  "filter": {
+    "min_dollar_volume_usd": 300000000,
+    "min_d1_pct": 15.0,
+    "min_w1_pct": 40.0,
+    "min_market_cap_usd": 1000000000,
+    "universe_size": 12713,
+    "partial_pass": 9,
+    "with_carryover": 15,
+    "after_full_check": 6
+  },
+  "rows": [
+    {
+      "tk": "SMMT",
+      "nm": "Summit Therapeutics Inc. Common Stock",
+      "industry": "",
+      "days_remaining": 1,
+      "initial_days": 1,
+      "d1": 17.9,
+      "w1": 161.5,
+      "market_cap_bn": 22.15,
+      "dollar_vol_bn": 0.71,
+      "w1_avg_dollar_vol_bn": 0.54,
+      "reason": "",
+      "main_business": "研发治疗严重感染性疾病的新型抗生素"
+    },
+    {
+      "tk": "ARGX",
+      "nm": "argenx SE American Depositary Shares",
+      "industry": "",
+      "days_remaining": 1,
+      "initial_days": 1,
+      "d1": 16.1,
+      "w1": 16.8,
+      "market_cap_bn": 72.05,
+      "dollar_vol_bn": 1.36,
+      "w1_avg_dollar_vol_bn": 0.53,
+      "reason": "",
+      "main_business": "研发抗体药物治疗重症肌无力等罕见自身免疫疾病"
+    },
+    {
+      "tk": "CBRS",
+      "nm": "Cerebras Systems Inc. Class A Common Stock",
+      "industry": "",
+      "days_remaining": 2,
+      "initial_days": 3,
+      "d1": 4.7,
+      "w1": 36.4,
+      "market_cap_bn": 29.72,
+      "dollar_vol_bn": 1.56,
+      "w1_avg_dollar_vol_bn": 1.59,
+      "reason": "",
+      "main_business": "研发全球最大AI芯片及超级计算系统，提供AI训练与推理基础设施"
+    },
+    {
+      "tk": "HUT",
+      "nm": "Hut 8 Corp. Common Stock",
+      "industry": "",
+      "days_remaining": 2,
+      "initial_days": 3,
+      "d1": 4.7,
+      "w1": 39.2,
+      "market_cap_bn": 8.38,
+      "dollar_vol_bn": 0.35,
+      "w1_avg_dollar_vol_bn": 0.34,
+      "reason": "",
+      "main_business": "整合电力与算力基础设施从事比特币挖矿业务"
+    },
+    {
+      "tk": "ANT",
+      "nm": "Anthropic, PBC Class A Common Stock",
+      "industry": "",
+      "days_remaining": 1,
+      "initial_days": 3,
+      "d1": 0.9,
+      "w1": 35.0,
+      "market_cap_bn": 1494.12,
+      "dollar_vol_bn": 14.3,
+      "w1_avg_dollar_vol_bn": 22.43,
+      "reason": "",
+      "main_business": "开发企业级Claude人工智能大模型及应用"
+    },
+    {
+      "tk": "BE",
+      "nm": "Bloom Energy Corporation",
+      "industry": "",
+      "days_remaining": 3,
+      "initial_days": 3,
+      "d1": -0.6,
+      "w1": 47.7,
+      "market_cap_bn": 66.76,
+      "dollar_vol_bn": 3.72,
+      "w1_avg_dollar_vol_bn": 4.57,
+      "reason": "",
+      "main_business": "设计制造固体氧化物燃料电池发电系统"
+    }
+  ]
+}

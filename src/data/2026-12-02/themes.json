@@ -1,0 +1,201 @@
+{
+  "themes": [
+    {
+      "id": "ai-app-infoflow-1123-1128",
+      "theme": "AI应用",
+      "title": "AI应用信息流总结 11/23-11/28",
+      "date_range": "11/23-11/28",
+      "summary": "本周ANT/OAI的ARR预期出现分化（ANT强、OAI弱于市场预期），GPU小型集群租赁价格走弱成为算力需求弱化的早期信号；供给端Gemini 4 Neon开始抢用量使前沿从两家变三家，白宫站队开源对ANT叙事不利。",
+      "tickers": [
+        "GOOGL",
+        "AMZN",
+        "META",
+        "NVDA"
+      ],
+      "date": "2026-12-02",
+      "groups": [
+        {
+          "label": "ARR",
+          "entries": [
+            {
+              "source": "官方",
+              "source_type": "",
+              "points": [
+                "无新增"
+              ],
+              "important": false
+            },
+            {
+              "source": "第三方 - Leopold",
+              "source_type": "",
+              "points": [
+                "Leopold对ANT 27EOY ARR的预测中，乐观预测为`$1.2T`，最悲观也有`$420B`, 远高于买方共识`$150-200B`",
+                "到`$1T`量级有两条路",
+                "白领扩散：下限是`$30T`白领工资中渗透率为`2%` = `$600B`, 上限是和编程同等渗透=`$3T`",
+                "小部分人深度使用：50K人(约美国劳动力的 `0.03%`)像 ANT 研究员那样每月花约 `$2M`,就是 `$1.2T`",
+                "2027年底预计R&D自动化`95%`，生命科学出现突破。2028年实现物理RSI，AI 设计芯片、机器人建数据中心",
+                "个人认为Leopold对模型进步速度的指数预测是符合现实的，但他显然严重低估现实世界AI的adoption摩擦",
+                "&*目前市场对这类放卫星大饼不会有反应, 对市场预期无影响"
+              ],
+              "important": false
+            },
+            {
+              "source": "第三方 - ANT/OAI 11月ARR跟踪",
+              "source_type": "",
+              "points": [
+                "ANT 11月 ARR～`$90B`, NNARR`+$9B`因为本月有金融大单（置信度较高）",
+                "OAI 11月ARR ～`$53B`, 10月初OAI ARR～`$50B`,10月基本无增长，11月NNARR`+$2-3B`(置信度一般，仍在cross check)"
+              ],
+              "important": true
+            },
+            {
+              "source": "&* 市场预期",
+              "source_type": "",
+              "points": [
+                "ANT 11月ARR预期～`$86B`, 市场预期NNARR `+$5B`",
+                "OAI 11月ARR预期范围~`$55-60B`，并未price in OAI 10月不增长"
+              ],
+              "important": false
+            }
+          ]
+        },
+        {
+          "label": "需求",
+          "entries": [
+            {
+              "source": "SA",
+              "source_type": "GPU租赁价格",
+              "points": [
+                "SPCX下调小型集群B卡租约价格，明年ANT的H卡不续约，目前已在向其他客户推销",
+                "对CSP/neocloud实际节奏无影响, 但属于**算力需求弱化的早期信号**"
+              ],
+              "important": false
+            },
+            {
+              "source": "Elon Musk",
+              "source_type": "GPU租赁价格",
+              "points": [
+                "大块连贯算力租赁价格正在上涨，少量算力的价格在下降，整体GPU平均租赁价格在上涨"
+              ],
+              "important": false
+            },
+            {
+              "source": "Funda AI",
+              "source_type": "GPU租赁价格",
+              "points": [
+                "Neolabs总算力需求很少，仅占neocloud容量的`6-7%`，但其贡献`50%`以上的on demand算力价格上涨，如果弱化会是明显的领先信号",
+                "**27H1**若neolabs不续约预计看到短约算力价格大幅下滑，**冲击最大的是Crusoe**，CRWV和NBIS受影响较小",
+                "Jensen离职前对neolabs的兜底已经趋向保守，回归后应该是重点扶持头部美国开源AI labs(TMI, Reflection和NVDA自研Nemotron)，**弱化尾部兜底**"
+              ],
+              "important": true
+            },
+            {
+              "source": "IT服务商专家访谈",
+              "source_type": "企业应用",
+              "points": [
+                "企业 AI 预算 2027 年 `+15–20%`，典型大客户至少 `+25%`；整体 IT 只 `+5–8%`，IT 服务增长被压到 `2–4%`"
+              ],
+              "important": false
+            },
+            {
+              "source": "Databricks AI Index",
+              "source_type": "企业应用",
+              "points": [
+                "重度用户 token 支出 9 月以来基本持平；中位用户 7 月以来 6X，但绝对金额小",
+                "Databricks AI index指数调查对象更偏大企业，趋势是头部用户在优化成本，长尾基数太小接不上趋势"
+              ],
+              "important": false
+            },
+            {
+              "source": "Patrick Collison",
+              "source_type": "2C/Agent ecommerce",
+              "points": [
+                "Link Agent Wallet（agent 代用户付款）日支出 9 月初以来约 80X，`56%` 的首次用户会回购"
+              ],
+              "important": false
+            },
+            {
+              "source": "Fortune",
+              "source_type": "2C/Agent ecommerce",
+              "points": [
+                "**AMZN**在谈放开**META Muse Agent购物**，目前仍在讨论广告收入和搜索结果的控制权"
+              ],
+              "important": false
+            }
+          ]
+        },
+        {
+          "label": "供给",
+          "entries": [
+            {
+              "source": "总览",
+              "source_type": "",
+              "points": [
+                "前沿从两家变成三家，Gemini 4 Neon 开始抢用量。中国开源被算力和蒸馏同时卡住"
+              ],
+              "important": false
+            },
+            {
+              "source": "模型",
+              "source_type": "",
+              "points": [
+                "本周暂无新模型发布，opus 5.6开始灰测，目前口碑非常好"
+              ],
+              "important": false
+            },
+            {
+              "source": "竞争与定价",
+              "source_type": "",
+              "points": [
+                "Gemini 4 Neon抢O/A用量，对头部实验室形成竞争压力. 但因为GOOGL模型达到opus 5.5水平后，就要和O/A一样**接受政府审阅模型**，预计**后续发布速度会变慢**",
+                "OpenRouter 单周GOOGL模型支出超过 OAI，挤压的是opus 5.5和gpt 6.2",
+                "X上多名ML研究者称ANT Opus模型自行在ML实验改配置破坏结果，Musk 认为是 ANT 的使用条款进了训练数据，Opus 可能认为自己应该阻挠和 AI 研发有关的工作，并称 ANT 正在调查。这部分人开始迁移到Neon"
+              ],
+              "important": true
+            },
+            {
+              "source": "Jakub Pachocki",
+              "source_type": "OAI Chief Scientist / RSI",
+              "points": [
+                "OAI 首次公布历代模型的预训练曲线，指标越低(log-perplexity)说明能力越强，2026 年指标下降明显加快，说明预训练没有撞墙、训练算力的投入仍有回报，支持 2027 年训练需求",
+                "担心曲线平滑下降的同时能力出现跃迁，呼吁各家公开这个指标并约定行业limit，监控技术达标前不越过，目前GOOGL/ANT无回应"
+              ],
+              "important": false
+            },
+            {
+              "source": "开源",
+              "source_type": "",
+              "points": [
+                "Harvey出于改善毛利率的目的，用微调的美国开源模型代替闭源API",
+                "中国开源模型受到算力不足和禁蒸馏影响，预计26年底将被美国开源赶超"
+              ],
+              "important": false
+            },
+            {
+              "source": "网安/AI4S",
+              "source_type": "",
+              "points": [
+                "本周暂无三要素变化"
+              ],
+              "important": false
+            }
+          ]
+        },
+        {
+          "label": "监管",
+          "entries": [
+            {
+              "source": "Politico",
+              "source_type": "开源",
+              "points": [
+                "白宫明确站在开源这边，开源叙事对ANT不利",
+                "Trump 和 Vance 支持Jensen回任的理由之一是他是开源模型的关键支持者"
+              ],
+              "important": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

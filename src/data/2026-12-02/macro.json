@@ -1,0 +1,482 @@
+{
+  "topics": [
+    {
+      "id": "nvidia-congress-hearing-dec3",
+      "topic": "黄仁勋国会听证/Nvidia",
+      "topic_tag": "policy",
+      "title": "黄仁勋众院外委会作证引发监管升温担忧",
+      "summary": "众院外委会聚焦Nvidia对华芯片销售、黄仁勋婚外情报告、安全许可等问题，黄多次回答不知道或不记得。主席Mast指控其\"故意视而不见\"，DOJ向Nvidia发出传票将其作为证人。Kimberly Powell休假并被移出华盛顿会议名单。",
+      "bullets": [
+        {
+          "actor": "Mast（众院外委会主席）",
+          "actor_type": "US-Congress",
+          "text": "指控黄仁勋对芯片与国安交叉存在\"故意视而不见\"",
+          "details": "众院外委会主席Mast称黄仁勋在议员提问时\"over and over and over again\"回答不知道或不记得，并称其对芯片与国家安全的交叉存在\"willful blindness\"；称不能确信没有国安相关知识产权落入中方之手，也不希望Nvidia掌门人支持向中国卖Blackwell。",
+          "important": true
+        },
+        {
+          "actor": "黄仁勋",
+          "actor_type": "Corporate",
+          "text": "书面陈述称Nvidia遵守出口管制，不知Alice Huang是间谍",
+          "details": "Jensen书面陈述：Nvidia遵守出口管制，不知Alice Huang是间谍。众院外委会公布的要点：卖给Megaspeed多少芯片、婚外情是否按规定报告、安全许可级别等问题，均答不知道或不记得；出口合规称由法务总顾问负责。",
+          "important": false
+        },
+        {
+          "actor": "Meeks（众院外委会）",
+          "actor_type": "US-Congress",
+          "text": "称黄既未主张行政特权也未援引第五修正案",
+          "details": "可能接任众院外委会主席的Meeks称，黄既未主张行政特权也未援引第五修正案。白宫要求黄仁勋作证\"thoughtful\"，美方芯片分成原为50%、被谈到25%。",
+          "important": false
+        },
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "DOJ近几周向Nvidia发出传票，Nvidia被视为证人",
+          "details": "Bloomberg：DOJ近几周向Nvidia发出传票，Nvidia被视为证人。",
+          "important": false
+        },
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "Kimberly Powell休假，被移出华盛顿会议演讲名单",
+          "details": "知情人士对彭博表示，英伟达医疗健康副总裁Kimberly Powell正在休假，自其与黄仁勋婚外情报道出现后未再出现在办公室。她也被移出本周华盛顿会议的演讲名单；Powell与英伟达未立即置评。",
+          "important": false
+        },
+        {
+          "actor": "海榕财富风险投研",
+          "actor_type": "KOL",
+          "text": "KOL称听证高举轻放、监管加码概率高",
+          "details": "海榕财富风险投研：听证结果高举轻放、靴子落地、监管加码概率高；未来72小时只要媒体别再爆出黑料就翻篇，市场切换到12月9日美联储发言。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Bloomberg",
+        "众院外委会"
+      ],
+      "date": "2026-12-02",
+      "image_urls": []
+    },
+    {
+      "id": "us-iran-talks-collapse-dec3",
+      "topic": "美伊谈判",
+      "topic_tag": "geo",
+      "title": "Trump宣布放弃与伊朗所有谈判",
+      "summary": "特朗普称放弃与伊朗所有谈判、不以任何方式寻求协议。WSJ数据显示霍尔木兹活跃拖船数同比2月少15%，日拖带费率上升。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "宣布放弃与伊朗的所有谈判",
+          "details": "Trump称放弃与伊朗的所有谈判，\"不以任何方式、任何形式寻求协议\"。",
+          "important": true
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "11月霍尔木兹一带活跃拖船数较2月少15%",
+          "details": "WSJ：11月霍尔木兹一带活跃拖船数较2月少15%，日拖带费率上升。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-02",
+      "image_urls": []
+    },
+    {
+      "id": "congress-leadership-baaja-dec3",
+      "topic": "国会立法/领导层",
+      "topic_tag": "policy",
+      "title": "众院通过BAAJA许可改革；舒默连任参院民主党领袖",
+      "summary": "众院以249-176通过许可改革法案BAAJA送总统签署。Schumer连任参院民主党领袖，Schatz任党鞭。",
+      "bullets": [
+        {
+          "actor": "美国众议院",
+          "actor_type": "US-Congress",
+          "text": "以249-176通过BAAJA许可改革法案",
+          "details": "众院以249-176通过许可改革法案BAAJA，送Trump签署。",
+          "important": true
+        },
+        {
+          "actor": "参议院民主党",
+          "actor_type": "US-Congress",
+          "text": "Schumer连任参院民主党领袖，Schatz任党鞭",
+          "details": "Schumer连任参院民主党领袖，Schatz任党鞭。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-02",
+      "image_urls": []
+    },
+    {
+      "id": "repo-funding-stress-dec3",
+      "topic": "回购市场/流动性",
+      "topic_tag": "fed",
+      "title": "月末回购压力：SOFR高于常备便利利率",
+      "summary": "月末银行向Fed回购便利借$65B，SOFR高于常备便利利率。DB预计Fed从12月起恢复RMP至4月、节奏比去年温和。",
+      "bullets": [
+        {
+          "actor": "美联储/市场",
+          "actor_type": "Central-Bank",
+          "text": "银行向Fed回购便利借$65B，SOFR高于SRF利率",
+          "details": "月末回购压力：银行向Fed回购便利借$65 billion，SOFR高于常备便利利率。",
+          "important": true
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "预计Fed 12月起恢复RMP至4月，四期分别买$10B/$25B/$40B/$40B",
+          "details": "DB预计Fed从12月起恢复RMP至4月、节奏比去年温和，未来四期分别购买$10B、$25B、$40B、$40B，若12月T-bill偿付期回购利率仍高可能上调。依据是11月末SOFR相对目标区间和SRF用量均升至去年年末以来最高、EFFR小幅走高，且债务上限时点可能使准备金在4月税季降至极低水平。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "回购对T-bill供给敏感性重新上升",
+          "details": "回购对T-bill供给的敏感性重新上升：Fed 8月暂停RMP的理由是回购对供给不敏感，但近两个月大量净发T-bill时回购需求同步上升，不像夏季有融资需求下降抵消。杠杆需求或已在10月触底，资管MBS超配解除接近尾声，明年资管期货需求回升将提升基差交易吸引力，2027Q1回购需求有上行风险。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Deutsche Bank"
+      ],
+      "date": "2026-12-02",
+      "image_urls": []
+    },
+    {
+      "id": "ai-capex-employment-dec3",
+      "topic": "AI投资/就业影响",
+      "topic_tag": "ai",
+      "title": "GS：AI投资周期仍强，就业冲击开始宏观可见",
+      "summary": "GS测算2026年全球AI相关capex超$1T，美国AI相关硬件投资占GDP 2.1%。AI采用率升至25%，非制造业AI暴露子行业就业与失业率显著相关，营销、客服、科技岗位承压。OpenAI估值和融资进程均遇阻。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "2026全球AI capex超$1T；美国AI硬件投资占GDP 2.1%",
+          "details": "AI投资周期仍强但略低于隐含规模：2026年全球AI相关公司capex超$1T，低于毛利预测修正和国民账户/贸易数据推算的$1.1T；美国国民账户AI相关硬件投资3mo年化均值$697B、占GDP 2.1%，计算机存储设备投资近3mo继续加速，台湾科技出口10月mom +$6.6B至$73B。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "11月美国企业AI采用率25.0%，预计6mo后28.2%",
+          "details": "人口普查局BTOS显示11月美国企业AI采用率25.0%（mom +0.4pp），预计6mo后28.2%，比六个月前企业自身预期高2.3pp；云计算和出版子行业超60%，信息业55%企业预计6mo内使用，少于10人小企业增长放缓，250人以上企业过半预计使用。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "AI就业冲击宏观层面可见，年轻科技工人失业率上升",
+          "details": "AI就业影响开始在宏观层面可见：非制造业子行业AI采用率与就业增长负相关、与失业率正相关且统计显著，营销、平面设计、客服等岗位承压，年轻科技工人失业率上升；10月AI相关裁员1200人，2023年5月以来累计208K。反向看数据中心相关建筑岗位2022年以来增319K，电气承包商就业yoy +4.4%（整体建筑+1.5%）；生产率微观提升23%-32%，但宏观外溢仍温和，公司层面AI暴露与利润率增长无显著关系。",
+          "important": true
+        },
+        {
+          "actor": "Nvidia CFO Kress",
+          "actor_type": "Corporate",
+          "text": "超大云厂商合约超$2.5T，下财年增长展望75%",
+          "details": "Nvidia CFO Kress在UBS会议：超大云厂商合约超$2.5 trillion，下财年增长展望75%。",
+          "important": false
+        },
+        {
+          "actor": "Nvidia/SpaceX",
+          "actor_type": "Corporate",
+          "text": "发布太空计算平台Kyber Galaxy，2027年发射",
+          "details": "Nvidia与SpaceX发布太空计算平台Kyber Galaxy，2027年开始发射。",
+          "important": false
+        },
+        {
+          "actor": "Amazon",
+          "actor_type": "Corporate",
+          "text": "发布开源权重大模型Ergo：1.1T参数MoE",
+          "details": "Amazon发布开源权重大模型Ergo：1.1T参数MoE、每token激活55B。",
+          "important": false
+        },
+        {
+          "actor": "FT",
+          "actor_type": "新闻",
+          "text": "OpenAI难以按$1.25T估值完成$20B融资，IPO推迟至2027H1",
+          "details": "FT：OpenAI难以按$1.25T估值完成$20B融资，上市推迟到2027年上半年。",
+          "important": false
+        },
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "腾讯/阿里/字节将部分27年英伟达预算转向国产芯片",
+          "details": "路透援引知情人士称，在美国远程算力限制后，腾讯、阿里巴巴与字节跳动正将部分2027年英伟达预算转向国产芯片。腾讯或将其原计划至少人民币300亿元（$4.2bn）的英伟达相关支出中最多一半转向国产。",
+          "important": false
+        },
+        {
+          "actor": "Hedgie",
+          "actor_type": "KOL",
+          "text": "KOL称OpenAI资金链为IOU，算力承诺=今年收入的21年",
+          "details": "Hedgie：OpenAI的资金链是一串IOU，损失最终落到SoftBank、Oracle和债券、养老基金。OpenAI每收入$1花约$2.30，算力承诺约等于今年收入的21 years；Nvidia投OpenAI、OpenAI买Nvidia芯片、Oracle借钱建数据中心。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "AMZN",
+        "ORCL"
+      ],
+      "image_indexes": [
+        0,
+        1
+      ],
+      "importance": 3,
+      "sources": [
+        "Goldman Sachs",
+        "FT",
+        "Bloomberg",
+        "路透"
+      ],
+      "date": "2026-12-02",
+      "image_urls": [
+        "/uploads/2026-12-02/78a19bff72d4.png",
+        "/uploads/2026-12-02/09c7a364075a.png"
+      ]
+    },
+    {
+      "id": "sellside-outlook-2027-dec3",
+      "topic": "卖方观点",
+      "topic_tag": "earnings",
+      "title": "卖方2027展望：BofA SPX 7800、Nomura看中性4.5-4.75%",
+      "summary": "BofA给出SPX 2027年底目标7800、EPS增14%、Brent $80基准。Nomura认为Fed 4.50%-4.75%为中性利率、UST 10Y均衡5.00-5.25%。JPM看多1Q27农产品尤其棕榈油。BofA另一篇看多30Y互换利差。",
+      "bullets": [
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "SPX 2027年底目标7800，EPS增速降至14%",
+          "details": "BofA Top 10 Calls：2027年全球GDP 3.4%（2026年3.5%），AI capex是最大双刃剑，叙事崩溃将拖累美国和全球衰退，通胀仅从3.1%降至2.9%。SPX 2027年底目标7800，EPS增速由35%放缓至14%（约$420），纳指BRI未破0.8泡沫阈值，估值远未到互联网泡沫水平；另一处写SPX约7777（原文两处不一致）。低配欧股，STOXX 600目标570（约-10%），欧洲ERP 4.2%为20年低点。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "利率熊平：12月/1月/3月各加25bps，UST 10Y年底4.75%",
+          "details": "利率熊平：预计Fed在12月、1月、3月各加25bps，UST 10Y年底4.75%、上半年风险偏上，交易建议支付前端、接受后端做平曲线。美国IG总回报+8.7%，EM本币债约11%，1Q加息和强美元或带来波动；战术上等恐惧显现后买入芯片、商品、加密和消费股。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "商品：Brent基准$80，看多铜和玉米",
+          "details": "商品偏好金属和谷物、对油中性：Brent基准$80/bbl，和平/现状/战争情景$70/$100/$130/bbl，2-8月库存降507M桶缓冲了经济；看多铜（美国持有超1.7Mt精炼铜，中国和LME库存紧张，TC/RC大降），玉米春季回到$5/bu（现约$4.40/bu）。",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "中性利率4.50-4.75%，UST 10Y均衡5.00-5.25%",
+          "details": "市场在寻找中性利率，目前倾向Fed政策利率4.50%-4.75%可让含AI投资在内的美国经济进入可持续巡航速度，对应UST 10Y均衡收益率5.00%-5.25%；未来6mo加息预期已超过10月股市大跌前峰值，但更远期限回落，6mo后政策利率预期略降，显示市场更担心衰退。AI投资若继续加速需上调终端利率，若信贷收缩则转向定价降。",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "市场定价12月加息概率112%",
+          "details": "市场定价12月加息概率112%，1月和3月连续加息概率均超70%；UST曲线熊平，10Y实际利率2.88%、BEI 2.17%，2y远期OIS 4.69%，VIX 19.2、MOVE 90.6。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "债务可持续性拆成存量和久期，继续看多30Y互换利差",
+          "details": "债务可持续性应拆成存量和久期两个问题：存量是财政与宏观问题，久期是市场能吸收多少利率风险的问题，财政部可在财政前景不变下大幅改变市场需吸收的久期，BofA预计财政部最终会朝降久期方向迈出更大步伐，继续看多30Y互换利差。附息国债余额占GDP从2008年前约30%升至70%以上后互换利差由正转负；30Y-1M国债利差124bps对30Y-1M OIS 57bps，67bps贴水为全球最便宜长端；每$1B面值30Y DV01约$1.6M、1M T-bill约$0.01M，相差160倍。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "\"T-bill过多\"是误解，建议用总DV01衡量",
+          "details": "\"T-bill过多\"是误解：前端投资者基础内生于前端供给，政府型货币基金与T-bill历史上同步增长；提高T-bill占比可同时减少国债回购融资需求、增加融资供给并释放交易商资本，缓解回购压力，减少对RMP、SRF的依赖。建议把总DV01而非债务/GDP作为衡量指标，财政部将久期作为独立政策变量并开设电子反向询价窗口。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "12月G20特朗普习近平会晤为关键看点",
+          "details": "DB Geopolitics：12月关键看12/14-15迈阿密G20上特朗普与习近平第四次会晤，用以判断将于2027年1/10到期的中美贸易休战能否延续，以及关税、投资和中国关键矿产出口管制是否进一步松动；普京若出席，俄乌和核军控议题将与中美争夺焦点。预计12月通过的NDAA可能扩大对华芯片限制；中国12月上半月政治局会议和中央经济工作会议将聚焦技术自主。俄乌11月阿布扎比谈判为九个月来首次直接接触，顿巴斯领土仍是障碍。欧盟已提名德科斯接替拉加德任ECB行长。",
+          "important": false
+        },
+        {
+          "actor": "JPMorgan",
+          "actor_type": "Analyst",
+          "text": "看多1Q27农产品尤其棕榈油，玉米风险被低估",
+          "details": "JPM Ags Strategy：预计农产品价格在1H27尤其1Q上涨。非商业投资者农产品期货期权由10月初净多666K手转为11/17净空159K手，6wk摆动约826K手，极端空头叠加基本面收紧为1Q轧空创造条件。棕榈油为2H27最高信念看多：印尼B50推高国内消费，印尼产量-6%至44.1Mt，马来西亚库存从10月纪录3.62Mt降至年度末1.5Mt；MDEB 2027年均价MYR5100/t。玉米2026/27年为2003/04年以来最大赤字、库存-8%至11年低位，但投机净空近180K手；CBOT 2027年均价485c/bu。糖赤字由5.7Mt扩至7.3Mt，ICE #11 2027年20.5c/lb；CBOT小麦2027年610c/bu；大豆2027年1240c/bu。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY"
+      ],
+      "image_indexes": [
+        3
+      ],
+      "importance": 3,
+      "sources": [
+        "BofA",
+        "Nomura",
+        "Deutsche Bank",
+        "JPMorgan"
+      ],
+      "date": "2026-12-02",
+      "image_urls": [
+        "/uploads/2026-12-02/e795d0319e33.png"
+      ]
+    },
+    {
+      "id": "kol-views-dec3",
+      "topic": "KOL观点",
+      "topic_tag": "macro-other",
+      "title": "KOL：Fed hike到出事、12月FOMC关键、科技熊市争论",
+      "summary": "多位KOL围绕Fed路径、市场周期后段、科技熊市是否开启、OpenAI资金链等议题发声。观点分化：技术面偏多但担忧盈利预期下调，交易层面建议减半导体、等板块转弱做空。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "市场认为Fed会一直hike直到出事",
+          "details": "Joseph Wang：市场眼中Fed会一直hike直到出事，现在买股票等于与Fed作对，股价走高或经济数据走强只会让市场定价更多hikes。他本人不担心未来几年美国通胀：有强烈政治动机处理；美国税负相对低，税收工具可用；家庭有大量股票财富可以被快速削减。",
+          "important": true
+        },
+        {
+          "actor": "Danny Dayan",
+          "actor_type": "KOL",
+          "text": "债市无视经济、跟着股票交易",
+          "details": "Danny Dayan：市场被训练成认为股市小幅回调Fed就会让步，所以债市无视经济、跟着股票交易。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "市场周期进入后段，AI与非AI差距六个月收窄",
+          "details": "Jurrien Timmer：市场周期（不是经济周期）进入后段，周期和长期上升趋势仍在，但面临金融条件收紧和盈利增速放缓，AI与非AI的差距过去six months明显收窄。",
+          "important": false
+        },
+        {
+          "actor": "培风客",
+          "actor_type": "KOL",
+          "text": "技术面看多但等12月FOMC",
+          "details": "培风客：技术面看多，但要等12月FOMC：只要不特别鹰派，市场可risk on到一季度hyperscaler财报；联储超预期鹰派的概率存在。",
+          "important": false
+        },
+        {
+          "actor": "Peter Berezin",
+          "actor_type": "KOL",
+          "text": "若科技熊市刚开始，明年上半年盈利预期才下调",
+          "details": "Peter Berezin：若科技熊市才刚开始，分析师总体盈利预期会在明年上半年开始下调，过去三次科技熊市，分析师在股价见顶九个月后才开始下调盈利预期。",
+          "important": false
+        },
+        {
+          "actor": "Ariel Hernandez",
+          "actor_type": "KOL",
+          "text": "不要追四天涨30-60%的破位股",
+          "details": "Ariel Hernandez：反弹是否结束？不要追四天涨30-60%的破位股，等板块整体转弱再做空。",
+          "important": false
+        },
+        {
+          "actor": "Mark Ritchie II",
+          "actor_type": "KOL",
+          "text": "可能仍是修正或周期性熊市，下周Fed会议关键",
+          "details": "Mark Ritchie II：这可能仍是修正或周期性熊市，下周Fed会议很关键。",
+          "important": false
+        },
+        {
+          "actor": "Stockcoach",
+          "actor_type": "KOL",
+          "text": "逐步减持半导体，DELL +18%、SOXX +8%了结",
+          "details": "Stockcoach：在逐步减持上周买的半导体股，DELL获利18%了结；SOXX回补一半后获利8%卖掉，仍认为长期趋势向下；认为市场年底前走高、之后转跌。",
+          "important": false
+        },
+        {
+          "actor": "市值风云",
+          "actor_type": "KOL",
+          "text": "科技投资占GDP 7-9%\"性价比最高阶段大概率已过\"",
+          "details": "市值风云：\"科技投资占GDP 7%-9%见顶\"是经验规律不是定律，但这轮周期\"性价比\"最高的阶段大概率已经过去。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "DELL",
+        "SOXX"
+      ],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-02",
+      "image_urls": [
+        "/uploads/2026-12-02/e795d0319e33.png"
+      ]
+    },
+    {
+      "id": "other-news-dec3",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "巴菲特去世；以色列组阁；伊拉克增产",
+      "summary": "巴菲特在奥马哈去世享年96岁。NYT报道Eisenkot即将组建不含Netanyahu的新政府。伊拉克副总理称将实施提高产量和出口的\"雄心计划\"。",
+      "bullets": [
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "巴菲特在奥马哈去世，享年96岁",
+          "details": "巴菲特在奥马哈去世，享年96岁。",
+          "important": true
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "Eisenkot即将组建不含Netanyahu的新政府",
+          "details": "NYT：Eisenkot即将组建不含Netanyahu的新政府，投票和权力交接可能在几天内。",
+          "important": false
+        },
+        {
+          "actor": "伊拉克副总理",
+          "actor_type": "Foreign-Gov",
+          "text": "将实施\"雄心计划\"提高产量和出口",
+          "details": "伊拉克负责能源的副总理称政府将实施\"ambitious plan\"提高产量和出口，\"will not permit any measures or impediments\"阻碍外国石油公司。",
+          "important": false
+        },
+        {
+          "actor": "Charlie Bilello",
+          "actor_type": "KOL",
+          "text": "伯克希尔1964-2026每$1涨至$69,352，vs SPX $497",
+          "details": "Growth of $1 (Total Returns, 1964-2026 as of 12/1/26)：Berkshire Hathaway $69,352 vs S&P 500 $497。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "BRK.B"
+      ],
+      "image_indexes": [
+        2
+      ],
+      "importance": 1,
+      "sources": [
+        "NYT"
+      ],
+      "date": "2026-12-02",
+      "image_urls": [
+        "/uploads/2026-12-02/1f4836428239.jpg"
+      ]
+    }
+  ]
+}
