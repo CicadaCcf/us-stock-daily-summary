@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "tag": "后量子加密",
+      "tagCls": "hot",
+      "title": "美政府联手科技巨头推动后量子加密加速迁移",
+      "body": "美国政府机构敦促企业与政府系统尽快迁移至NIST后量子加密标准，Apple、Google、Microsoft、Anthropic等联合响应。盘后信息缓释称对RSA-2048不构成即时广泛威胁，但迁移时点被明确前置。网络安全被重定价为AI之后的下一需求主线。",
+      "tickers": [
+        "PANW",
+        "NET",
+        "ZS",
+        "CSCO",
+        "IBM"
+      ]
+    },
+    {
+      "tag": "加密波动",
+      "tagCls": "warn",
+      "title": "比特币大跌约11%-15%，黄金上涨映射避险切换",
+      "body": "后量子与AI加密担忧触发加密市场剧烈波动，比特币跌幅约11%-15%并逼近两年低位，相关ETF与矿企同步承压；黄金上涨约2.5%，银价走强。随后信息强调当前不构成对现有加密系统的即时广泛攻击，流动性与杠杆清算放大波动。",
+      "tickers": [
+        "IBIT",
+        "MSTR",
+        "COIN"
+      ]
+    },
+    {
+      "tag": "出口合规",
+      "tagCls": "hot",
+      "title": "黄仁勋听证承认芯片流入中国并配合DOJ调查",
+      "body": "Nvidia CEO黄仁勋在参议院听证中承认芯片存在流入中国情形，表示正与DOJ、SEC接触，并配合调查Megaspeed等转运链条。供应链出现服务器出货暂停、出口检查可超8周的信息，持续压制Nvidia情绪溢价。",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "tag": "软件指引",
+      "tagCls": "warn",
+      "title": "Salesforce下调前景引发软件股联动回调",
+      "body": "Salesforce给出的四季度营收指引低于分析师预期，盘后及次日股价显著下跌，市场担忧AI提振尚未转化为可持续收入加速。cRPO增速放缓，HubSpot、ServiceNow等软件股跟随走弱，资金从软件多头流向半导体与网络安全。",
+      "tickers": [
+        "CRM",
+        "HUBS",
+        "NOW"
+      ]
+    },
+    {
+      "tag": "电力设备",
+      "tagCls": "",
+      "title": "GE Vernova上调气电签约与长期积压目标",
+      "body": "GE Vernova预计四季度签署约15-20GW气电合同，积压订单有望在2027年底至少达2500亿美元，并称气电产能可视作售罄至2032年。AI用电与电网资本开支叙事强化，长周期订单可见度的电力设备链更受关注。",
+      "tickers": [
+        "GEV"
+      ]
+    },
+    {
+      "tag": "AI硬件",
+      "tagCls": "",
+      "title": "Meta评估以Muse为核心的类手机硬件矩阵",
+      "body": "Meta考虑围绕AI代理Muse打造多设备“星座”，包括类智能手机大屏设备，并重启智能手表项目；Muse Charm销售高于CTO预期。欧盟同时初步认定Facebook/Instagram诈骗广告治理不足，硬件扩张意味着开支中枢上移。",
+      "tickers": [
+        "META"
+      ]
+    },
+    {
+      "tag": "存储芯片",
+      "tagCls": "",
+      "title": "Micron获高盛上调，临近12/9资本回报节点",
+      "body": "Micron获高盛上调评级，股价上涨约6%，投资者聚焦12/9资本回报/回购相关节点与存储景气。存储供需偏紧、AI服务器与HBM需求仍是核心交易逻辑，成为AI算力链条中弹性较高的方向。",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "tag": "就业数据",
+      "tagCls": "",
+      "title": "初请失业金降至1969年以来最低18.1万",
+      "body": "美国上周初请失业金人数降至18.1万，为1969年以来最低，四周均值亦处数十年低位。假期波动下数据仍指向劳动力市场稳定，利率“更高更久”定价仍有支撑。",
+      "tickers": []
+    },
+    {
+      "tag": "经济数据",
+      "tagCls": "",
+      "title": "美国11月ISM服务业PMI升至九个月最快扩张",
+      "body": "美国11月ISM服务业指数升至55.8，为九个月来最快扩张，新订单增速接近五年最快。数据强化需求韧性，但也支撑美联储维持限制性路径的定价，市场等待非农与议息进一步定调。",
+      "tickers": []
+    },
+    {
+      "tag": "AI融资",
+      "tagCls": "hot",
+      "title": "Baseten完成约30亿美元融资扩大AI推理",
+      "body": "Nvidia等参与的AI推理公司Baseten完成约30亿美元新融资，估值较上一轮大幅提升，公司计划加码数据中心并走向上市。融资事件确认推理侧资本开支与软件编排层仍在吸引高强度资金。",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "tag": "监管",
+      "tagCls": "warn",
+      "title": "CFTC起草预测市场联邦营销限制规则",
+      "body": "CFTC正起草预测市场的联邦营销限制，禁止“零风险”宣传与赌场式奖励等，涉及Robinhood、Interactive Brokers、DraftKings、Flutter等平台。合规成本上升，但规则清晰化也可能抬升持牌平台长期份额。",
+      "tickers": [
+        "DKNG",
+        "HOOD",
+        "FLUT"
+      ]
+    },
+    {
+      "tag": "硅光并购",
+      "tagCls": "",
+      "title": "意法半导体收购PICadvanced强化硅光",
+      "body": "STMicroelectronics同意收购葡萄牙PICadvanced，补强硅光子芯片设计与测试能力，服务AI数据中心高速光连接需求，交易预计2026年底前完成。光互联被定位为AI集群扩容瓶颈环节。",
+      "tickers": [
+        "STM"
+      ]
+    }
+  ],
+  "_archive": {
+    "source": "notion",
+    "fetched_at": "2026-12-04T00:10:40.333137+00:00",
+    "raw_text": "### 美政府与巨头推动后量子加密加速迁移\n美国政府机构敦促企业与政府系统尽快迁移至NIST后量子加密标准，Apple、Google、Microsoft、Anthropic等科技公司联合响应“尽快迁移”。盘后有信息缓释称对RSA-2048不构成即时广泛威胁，但迁移时点被明确前置。网络安全被重定价为AI之后的下一需求主线，加密资产则因底层算法担忧遭抛售。\n- PANW  Palo Alto Networks\n- NET  Cloudflare\n- ZS  Zscaler\n- CSCO  Cisco\n- IBM  IBM\n### 比特币大跌黄金上涨映射避险切换\n后量子与AI加密担忧触发加密市场剧烈波动，比特币跌幅约11%–15%并逼近两年低位，相关ETF与矿企同步承压；黄金上涨约2.5%，银价亦走强。随后有信息强调当前不构成对现有加密系统的即时广泛攻击。风险资产内部出现“加密去风险、贵金属避险”的快速切换，流动性与杠杆清算放大波动。\n- IBIT  iShares Bitcoin Trust\n- MSTR  Strategy\n- COIN  Coinbase\n### 黄仁勋听证承认芯片流入并配合调查\nNvidia CEO黄仁勋在参议院听证中承认芯片存在流入中国情形，表示正与DOJ、SEC接触，并配合调查Megaspeed等转运链条。供应链层面出现服务器出货暂停、出口检查可超过8周的信息，亚洲相关数据中心合作亦受波及。事件持续压制Nvidia情绪溢价，市场焦点转向出口合规、出货节奏与政策不确定性。\n- NVDA  Nvidia\n### Salesforce下调前景引发软件股联动回调\nSalesforce给出的四季度营收指引低于分析师预期，盘后及次日股价显著下跌，市场担忧AI提振尚未转化为可持续收入加速。cRPO增速放缓、并购贡献与有机增长质量成为分歧核心，HubSpot、ServiceNow等软件股跟随走弱。资金从拥挤软件多头流向半导体与网络安全，软件板块短期承压。\n- CRM  Salesforce\n- HUBS  HubSpot\n- NOW  ServiceNow\n### GE Vernova上调气电签约与长期积压目标\nGE Vernova管理层预计四季度签署约15–20GW气电合同，积压订单有望在2027年底至少达2500亿美元，并称气电产能可视作售罄至2032年。服务收入长期目标亦将上修。AI用电与电网资本开支叙事强化，具备长周期订单可见度的电力设备链更受关注。\n- GEV  GE Vernova\n### Meta评估以Muse为核心的类手机硬件矩阵\nMeta考虑围绕AI代理Muse打造多设备“星座”，包括类智能手机大屏设备，并重启智能手表等项目；Muse Charm销售高于CTO预期。欧盟同时给出Facebook/Instagram诈骗广告治理不足的初步认定。硬件扩张意味着未来开支中枢上移，市场更关注费用率与AI硬件商业化效率。\n- META  Meta Platforms\n### Micron获高盛上调并临近资本回报节点\nMicron获高盛上调评级，股价上涨约6%，投资者聚焦12/9资本回报/回购相关节点与存储景气。存储供需偏紧、AI服务器与HBM需求仍是核心交易逻辑。在半导体情绪修复背景下，存储成为AI算力链条中弹性较高的交易方向。\n- MU  Micron Technology\n### 初请失业金降至1960年代以来低位\n美国上周初请失业金人数降至18.1万，为1969年以来最低，四周均值亦处数十年低位。假期波动下数据仍指向劳动力市场稳定。偏强的就业降温不足以为快速转向提供依据，利率“更高更久”定价仍有支撑。\n### 美国服务业PMI升至九个月最快扩张\n美国11月ISM服务业指数升至55.8，为九个月来最快扩张，新订单增速接近五年最快。数据强化需求韧性，但也支撑美联储维持限制性路径的定价。增长韧性与利率路径的权衡继续主导股债与美元定价，市场等待非农与议息进一步定调。\n### Baseten完成30亿美元融资扩大AI推理\nNvidia等参与的AI推理公司Baseten完成约30亿美元新融资，估值较上一轮大幅提升，公司计划加码数据中心并走向上市。企业采用AI软件与开源权重模型推动推理需求。融资事件确认推理侧资本开支与软件编排层仍在吸引高强度资金。\n- NVDA  Nvidia\n### CFTC起草预测市场联邦营销限制规则\nCFTC正起草预测市场的联邦营销限制，禁止“零风险”宣传与赌场式奖励等，并涉及Robinhood、Interactive Brokers、DraftKings、Flutter等平台。监管框架开始从灰区走向更明确的行为约束。合规成本上升，但规则清晰化也可能抬升持牌平台的长期份额。\n- DKNG  DraftKings\n- HOOD  Robinhood\n- FLUT  Flutter\n### 意法半导体收购PICadvanced强化硅光\nSTMicroelectronics同意收购葡萄牙PICadvanced，补强硅光子芯片设计与测试能力，服务AI数据中心高速光连接需求，交易预计2026年底前完成。光互联被定位为AI集群扩容瓶颈环节，垂直整合有助于从设计到制造的方案交付。\n- STM  STMicroelectronics",
+    "model": "claude-opus-4-8",
+    "usage": {
+      "input_tokens": 3224,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1997,
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  }
+}

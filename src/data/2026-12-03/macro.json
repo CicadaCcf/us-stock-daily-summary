@@ -1,0 +1,560 @@
+{
+  "topics": [
+    {
+      "id": "fed-repo-year-end-funding",
+      "topic": "美联储常备回购工具",
+      "topic_tag": "fed",
+      "title": "月末回购激增 $41.7bn，80% 为按揭抵押",
+      "summary": "11 月 30 日银行从美联储常备回购工具隔夜借入 $41.7bn，为该工具 2021 年 7 月开设以来第三大单日规模，仅次于 2025 年 12 月 31 日 $74.6bn 和 2025 年 10 月 31 日 $50.4bn。本次 80% 以按揭抵押贷款作为抵押，显示月末融资压力结构性抬升。",
+      "bullets": [
+        {
+          "actor": "RecessionAlert",
+          "actor_type": "新闻",
+          "text": "月末 SRF 借款 $41.7bn，历史第三",
+          "details": "Banks borrowed $41.7bn overnight from the Fed's standing repo facility on 30 Nov, the third-largest day since it opened in July 2021, after 31 Dec 2025 ($74.6bn) and 31 Oct 2025 ($50.4bn). Before September 2025 it topped $1bn on two days; since then, on 36. This time 80% was borrowed against mortgage bonds.",
+          "important": true
+        },
+        {
+          "actor": "RecessionAlert",
+          "actor_type": "新闻",
+          "text": "9 月以来已 36 天超 $1bn，抵押结构转向按揭",
+          "details": "2021 年 7 月至 2025 年 8 月间仅有 2 天 SRF 借款 ≥$1bn；自 2025 年 9 月以来已有 36 天。数据源自纽约联储 FRED (RPONTTLD、RPONTSYD、RPONMBSD)，日期至 2026 年 11 月 30 日。agency 抵押品规模可忽略不计。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0
+      ],
+      "importance": 3,
+      "sources": [
+        "RecessionAlert",
+        "FRED"
+      ],
+      "date": "2026-12-03",
+      "image_urls": [
+        "/uploads/2026-12-03/b60944ecb31e.jpg"
+      ]
+    },
+    {
+      "id": "treasury-buyback-record",
+      "topic": "财政部回购",
+      "topic_tag": "rates",
+      "title": "10-20Y 回购一级交易商提交 $75.8bn 创纪录",
+      "summary": "12 月 2 日财政部 10-20Y 名义付息债回购中，一级交易商提交 $75.8bn，刷新历史纪录，前高为 10 月 1 日的 $46.4bn。相对操作最高买入规模达 12.6 倍，反映长端流动性与交易商库存压力。",
+      "bullets": [
+        {
+          "actor": "ZeroHedge",
+          "actor_type": "新闻",
+          "text": "交易商提交 $75.8bn 创 10-20Y 回购纪录",
+          "details": "Dec 2, 2026 10Y-20Y nominal coupon buyback 一级交易商 par offered 达 $75.8BN，远超前纪录 10 月 1 日 $46.4BN，以及 10 月 15 日 $40.8BN、11 月 4 日 $39.6BN。操作上限从此前 $2BN 已上调至 $6BN。",
+          "important": true
+        },
+        {
+          "actor": "ZeroHedge",
+          "actor_type": "新闻",
+          "text": "提交量相对最大买入 12.6 倍",
+          "details": "按 par offered / max size，12 月 2 日为 12.6x；此前高点为 2026 年 3 月 26 日 18.0x、Oct 7 '25 的 15.0x、Jan 8 '26 的 14.3x、Dec 4 '25 的 14.2x。Sep 10 '26 操作放大后首次仅 1.7x。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT"
+      ],
+      "image_indexes": [
+        1
+      ],
+      "importance": 3,
+      "sources": [
+        "ZeroHedge",
+        "US Treasury"
+      ],
+      "date": "2026-12-03",
+      "image_urls": [
+        "/uploads/2026-12-03/f234ef5adfda.jpg"
+      ]
+    },
+    {
+      "id": "spx-trend-deviation",
+      "topic": "美股趋势",
+      "topic_tag": "macro-other",
+      "title": "SPX 跌至长期趋势线下 12%",
+      "summary": "Fidelity 数据显示 S&P 500 从峰值 7845 回落至 6883，当前较长期趋势线偏离 -12%，为近年较深的偏离度之一，接近 2024 年末 -14%、2023 年 -16% 的调整水平。",
+      "bullets": [
+        {
+          "actor": "Fidelity (FMRCo)",
+          "actor_type": "Analyst",
+          "text": "SPX 较长期趋势线偏离 -12%",
+          "details": "SPX 当前 6883，自高点 7845 回落；对长期趋势线偏离 -12%，对周期趋势线偏离小幅；此前回撤深度参考：2025 年 4835（-14%/-11%）、2023 年 4104（-16%/-11%）、2022 年 3492（-18%）、2020 年 2192（-30%）。数据截至 11/29/2026。",
+          "important": true
+        },
+        {
+          "actor": "Jonny Matthews | SuperMacro",
+          "actor_type": "KOL",
+          "text": "仓位崩了但基本面没崩",
+          "details": "三季度盈利增长 30%+、远期预期上升；对 AI 建设持续性的担忧引发杠杆 ETF、趋势跟踪和过度暴露的多空基金被动降风险；上周低点市场计入了严重的盈利 downgrade：Nasdaq-100 远期市盈率到疫情以来最低，S&P 500 接近疫情时期估值低点。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "类比 2022 年 1 月，警惕一年期熊市",
+          "details": "Trade_the_Matrix 认为这次像 2022 年 1 月：当时第一次下跌后是持续一年的熊市。",
+          "important": false
+        },
+        {
+          "actor": "Matthew Murphy",
+          "actor_type": "KOL",
+          "text": "职位空缺高位、裁员低位，难言经济走弱",
+          "details": "职位空缺两年半高位、裁员两年多低位，结合消费数据很难说经济在走弱；周五非农若强，对股票多头的风险可能大于弱。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "image_indexes": [
+        2
+      ],
+      "importance": 2,
+      "sources": [
+        "Fidelity",
+        "Bloomberg",
+        "Haver"
+      ],
+      "date": "2026-12-03",
+      "image_urls": [
+        "/uploads/2026-12-03/a2eb7e01814d.jpg"
+      ]
+    },
+    {
+      "id": "ai-gpu-rental-prices",
+      "topic": "GPU 租赁与 AI 变现",
+      "topic_tag": "ai",
+      "title": "Neocloud GPU 租价全线上涨，B300 $8.56/hr",
+      "summary": "Silicon Data 的 Neocloud GPU 租赁价格指数显示过去一年价格全面上涨，最新 B300 $8.56、B200 $7.48、H200 $3.70、H100 $3.10、A100 $1.74。同时 SemiAnalysis 测算各家 AI 实验室 $200/月套餐按 API 列价折算价值 6.5x–58.6x 不等，Claude Ultra (Opus 5.5) 高达 $11,726/月。",
+      "bullets": [
+        {
+          "actor": "Silicon Data",
+          "actor_type": "Analyst",
+          "text": "B300 租价 $8.56、H100 $3.10 均处于一年高位",
+          "details": "Silicon Data Neocloud GPU Rental Price Indices（非超大规模云厂商，Dec 1, 2025 – Dec 1, 2026）：B300 $8.56/GPU-hr（4 月 23 日起）、B200 $7.48、H200 $3.70（5 月 4 日起）、H100 $3.10、A100 $1.74；B200 近期加速上行，自 10 月以来斜率明显陡化。",
+          "important": true
+        },
+        {
+          "actor": "SemiAnalysis",
+          "actor_type": "Analyst",
+          "text": "Claude Ultra $200 套餐按 API 价值 $11,726",
+          "details": "各家 ~$200/月套餐按 API list price 折算的月度使用额度价值：Claude Ultra (Opus 5.5) $11,726/mo (58.6x)、Claude Ultra (Fable 5.2) $2,460/mo (12.3x)、Google AI Ultra 20x (Gemini 4 Neon) $10,436/mo (52.2x)、ChatGPT Pro 200 (GPT-6.2 Sol) $4,484/mo (22.4x)、ChatGPT Pro 200 (GPT-6.2 Astra) $3,538/mo (17.7x)、Kimi Code Ultra (Kimi K3.1 Pro) $1,284/mo (6.5x)。",
+          "important": false
+        },
+        {
+          "actor": "Ariel Hernandez",
+          "actor_type": "KOL",
+          "text": "AI 交易赢家分化需数周到数月",
+          "details": "Ariel Hernandez：AI 交易的赢家和输家可能要几周到几个月才能分清，目前不必钟情这组；市场在网络安全、应用软件、生物科技、基因，可能还有公用事业上做文章；前领涨股要重新领涨需要时间整理。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "CRWV",
+        "NBIS"
+      ],
+      "image_indexes": [
+        3,
+        4
+      ],
+      "importance": 2,
+      "sources": [
+        "Silicon Data",
+        "SemiAnalysis"
+      ],
+      "date": "2026-12-03",
+      "image_urls": [
+        "/uploads/2026-12-03/a659fa18eb74.jpg",
+        "/uploads/2026-12-03/66a892100013.jpg"
+      ]
+    },
+    {
+      "id": "nvda-china-export-controls",
+      "topic": "英伟达与对华芯片出口",
+      "topic_tag": "policy",
+      "title": "国会要求黄仁勋机密听证，Lutnick 本月作证",
+      "summary": "众院情报委主席要求黄仁勋 12 月 9 日出席机密听证；商务部长 Lutnick 被威胁传唤后同意 12 月 17 日赴参院银行委员会就英伟达芯片出口作证。白宫经济顾问 Hassett 表示若中国拿到英伟达最新芯片，出口管制将收紧；技嘉就 GB300 机柜疑似流入上海的报道回应称序列号对应发往马来西亚样机、已取得出口许可。",
+      "bullets": [
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "黄仁勋 12/9 机密听证，Lutnick 12/17 参院作证",
+          "details": "众院情报委主席要求黄仁勋 12 月 9 日出席机密听证；Lutnick 被威胁传唤后，同意 12 月 17 日赴参院银行委员会就英伟达芯片出口作证。",
+          "important": true
+        },
+        {
+          "actor": "Kevin Hassett",
+          "actor_type": "US-Executive",
+          "text": "若中国拿到最新英伟达芯片，管制要收紧",
+          "details": "白宫经济顾问 Hassett 称：若中国拿到 Nvidia 最新芯片，出口管制要收紧。",
+          "important": false
+        },
+        {
+          "actor": "技嘉",
+          "actor_type": "Corporate",
+          "text": "回应 GB300 流入上海：样机已获许可",
+          "details": "技嘉回应彭博 GB300 机柜流入上海报道：序列号对应发往马来西亚的样机，出口前已取得许可。",
+          "important": false
+        },
+        {
+          "actor": "太阳照常升起",
+          "actor_type": "KOL",
+          "text": "听证“只是演场戏“，为 NDAA 加砝码",
+          "details": "太阳照常升起：对黄仁勋的国会听证\"只是演场戏\"，背后是美国 AI 和半导体产业的方向性重塑。Mast、Moolenaar 是川普阵营里的对华鹰派，不是背叛川普；目标是推动更严格的出口管制，借舆论为即将开始的 NDAA 审议增加砝码。民主党议员像去参加八卦活动，想扒对川普和共和党不利的信息；黄仁勋的\"不知道\"\"记不得\"是标准回答。",
+          "important": false
+        },
+        {
+          "actor": "MuddyWatersResearch",
+          "actor_type": "KOL",
+          "text": "质疑黄仁勋把 Teter 推出去顶罪",
+          "details": "MuddyWatersResearch：黄仁勋要么极其天真（不太可能），要么隐瞒了不少，似乎还在把 Teter 推出去顶罪。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "crypto-rsa-break-rumor",
+      "topic": "后量子密码风险",
+      "topic_tag": "macro-other",
+      "title": "传前沿 AI 实验室破解 2048 位 RSA，八大科技公司声援 PQC",
+      "summary": "Musk 转述传闻称某前沿 AI 实验室可能已破解 2048 位 RSA；密码学家 Filippo Valsorda 称 256 位椭圆曲线可能已被攻破或明显变弱。Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家公司联合声明支持加快向 NIST 后量子密码标准迁移；Anthropic 另设 21 位密码学家组成的 Cryptography Incident Review Group。",
+      "bullets": [
+        {
+          "actor": "Elon Musk / Franz Bruckhoff",
+          "actor_type": "KOL",
+          "text": "传某前沿 AI 实验室破解 2048 位 RSA",
+          "details": "Musk 称听多人说某前沿 AI 实验室可能已破解 2048 位 RSA，起因：Franz Bruckhoff 发帖称有传言某前沿实验室破解了 2048 位 RSA。密码学家 Filippo Valsorda：256 位椭圆曲线可能已被攻破或明显变弱。",
+          "important": true
+        },
+        {
+          "actor": "八大科技公司",
+          "actor_type": "Corporate",
+          "text": "Amazon/Anthropic/Apple 等八家联合支持 PQC 迁移",
+          "details": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合声明支持美国政府指引，尽快迁移到 NIST PQC（后量子密码）算法。",
+          "important": false
+        },
+        {
+          "actor": "Anthropic",
+          "actor_type": "Corporate",
+          "text": "成立 21 人密码学事件评审组",
+          "details": "Anthropic 工程师公布 Cryptography Incident Review Group，集结 21 位密码学家，负责就如何披露密码学被破解提供建议，以及破解后如何补救。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "AMZN",
+        "AAPL",
+        "GOOGL",
+        "MSFT",
+        "ORCL"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "spacex-tesla-merger-talk",
+      "topic": "SpaceX-特斯拉合并传闻",
+      "topic_tag": "macro-other",
+      "title": "WSJ：SpaceX 与特斯拉洽谈全股票合并",
+      "summary": "WSJ 报道 SpaceX 与特斯拉正在商谈全股票合并，可能需给特斯拉股东至少约 20% 溢价；交易需过半股份赞成，Musk 在特斯拉约有 20% 投票权；知情人士称可能年底前或稍后达成协议。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "SpaceX-TSLA 全股票合并谈判，20% 溢价",
+          "details": "WSJ：SpaceX 与特斯拉在谈全股票合并，或需给特斯拉股东至少约 20% 溢价，需过半股份赞成，Musk 在特斯拉约有 20% 投票权；知情人士称可能年底前或稍后达成协议。",
+          "important": true
+        },
+        {
+          "actor": "Nasdaq",
+          "actor_type": "新闻",
+          "text": "Nebius、CoreWeave 面临被剔出 Nasdaq-100",
+          "details": "Nebius、CoreWeave 面临被剔出 Nasdaq-100，周一收盘决定。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TSLA",
+        "NBIS",
+        "CRWV"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "boj-december-hike",
+      "topic": "日本央行与日元",
+      "topic_tag": "fed",
+      "title": "植田为 12 月加息留余地，日元 165 关口博弈",
+      "summary": "日本央行行长植田和男表示包括下次会议在内适当判断，为 12 月加息留出余地。KOL 交易员警告实需卖日元与投机买日元对撞，若投机买盘平仓 165 可见；今堀祥和认为日元贬值由美元买盘推动，干预效果有限但仍可能被使用。",
+      "bullets": [
+        {
+          "actor": "植田和男",
+          "actor_type": "Central-Bank",
+          "text": "包括下次会议在内适当判断，为 12 月加息留余地",
+          "details": "日本央行行长植田和男为 12 月加息留余地：包括下次会议在内适当判断。",
+          "important": true
+        },
+        {
+          "actor": "ABCトレーダー",
+          "actor_type": "KOL",
+          "text": "若投机日元多头平仓，USDJPY 165 可见",
+          "details": "ABCトレーダー：实需卖日元与投机买日元对撞，若投机买盘开始平仓，165 就看得到。",
+          "important": false
+        },
+        {
+          "actor": "今堀祥和",
+          "actor_type": "KOL",
+          "text": "日元贬由美元推动，干预效果有限但仍可能",
+          "details": "今堀祥和：这次日元贬值由美元买盘推动，干预难以扭转，空头回补效应也弱；但历史表明即使效果有限也可能干预。日本侧贬值因素减弱：高市称无意引发过度通胀，植田暗示 12 月加息；美国侧美元走强因素增强。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "FXY"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "fed-speakers-dec-hike-debate",
+      "topic": "美联储加息路径",
+      "topic_tag": "fed",
+      "title": "GS：10 月 FOMC 后官员普遍倾向继续紧缩",
+      "summary": "GS 梳理 10 月 FOMC 以来 Fed 官员讲话：几乎都暗示需进一步收紧使通胀回到 2%，分歧在于节奏。Logan 重申至少再加 2 次 25bp，Waller 称可能需要三次甚至更多，Musalem 认为 2027 年春前实际政策利率需从 1%-1.5% 升至 2%-2.5%。12 月加 50bp 支持度低。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "官员普遍支持继续加息，节奏存分歧",
+          "details": "10 月 FOMC 以来几乎所有官员都暗示需进一步收紧以使通胀回到 2%，分歧在节奏：Jefferson、Williams、Daly、Barkin 倾向随数据审慎调整、可能支持隔次会议加息；Waller、Musalem 认同 Hammack 在连续会议上小步稳定加息的偏好；Logan 称只要市场理解 FOMC 的政策计划，每次加息的具体时点对长期利率影响不大。",
+          "important": true
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "Logan 至少再加 2 次 25bp，Waller 或 3 次+",
+          "details": "次数上 Logan 重申至少再加 2 次 25bps（政策利率比能产生适度紧缩的水平低至少 50bps）；Waller 称\"可能需要三次甚至更多\"；Musalem 认为 2027 年春季前实际政策利率需从当前 1%-1.5% 区间下端升至 2%-2.5%。12 月加 50bps 支持度很低：Waller 主张若不明确信号 1 月再加则 12 月加 50bps，Williams 称\"不需要戏剧性行动\"，Hammack 也倾向小幅。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "通胀扩散担忧升温，劳动力市场被视为平衡",
+          "details": "通胀扩散担忧升温（Cook、Waller、Musalem、Hammack、Bowman），Bowman 称关税、能源、AI 相关价格各贡献截至 9 月 12mo 核心 PCE 超调部分约 1/4、合计约 3/4；Jefferson 担忧能源涨价带来更广泛持续通胀；劳动力市场普遍被视为基本平衡、不增加通胀压力，Hammack 认为长期中性利率若有误更可能是低估。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Goldman Sachs"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "ms-cpi-pce-gap",
+      "topic": "通胀指标分化",
+      "topic_tag": "rates",
+      "title": "MS：2026 核心 CPI-PCE 差值 -48bp，历史极值",
+      "summary": "摩根士丹利测算 2026 年核心 CPI 减核心 PCE 同比差值平均 -48bp，较 2015-19 年均值 +42bp 下降 90bp，为 1984 年以来 513 个月中仅 22 个月（约 4%）的极值水平。关税推高核心商品是主要拖累，预计 2027 年差值收窄至约 -20bp 但难回历史均值。",
+      "bullets": [
+        {
+          "actor": "Morgan Stanley",
+          "actor_type": "Analyst",
+          "text": "2026 核心 CPI-PCE 差 -48bp，历史 4% 分位",
+          "details": "2026 年核心 CPI 减核心 PCE 同比差值平均 -48bps，较 2015-19 年均值 +42bps 下降 90bps，1984 年以来 513 个月中仅 22 个月（约 4%）不高于 -40bps。分解看权重效应贡献 -29bps（其中关税推高的核心商品除汽车 -24bps，该项 PCE 权重约 21%、CPI 约 16%），PCE 特有成分 -56bps（机票 PPI -14bps、软件 -12bps、医院 PPI -11bps、投资组合管理 -6bps），CPI 特有成分净 -3bps。",
+          "important": true
+        },
+        {
+          "actor": "Morgan Stanley",
+          "actor_type": "Analyst",
+          "text": "2027 差值或收窄至 -20bp，仍难回历史均值",
+          "details": "CPI 特有成分内部分化：健康保险 -15bps、机动车保险 -25bps，合计拖累约 40bps，被机票 CPI +24bps、医院 CPI +6bps 抵消；健康保险 CPI 基于保险公司留存收益、是滞后指标。预计 2027 年差值收窄至约 -20bps（关税传导消退、科技价格和股市贡献减弱、车险 CPI 回升），但难回历史均值，核心 CPI 将持续给出比 Fed 偏好的核心 PCE 更温和的通胀信号。",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "炼厂开工峰值，汽油通胀或新年转向",
+          "details": "Bob Elliott：很多人谈汽油通胀因裂解价差回落而降温，但炼厂开工已到最高、季节性正处最有利的峰值，新年可能转向，这是个真问题。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Morgan Stanley"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "bofa-us-fiscal-outlook",
+      "topic": "美国财政",
+      "topic_tag": "rates",
+      "title": "BofA：赤字 $2T，10Y 升至 6-7% 或迫国会行动",
+      "summary": "BofA 指出无论中期选举结果如何，未来 2 年财政背景难变：赤字接近 $2T、利息支出占一半以上，国防、Medicare、Medicaid、社保和利息合计已超联邦收入，即便增长较强赤字仍约占 GDP 6%。认为 UST 10Y 升至 6%-7% 时利息负担或迫使国会行动。",
+      "bullets": [
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "赤字 ~$2T，利息占一半以上",
+          "details": "无论中期选举结果如何，未来 2y 财政背景难变：赤字接近 $2T、利息支出占一半以上，国防、Medicare、Medicaid、社保和利息合计已超过联邦收入，即使增长较强赤字仍约占 GDP 6%、债务/GDP 继续上升。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "10Y 升至 6-7% 或成改革催化剂",
+          "details": "稳定财政需削减福利或增税，政治上均不可行，债市可能成为改革催化剂：UST 10Y 升至 6%-7% 时利息负担或迫使国会行动，在此之前持续赤字是利率维持高位的又一原因。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "BofA"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "barclays-policy-wildcards",
+      "topic": "政策尾部风险",
+      "topic_tag": "policy",
+      "title": "Barclays 列 2027 年十大被低估政策变数",
+      "summary": "Barclays 指出分裂政府收窄传统立法路径，列出 2027 年十个被低估的政策变数（按市场影响排序，非基准预测），其中与利率最相关的是两党可能永久废除债务上限、Fed 理事替补确认受阻等。",
+      "bullets": [
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "十大变数：参议院废阻挠议事、法院否决政府持股等",
+          "details": "分裂政府收窄传统立法路径，列出 2027 年十个被低估的政策变数（按市场影响而非概率排序，非基准预测）：参议院民主党废除阻挠议事、立法门槛从 60 票降至简单多数并抬高 2028 年民主党一党执政的政策风险；网络攻击、灾害、金融冲击或地缘升级等危机迫使紧急立法；法院判政府持有公司股权无效；美墨单独达成协议、排除加拿大，实质分裂 USMCA。",
+          "important": true
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "两党或永久废除债务上限，Fed 替补确认受阻",
+          "details": "与利率最相关的是两党可能永久废除债务上限，消除国债和货币市场反复出现的压力源；Fed 理事辞职后民主党参议院拒绝确认替补、席位至少空缺到年底，可能改变监管投票平衡。其余为 AI 情绪触底反弹缓解监管和数据中心限制压力、国会调查致财富 500 强 CEO 下台、两院 2/3 多数推翻否决（最可能涉及中国、伊朗、贸易或关税）、2028 年初选黑马领先。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Barclays"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "citi-spx-2027-target",
+      "topic": "Citi 美股展望",
+      "topic_tag": "earnings",
+      "title": "Citi：SPX 2027 年底目标 8300，半导体为摇摆核心",
+      "summary": "Citi 给出 SPX 2027 年底基准 8300（牛 8800、熊 6900），对应较当前约 10% 空间；EPS 2027/2028 为 $415/$450，低于共识。半导体从峰值 -40%、权重由 20% 降至 14%，仓位已清洗；预计 Fed 2027Q1 紧缩见顶、H2 转宽松，偏好周期优于防御。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "SPX 2027 年底基准 8300（+10%）",
+          "details": "SPX 2027 年底基准目标 8300（牛市 8800、熊市 6900），较当前约 7400 有约 10% 空间；EPS 2027/2028 年 $415/$450，低于共识 $430/$500，增速 11%/8%（共识 16.1%/16.3%），对应 PE 20x/18.4x，押注 AI 交易基本面问题解决后\"好于担忧\"的重估。",
+          "important": true
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "半导体 -40%、权重降至 14%，仓位已清洗",
+          "details": "半导体是关键摇摆因素：SPX 从 10 月高点到 11 月低点 -11%，半导体 -40%、权重从 20% 降至 14%，空头兴趣和看跌偏斜显示仓位已清洗，盈利减速已被估值过度反映；约 40% 成分股较 2026H2 高点跌 >=20% 但基本面无重大变化，利于选股。NVDA 近期约 50% 跌幅令人不安，但预计基本面和指引未来一年足以支撑。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "偏好周期股，能源盈利悲观",
+          "details": "预计 Fed 2027Q1 紧缩见顶、H2 转向宽松，叠加油价下行，偏好周期股优于防御股（能源除外）；能源 2027 年盈利增长 Citi 预测 -23.1% vs 共识 -7.9%，IT 29.7% vs 共识 42.1%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "NVDA",
+        "XLE",
+        "XLK"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Citi"
+      ],
+      "date": "2026-12-03",
+      "image_urls": []
+    },
+    {
+      "id": "other-misc-2026-12-02",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "Trump 问询 Hegseth 接替人选",
+      "summary": "其他未归类消息：Trump 询问 Hegseth 的可能接替人选。",
+      "bullets": [
+        {
+          "actor": "Donald Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump 询问 Hegseth 可能接替人选",
+          "details": "Trump 询问 Hegseth 的可能接替人选。",
+          "important": true
+        },
+        {
+          "actor": "未知",
+          "actor_type": "Unknown",
+          "text": "占位",
+          "details": "本卡为兜底汇总。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-03",
+      "image_urls": []
+    }
+  ]
+}
