@@ -1,0 +1,579 @@
+{
+  "topics": [
+    {
+      "id": "trump-core-dec3",
+      "topic": "Trump核心表态",
+      "topic_tag": "policy",
+      "title": "Trump：重申可速结伊朗战争、要Fed加息、签BAAJA",
+      "summary": "Trump一天内多线发声：表态可快速结束伊朗战争；称早上接到Warsh电话被告知经济强劲、就业高，主张加息；批Warren调查黄仁勋；签署BAAJA能源基建法案。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "称Warsh来电赞经济、主张'now we have to raise interest rates'",
+          "details": "Trump称早上接到Warsh电话，Warsh赞赏经济形势、预计就业人数将很高，并表示'now we have to raise interest rates'。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "重申可以很快结束伊朗战争",
+          "details": "Trump重申可以很快结束伊朗战争。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "发帖批Warren调查黄仁勋，要求让黄回去工作",
+          "details": "Trump发帖批Warren：调查应严格简明，若无重大问题就让黄回去工作。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "签署BAAJA，称可建设关键基础设施、强化电网、降家庭能源成本",
+          "details": "Trump签署BAAJA，称法案帮助建设关键基础设施、加强电网、降低家庭能源成本。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "congress-shutdown-nvda-dec3",
+      "topic": "国会：停摆法案、对华芯片限制、英伟达调查",
+      "topic_tag": "policy",
+      "title": "国会推大法案避停摆；拟限英伟达/ASML对华销售；Warren启动黄仁勋伪证调查",
+      "summary": "两党推进12/11前避免停摆的大法案，参院共和党愿接受民主党限制伊朗战争经费条款换取弹药补充。Tim Scott同意将对华AI芯片与ASML设备更严限制纳入国防法案，并与Warren讨论传唤英伟达董事会；Warren拟将黄仁勋证词移交司法部作伪证调查。",
+      "bullets": [
+        {
+          "actor": "参议院银行委员会（Tim Scott）",
+          "actor_type": "US-Congress",
+          "text": "同意将更严限英伟达AI芯片与ASML设备对华销售措施纳入必过国防法案",
+          "details": "参议院银行委员会主席Tim Scott同意将更严格限制英伟达AI芯片及ASML半导体设备对华销售的措施纳入必须通过的国防法案，国会更接近通过。",
+          "important": true
+        },
+        {
+          "actor": "两党国会",
+          "actor_type": "US-Congress",
+          "text": "推大法案避12/11停摆；参院共和党愿接受限伊朗战争经费条款换弹药补充",
+          "details": "两党在推大法案避免12/11停摆；参院共和党愿接受民主党限制伊朗战争经费的条款，换取billions of dollars补充被消耗的弹药；Trump和白宫可能反对。",
+          "important": false
+        },
+        {
+          "actor": "Elizabeth Warren",
+          "actor_type": "US-Congress",
+          "text": "将启程序把黄仁勋证词移交司法部作伪证调查",
+          "details": "Warren称将启动程序，把黄仁勋在参议院银行委员会的证词移交司法部进行伪证调查，理由是其就追踪售予Megaspeed芯片的说法前后矛盾。",
+          "important": false
+        },
+        {
+          "actor": "Tim Scott",
+          "actor_type": "US-Congress",
+          "text": "正与Warren及共和党人讨论传唤英伟达董事会",
+          "details": "参议院银行委员会主席Tim Scott称，正与参议员Warren及委员会共和党人讨论推进传唤英伟达董事会。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-saga-dec3",
+      "topic": "英伟达风波",
+      "topic_tag": "policy",
+      "title": "英伟达多线承压：白宫警惕、许可被撤、商务部调查、650GB数据泄露",
+      "summary": "英伟达风波持续：白宫官员承认此事可能带来更多麻烦、Trump似乎已开始收回支持；CNN称黄仁勋安全许可近期被撤；CBS称商务部调查人员因Lutnick等干预受挫将案件转FBI；白宫与六家AI公司按自愿协议组建安全团队；勒索组织声称窃取650GB内部数据。",
+      "bullets": [
+        {
+          "actor": "CNN消息人士",
+          "actor_type": "新闻",
+          "text": "黄仁勋安全许可近期被撤销，原因不明",
+          "details": "CNN消息人士称，黄仁勋的安全许可已不再有效，近期被撤销，原因不明。",
+          "important": true
+        },
+        {
+          "actor": "Semafor",
+          "actor_type": "新闻",
+          "text": "白宫警惕英伟达风波；Trump似已开始收回全力支持",
+          "details": "Semafor文章《白宫警惕英伟达风波》：总统希望新闻周期翻篇，但其他官员承认此事可能带来更多麻烦。一名白宫官员称'简直疯了'，并观察到特朗普似乎'已开始收回其全力支持'。",
+          "important": false
+        },
+        {
+          "actor": "CBS",
+          "actor_type": "新闻",
+          "text": "商务部调查人员因Lutnick等干预将英伟达案转FBI",
+          "details": "CBS（多名消息源）：商务部调查人员去年调查可疑的英伟达芯片出口，因Lutnick等人干预而沮丧，开始把调查转给FBI。",
+          "important": false
+        },
+        {
+          "actor": "白宫/六家AI公司",
+          "actor_type": "US-Executive",
+          "text": "白宫与六家AI公司按自愿协议12/31前组建内部安全团队、聘外部审计",
+          "details": "白宫与六家AI公司同意按自愿协议在12月31日前组建内部安全团队并聘请外部审计；OpenAI、Anthropic、Alphabet、Meta、英伟达和SpaceX还力争在1月31日前由独立董事会委员会审查合规。",
+          "important": false
+        },
+        {
+          "actor": "Inc Ransomware",
+          "actor_type": "Corporate",
+          "text": "勒索组织称窃取英伟达约650GB内部数据",
+          "details": "勒索软件组织'Inc Ransomware'声称窃取英伟达约650GB内部数据；上月另一组织'The Gentlemen'曾就数据失窃索要赎金。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "META"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Semafor",
+        "CNN",
+        "CBS"
+      ],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "openai-revenue-dec3",
+      "topic": "OpenAI收入",
+      "topic_tag": "ai",
+      "title": "WSJ：OpenAI 11月末年化收入约$50B，低于内部目标近20%",
+      "summary": "WSJ援引报道称OpenAI 11月底年化收入约$50B，与两个月前持平，比内部目标低近20%。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "OpenAI 11月底年化收入约$50B，比内部目标低近20%",
+          "details": "WSJ：OpenAI 11月底年化收入约$50B，与两个月前持平，比内部目标低近20%。",
+          "important": true
+        },
+        {
+          "actor": "内部目标",
+          "actor_type": "Corporate",
+          "text": "两个月持平、未达内部预期",
+          "details": "与两个月前持平，未显示月度增长动能，叠加内部目标差距约20%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "crude-inventory-nov",
+      "topic": "全球原油库存",
+      "topic_tag": "oil",
+      "title": "Kpler：11月全球可见原油库存+39M桶，3月来首次月度累库",
+      "summary": "Kpler数据显示11月全球可见原油库存增加3900万桶（1.3 MMbpd），为3月以来首次月度累库。图表显示2026年库存全年位于5年区间下沿、远低于2025年与5年均值。",
+      "bullets": [
+        {
+          "actor": "Kpler",
+          "actor_type": "Analyst",
+          "text": "11月全球可见原油库存+39M桶（1.3 MMbpd），3月以来首次月度累库",
+          "details": "Kpler：11月全球可见原油库存增39 million桶（1.3 MMbpd），3月以来首次月度累库。",
+          "important": true
+        },
+        {
+          "actor": "Commodity Context",
+          "actor_type": "Analyst",
+          "text": "2026年库存全年低于5年均值，11月仍处区间下沿",
+          "details": "图表显示2026年库存从年初约3650M桶冲高至3月约3720M桶后持续下滑，9-10月低至约3340M桶，11月反弹至约3390M桶，全年大部分时间处于5年区间下沿并显著低于2025年与5年均值。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "USO",
+        "XLE"
+      ],
+      "image_indexes": [
+        0
+      ],
+      "importance": 2,
+      "sources": [
+        "Kpler",
+        "Commodity Context"
+      ],
+      "date": "2026-12-04",
+      "image_urls": [
+        "/uploads/2026-12-04/df27b5a663a5.jpg"
+      ]
+    },
+    {
+      "id": "market-microstructure-dec3",
+      "topic": "交易所与比特币协议",
+      "topic_tag": "macro-other",
+      "title": "Nasdaq/NYSE Arca改周五23小时交易；BTC开发者推进后量子签名",
+      "summary": "Nasdaq、NYSE Arca等本周日起改为每周5天、每天23小时交易。比特币协议开发者联名要求2027年1月底前起草不只依赖椭圆曲线签名的提案，后量子签名列为最高优先。",
+      "bullets": [
+        {
+          "actor": "Nasdaq/NYSE Arca",
+          "actor_type": "Corporate",
+          "text": "本周日起改为每周5天、每天23小时交易",
+          "details": "Nasdaq、NYSE Arca等本周日起改为每周5天、每天23小时交易。",
+          "important": true
+        },
+        {
+          "actor": "比特币协议开发者",
+          "actor_type": "Corporate",
+          "text": "2027年1月底前起草后量子签名提案",
+          "details": "比特币协议开发者联名：2027年1月底前起草不只依赖椭圆曲线签名的提案，后量子签名列为最高优先；提案含后量子签名方案、接入Bitcoin Script、至少一种新输出类型，公开审议，采用取决于用户。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NDAQ",
+        "ICE"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "kol-fed-dec3",
+      "topic": "KOL：Fed/Warsh",
+      "topic_tag": "fed",
+      "title": "KOL解读Warsh电话：AI capex不减、Fed暗示加息；Warsh难有当日数据",
+      "summary": "Eric Wallerstein认为AI capex推力未减、Fed只会继续暗示加息、实际增长推至潜在增速以上。Anna Wong与Ed Bradford指Warsh今早拿不到非农数据、其所说应为预测。",
+      "bullets": [
+        {
+          "actor": "Eric Wallerstein",
+          "actor_type": "KOL",
+          "text": "AI capex推力未减，Fed只会继续暗示hike",
+          "details": "Eric Wallerstein：AI capex的推力都没减弱，Fed官员只会继续暗示hike，把实际增长推到潜在增速之上。",
+          "important": true
+        },
+        {
+          "actor": "Anna Wong",
+          "actor_type": "KOL",
+          "text": "Warsh今早拿不到那些数字，通常约2pm才有，所以是预测",
+          "details": "Anna Wong：Warsh今早拿不到那些数字，通常要当天约2pm才有，所以是预测。",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "Fed主席拿到明天非农摘要还太早，猜是Warsh对劳动力市场稳健的预测",
+          "details": "Ed Bradford认为Fed主席拿到明天非农摘要还太早，猜是Warsh对劳动力市场稳健的预测。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "kol-equity-dec3",
+      "topic": "KOL：美股观点",
+      "topic_tag": "macro-other",
+      "title": "KOL美股：ES 7408重做空、盈利二阶导见顶、仓位极低、负反馈",
+      "summary": "Andy Constan在ES 7408重新做空仍是空头；Jurrien Timmer认为盈利增速二阶导可能见顶；THE SHORT BEAR称若QQQ收复200日EMA或迎强势反弹；JH提示macro利空、flows利多的负反馈；tif指ANT为AI芯片听证渲染RSA恐惧、其员工献金覆盖19/23位发言参议员。",
+      "bullets": [
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "在ES 7408重新做空，仍是空头",
+          "details": "Andy Constan在ES 7408重新做空；因digital coins爆掉下跌，回补10%空头，仍是空头。",
+          "important": true
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "盈利增速二阶导可能见顶",
+          "details": "Jurrien Timmer：盈利增速的二阶导可能已见顶；影响多大取决于增速只是放缓到10-15%，还是转负。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "仓位很低，QQQ若收复并守住200日EMA或迎强势反弹",
+          "details": "THE SHORT BEAR：仓位很低，QQQ若收复并守住200日EMA，可能迎来很强的一段。",
+          "important": false
+        },
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "macro利空、flows利多；资产越高Fed紧缩概率越高的负反馈",
+          "details": "JH：macro利空、flows利多：资产价格越高Fed紧缩概率越高的负反馈。",
+          "important": false
+        },
+        {
+          "actor": "tif",
+          "actor_type": "KOL",
+          "text": "ANT渲染RSA恐惧，其员工献金覆盖19/23位听证发言参议员",
+          "details": "tif：ANT为AI chip听证渲染RSA恐惧叙事，其员工政治献金覆盖听证会上发言的23位参议员中的19位。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "ES"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "kol-crypto-dec3",
+      "topic": "KOL：Crypto",
+      "topic_tag": "macro-other",
+      "title": "KOL：Crypto风险拆解、MSTR稳定、STRC空单、AI带来托管风险",
+      "summary": "Brandon Carl按风险类型拆解加密风险（SoV/交易/敏捷性/流动性）。Andy Constan称MSTR按正确mNAV在大跌中仍稳定。Trade_the_Matrix加码STRC空单、预计3月内归零。Mark Minervini与AB Kuai.Dong指出AI让坏人攻击能力大增并批Cloudflare/Anthropic兜售叙事。",
+      "bullets": [
+        {
+          "actor": "Brandon Carl",
+          "actor_type": "KOL",
+          "text": "按风险类型拆加密风险；时间拖越久越糟、流动性是关键",
+          "details": "Brandon Carl按风险类型拆crypto的加密风险：时间拖得越久越糟。Store of Value Risk：就他理解Bitcoin这项风险很低，其他币情况各异；Transaction Risk：椭圆曲线加密的风险更高，前沿实验室等披露的信息仍少；Agility Risk：主流去中心化资产由联盟治理、决策官僚，不像Jamie Dimon能单方面下令，AI突破快过联盟反应；一旦出逃、交易会越来越one-way即流动性风险；钱包和币种多、加上流动性风险，极易受标题冲击。",
+          "important": true
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "MSTR按正确mNAV算在大跌中仍稳定，是适度高成本加杠杆BTC封闭基金",
+          "details": "Andy Constan：MSTR照正确的mNAV算，在大跌中仍相当稳定：它就是一只适度、高成本加杠杆的BTC封闭基金。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "加码$STRC宏观空单，预计3月内归零，目标70平一半",
+          "details": "Trade_the_Matrix：加码$STRC宏观波段空单，认为全球risk-off，未来3 months STRC会归零；目标70平一半；预期开盘后卖压大。",
+          "important": false
+        },
+        {
+          "actor": "Mark Minervini",
+          "actor_type": "KOL",
+          "text": "AI令坏人攻击能力大增，Bitcoin类数字财富托管风险独特",
+          "details": "Mark Minervini：AI让坏人的攻击能力大增；Bitcoin这类纯数字财富有独特风险，尤其托管缺少保障、冗余和保险时。",
+          "important": false
+        },
+        {
+          "actor": "AB Kuai.Dong",
+          "actor_type": "KOL",
+          "text": "Cloudflare/Anthropic渲染AI攻防威胁同时兜售服务抬股价",
+          "details": "AB Kuai.Dong：Cloudflare和Anthropic一边传播AI攻破新技术的威胁论，一边兜售自家新服务、抬高股价。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "MSTR",
+        "NET"
+      ],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-04",
+      "image_urls": [
+        "/uploads/2026-12-04/1c98fbdb4d77.png"
+      ]
+    },
+    {
+      "id": "sellside-rates-dec3",
+      "topic": "卖方：利率/资金面",
+      "topic_tag": "rates",
+      "title": "JPM/Barclays/BofA：数据偏强曲线不动、SRF压力显现、2027波动分化",
+      "summary": "JPM：初请降至181K年内最低、ISM非制造业59.4、10Y 5.07%、2s10s 21.3bps；预计11月非农+100K、失业率4.1%；12/3至2027/1/12国债净偿还$191B。Barclays：SRF用量$23B-$42B，Q1 T-bill净发$500B、TGA 4月或$1.2T，呼吁Fed下周重启SRF。BofA：2027美日紧缩、欧澳韩转向，1y10y vol公允90-95bps、UST 10Y年底4.75%。",
+      "bullets": [
+        {
+          "actor": "JPM UST",
+          "actor_type": "Analyst",
+          "text": "初请181K年内最低、ISM非制造业59.4、2s10s 21.3bps；预计11月非农+100K",
+          "details": "JPM UST：数据偏强但曲线基本不动——初请降10K至181K（共识192K）为年内最低；续请1730K（共识1708K）略高但仍低于过去3y；PMI终值降2.4至53.8为五个月最低；ISM非制造业升5.6至59.4为8月以来最高。10Y 5.07%（-0.1bp，YTD +92.2bps），2Y 4.86%（-0.4bp，YTD +139.3bps），2s10s 21.3bps。预计11月非农+100K略高于共识，失业率4.1%与共识一致。委员会聚焦通胀，过去3mo就业报告发布日已实现波动率比率低于非数据日均值；维持2s/5s趋平，提示JPM预测高于共识、前端收益率上行风险。预计12/3至2027/1/12国债净偿还$191B。",
+          "important": true
+        },
+        {
+          "actor": "Barclays Funding",
+          "actor_type": "Analyst",
+          "text": "SRF用量$23B-$42B，Q1 T-bill净发$500B，呼吁Fed下周重启SRF",
+          "details": "Barclays：一直预期的融资压力已经显现，月末最明显：上周五至本周二SRF用量$23B-$42B，源于大量T-bill供给、储备下降和季节性银行资产负债表约束。年底前会有缓解（T-bill大幅偿还、TGA月底达$850B），但Q1急剧逆转：Fed购买前财政部预计净发T-bill约$500B，推高T-bill收益率和隔夜利率；TGA 1月底回升至$1T以上，4月税收或推至$1.2T。债务上限2月生效，财政部或从3月起削减T-bill，但对4月波动影响温和。基线以每月$10B开始建储备，或用$20B留更多缓冲，重申呼吁Fed下周重启SRF。",
+          "important": false
+        },
+        {
+          "actor": "BofA Rates Vol",
+          "actor_type": "Analyst",
+          "text": "2027分化：美日紧缩、欧澳韩转向；UST 10Y年底4.75%、1y10y vol 90-95bps",
+          "details": "BofA：2027年全球利率波动从同步冲击转向政策分化：美日持续紧缩、波动维持高位；欧洲、澳洲、韩国最后一次加息后转向按兵不动或降息、波动下降、期限结构变陡；CNH维持低位。预计Fed在2027Q1完成三次加息后长期按兵不动，1y10y波动率公允90-95bps、区间80-105bps，UST 10Y 2027年底约4.75%、10Y SOFR约4.45%。交易：做空1y1y对1y10y vol（目标20bps/vega、止损-10）、做多1y10y接收方价差（目标35、止损-15）、15m5y对3m5y接收方日历价差（目标30、止损-10）、6mo远期2s10s下限阶梯（目标15.5、止损-10）。欧元区1y10y 60-80bps；BoJ 2027年7月前加息三次至约2%。MOVE超90-100bps时风险资产转差；美元最优配置69%（vs 2015-25年77-80%）。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT",
+        "MOVE"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "JPM",
+        "Barclays",
+        "BofA"
+      ],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-metals-dec3",
+      "topic": "卖方：金属/黄金",
+      "topic_tag": "macro-other",
+      "title": "DB/JPM金属：黄金急跌为杠杆清算、CTA最大空头；JPM看2027Q4金$4500、铜$12250",
+      "summary": "DB：黄金急跌主要杠杆清算，CTA黄金-37%白银-42%铂-38%钯-40%；实物与央行需求仍强；看Gold 2027Q4约$5000/oz；美中合计持有70%地上铜库存。JPM：基本金属看跌出清持续到2027H1；铜2027Q4均价$12250/t、铝跌向$2500/t、锌$3415/t、镍$15500-16500/t；Gold 2027Q4 $4500/oz、2028年$5063/oz；央行购金2027降至750t、ETF升至480t。",
+      "bullets": [
+        {
+          "actor": "DB Metals Flows",
+          "actor_type": "Analyst",
+          "text": "黄金急跌为杠杆清算，CTA为历史最大空头，看2027Q4约$5000/oz",
+          "details": "DB：黄金这轮急跌主要是杠杆清算，跌得最猛的一段来自流动性。CME黄金总持仓已降到2008年水平，CTA持仓估计为历史最大规模的-37%，处实际上的'最大空头'；白银-42%、铂金-38%、钯金-40%。底层需求仍很强：中国以外的黄金ETF在回调中持续买入，9月以来XAU现货需求比2025年更强，官方购金和亚洲、BRICS Plus进口没停。UST深度熊市、地缘碎片化、价值储存需求和流动性四因素支撑Gold在2027Q4回到$5000/oz附近。Fed在VIX大涨时加息只发生过3次（2000年5月、2006年6月、2018年12月），每次都是那轮周期最后一次加息。美国和中国合计持有全球地上铜库存70%，LME库存只有8%在美国以外可用，资源安全主题被严重错误定价。",
+          "important": true
+        },
+        {
+          "actor": "JPM Metals Outlook",
+          "actor_type": "Analyst",
+          "text": "基本金属看跌出清持续至2027H1；铜2027Q4均价$12250/t、金2027Q4 $4500/oz",
+          "details": "JPM：基本金属看跌出清持续到2027H1。美国2027年转为去库存，铜价向$11000/t靠拢，但预测2027Q4均价$12250/t、全年$11750/t（原文两处不一致）；精炼铜平衡2026年+447kt、2027年+6kt、2028年+301kt。印尼主导的过剩下，铝到2027年底跌向$2500/t，原铝平衡从2026年-771kt转为2027年+1394kt。锌2027年均价约$3415/t；镍2027/28年$15500-$16500/t。Gold在2027Q4回到$4500/oz，2027年均价$4100/oz、2028年$5063/oz。央行购金从2026年935t降到2027年750t，ETF购金从240t升到480t。白银2027年底$56/oz，金银比维持80以上。铂金2027H2转向短缺反弹至$1800/oz；钯金$1000-$1200/oz。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GLD",
+        "SLV",
+        "GDX",
+        "FCX"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "DB",
+        "JPM"
+      ],
+      "date": "2026-12-04",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-equity-ai-dec3",
+      "topic": "卖方：跨资产/AI周期",
+      "topic_tag": "ai",
+      "title": "JPM：底部信号全触发、周期中段买回调；DB：AI触发3/5项见顶指标",
+      "summary": "JPM Cross-Asset称底部信号已全部触发（VIX曲线倒挂、从36回落破5日均线、相关性见顶、10Y盈亏平衡企稳），11/17后技术失守但未越顶部阈值，相当于周期中段的回调。DB AI Cycle追踪200年19项通用技术的5项见顶指标，AI触发3项（翻倍、跑赢50%、CAPE），未到1929/2000崩盘前的4-5项条件。",
+      "bullets": [
+        {
+          "actor": "JPM Cross-Asset Factors",
+          "actor_type": "Analyst",
+          "text": "底部信号全触发；VIX从36回落破5日均线；周期中段可买回调",
+          "details": "JPM Cross-Asset：底部信号已全部触发，最糟的时候可能已过：VIX曲线倒挂、VIX触及30以上投降水平后从36回落并突破5日均线，隐含相关性见顶回落，10Y盈亏平衡通胀率暴跌后企稳。11/17后技术支撑失守但顶部信号没越过关键阈值，相当于周期中段可买入的回调。往后看，股债收益率可能同时上行、政府债券分散化作用减弱，建议转向利率动量、商品套息和外汇价值等风险溢价。",
+          "important": true
+        },
+        {
+          "actor": "DB AI Cycle",
+          "actor_type": "Analyst",
+          "text": "AI触发3/5项通用技术见顶指标，未到1929/2000崩盘前4-5项条件",
+          "details": "德银研究院追踪200y来19项通用技术。历史上这类股票见顶前常出现五项指标：前沿股票24mo翻倍；24mo跑赢大盘50pp；市值加权跑赢等权25%以上；合格上市数量3y翻倍；CAPE超过20y均值1.5x。1929年和2000年崩盘前触发4-5项。AI目前触发3项（翻倍、跑赢50%、CAPE）。普通抛售要变成洗牌通常需要衰退加融资收紧；目前衰退风险低，Fed刚开始加息，超大规模云厂商刚从现金流为正转向大规模发债。未来一年最该盯AI融资条件及2027年IPO会不会激增。若重走IT时代中位数路径，先跑赢近5.5y、第10y回吐约一半涨幅。",
+          "important": false
+        },
+        {
+          "actor": "Kobeissi Letter",
+          "actor_type": "KOL",
+          "text": "S&P 500等权2026年H2跑赢S&P 500 4.22pp，2000年来最大之一",
+          "details": "图表显示S&P 500等权指数vs S&P 500半年期表现差：1995-2026年中，2026年H2等权跑赢4.22个百分点（红框标注），为2000年（18.49）、2001年（9.43）、2008年（9.95）、2009年（6.92）、2020年（4.06）、2022年（3.81）之外的少数大幅跑赢半年之一；此前2024年与2025年H1分别跑输-10.41与-5.02。",
+          "important": false
+        },
+        {
+          "actor": "TradingView图",
+          "actor_type": "KOL",
+          "text": "SOX本周+8.9%，有望连续五周单周涨跌≥8%，2001年来首次",
+          "details": "费城半导体指数SOX图表：本周+8.9%，有望连续五周单周波动≥8%（无论方向），自2001年3月12日至4月20日六连周以来首次出现这种五连以上行情。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "RSP",
+        "SOXX",
+        "SMH"
+      ],
+      "image_indexes": [
+        1,
+        2
+      ],
+      "importance": 3,
+      "sources": [
+        "JPM",
+        "DB",
+        "TKL"
+      ],
+      "date": "2026-12-04",
+      "image_urls": [
+        "/uploads/2026-12-04/cb76cb988f4e.png",
+        "/uploads/2026-12-04/6d8370f8a117.png"
+      ]
+    },
+    {
+      "id": "btc-etf-unrealized-dec3",
+      "topic": "BTC ETF未实现盈亏",
+      "topic_tag": "macro-other",
+      "title": "BTC Spot ETF未实现亏损扩大至-$28.22B",
+      "summary": "Bianco Research图：12/3 BTC Spot ETF总未实现盈亏降至-$28.22B（现价$53,675 vs 平均成本$84,049），较前高10/6/25的+$44.05B巨幅反转，6/25/26曾录-$22.44B。",
+      "bullets": [
+        {
+          "actor": "Bianco Research",
+          "actor_type": "Analyst",
+          "text": "BTC Spot ETF未实现亏损扩至-$28.22B，现价$53,675 vs 成本$84,049",
+          "details": "Spot Bitcoin ETFs Unrealized Gains/Losses：12/3/26 BTC价$53,675、ETF加权平均成本$84,049，总未实现盈亏-$28.22B；对比10/6/25曾录+$44.05B高点、6/25/26 -$22.44B。1/10/24基准起点。2026年前高$124,962。",
+          "important": true
+        },
+        {
+          "actor": "Bianco Research",
+          "actor_type": "Analyst",
+          "text": "平均成本线仍横盘在约$84K，反映持续ETF买入在高位被套",
+          "details": "蓝线（平均成本）为BTC ETF日度流入加权的5PM现货价，2026年以来平均成本横盘在$80-84K区间，当前价$53,675远低于成本线。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "IBIT",
+        "FBTC"
+      ],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "Bloomberg",
+        "Bianco Research"
+      ],
+      "date": "2026-12-04",
+      "image_urls": [
+        "/uploads/2026-12-04/1c98fbdb4d77.png"
+      ]
+    }
+  ]
+}
