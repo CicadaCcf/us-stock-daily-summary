@@ -1,0 +1,824 @@
+{
+  "topics": [
+    {
+      "id": "nvda-congress-huang-probe-dec06",
+      "topic": "英伟达-黄仁勋国会风波",
+      "topic_tag": "ai",
+      "title": "NVDA推迟10-Q+内控失效，国会围攻黄仁勋",
+      "summary": "NVDA提交Form 12b-25推迟10-Q，承认财报内控存在重大缺陷，董事会11月8日启动对黄仁勋与Megaspeed前高管关系的独立调查，PwC对内控审计意见不再可依赖。国会两党围攻，Lutnick被传唤12月17日作证，三项对华芯片限制法案拟并入NDAA。Trump为黄辩护并暗示可能赦免，但DOJ称无犯罪证据、调查仍进行中。",
+      "bullets": [
+        {
+          "actor": "NVDA",
+          "actor_type": "Corporate",
+          "text": "NVDA提交12b-25推迟10-Q，承认内控重大缺陷",
+          "details": "NVDA提交Form 12b-25（CFO Colette Kress签署）延期通知推迟10-Q，拟在延期期内提交，承认财报内控存在重大缺陷；12月3日认定2026财年10-K中管理层对内控有效性的结论和普华永道的内控审计意见不应再被依赖，称缺陷未导致此前历史财报错报，但未来可能导致重大错报；正重新评估在台湾的部分受管制产品出货是否合规；在近期国会听证后正重新评估和审查信息披露。",
+          "important": true
+        },
+        {
+          "actor": "NVDA董事会",
+          "actor_type": "Corporate",
+          "text": "董事会11月8日启动对黄与Megaspeed前高管关系的独立调查",
+          "details": "董事会11月8日启动对黄仁勋与Megaspeed前高管关系的独立调查，由独立董事聘外部律师进行；调查还涉及黄与英伟达员工的关系违反公司政策，及前EVP Ajay Puri与超微前销售主管的关系；调查同时审查是否违反出口管制规则。存在以下重大缺陷：高管未定下适当的高层基调；高管未按行为准则申报关系；举报热线处理未上报。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump替黄辩护，不排除赦免",
+          "details": "Trump称参院共和党人作证前征询过他，他让他们想问什么就问，希望全部真相公开；看了黄的作证，质询很严厉，但未见违法、未见须离开公司的事；称没有黄就不会有英伟达，不愿看到英伟达失去他；听证令黄难堪，不排除赦免；在亚利桑那台积电奠基礼上称黄是最聪明的人。已和Lutnick谈过，Lutnick说没什么可隐瞒，称参院银行委传唤Lutnick是侮辱。",
+          "important": false
+        },
+        {
+          "actor": "参院银行委/Tillis",
+          "actor_type": "US-Congress",
+          "text": "参院银行委口头表决授权传唤Lutnick 12月17日出席",
+          "details": "参院银行位委Thom Tillis称Lutnick示意不出席，银行委口头表决授权传唤Lutnick，Lutnick若12月17日不出席即强制作证；Lutnick随后发帖称会出席12月17日的公开听证。",
+          "important": false
+        },
+        {
+          "actor": "Tim Scott",
+          "actor_type": "US-Congress",
+          "text": "三项对华芯片限制法案拟并入NDAA",
+          "details": "Tim Scott同意三项对华芯片限制法案（AI Overwatch Act、Chip Security Act、Match Act）并入国防授权法（NDAA），涉及英伟达AI芯片和ASML设备对华销售，Scott是最后一位需要点头的议员，两院领袖此前已同意。民主党参议员加列戈认为法案管得太宽，透露国会可能把它踢出今年的国防法案，法案还没死。",
+          "important": false
+        },
+        {
+          "actor": "Warren/Kennedy/Van Hollen/Warner",
+          "actor_type": "US-Congress",
+          "text": "多位参议员指黄撒谎、要求收紧出口管制权",
+          "details": "Elizabeth Warren对MS NOW称黄明显向国会撒谎，属重罪；John Kennedy称Lutnick解释不清，国会可把出口管制权移给Bessent或Rubio；Chris Van Hollen（民）称商务部忽视Megaspeed预警，愿支持扣减商务部拨款；参院情报委副主席Mark Warner（民）称CEO不知情说法不可信，政府放松监管完全错误。",
+          "important": false
+        },
+        {
+          "actor": "Todd Blanche (DOJ)",
+          "actor_type": "US-Executive",
+          "text": "DOJ称无黄或NVDA犯罪证据但调查仍进行",
+          "details": "DOJ部长Todd Blanche称司法部没有黄或英伟达犯罪的证据，但调查仍在进行；称Megaspeed在被调查，英伟达涉及该案并已把Megaspeed列入黑名单，但两家都不是调查对象；立场基于现有证据，可能变化；称CIA局长没有说Alice Huang是间谍，担忧在于她接触了国安风险。",
+          "important": false
+        },
+        {
+          "actor": "John Ratcliffe (CIA)",
+          "actor_type": "US-Executive",
+          "text": "CIA称一直在追踪Alice Huang与中方获取芯片企图",
+          "details": "CIA局长John Ratcliffe称黄本应申报与Alice Huang的关系；称多家情报机构一直在追踪Alice Huang的活动和中方获取英伟达先进芯片的企图；CIA发现国安隐患并确保决策层知情；被问她与国安部的关系时不给机密答案，只提中国军民融合法律可要求公民应要求提供信息。",
+          "important": false
+        },
+        {
+          "actor": "Wright (能源部)",
+          "actor_type": "US-Executive",
+          "text": "能源部长称黄离职时许可被撤，恢复可能性很低",
+          "details": "能源部长Wright称黄离职时许可被撤，恢复可能性很低；黄仁勋承认配备英伟达设备的电脑被走私到中国，\"很可能\"是国家安全方面的失职，信息泄露给中国的可能性极低。",
+          "important": false
+        },
+        {
+          "actor": "白宫Sean Hayes",
+          "actor_type": "US-Executive",
+          "text": "白宫致黄律师：不主张行政特权但要求公开前审慎",
+          "details": "白宫副法律顾问Sean Hayes致黄律师邮件：Trump不主张行政特权，但要求公开披露前审慎考虑国安，称更适合由行政部门回答的问题可转给白宫，周末都可以沟通。",
+          "important": false
+        },
+        {
+          "actor": "Politico/WSJ/Semafor",
+          "actor_type": "新闻",
+          "text": "媒体：11人董事会成华府目标，Megaspeed或属关联交易",
+          "details": "Politico报道称黄在国会表现糟糕后，NVDA 11人董事会成为华盛顿议员的目标，Board受审视的点：对黄与涉嫌中国间谍婚外情知情多少、政府在劝其复职中的作用。WSJ评论：Megaspeed或属关联交易，英伟达可能被迫重述财报，若重述须补关联方附注，可能披露迄今未公开的Megaspeed交易金额；英伟达称内控报告不可依赖，但未称过往财报不可依赖，PwC也未撤回审计意见。Semafor：英伟达将推迟10-Q，内部对措辞和黄证词有分歧，Kress本周在UBS会议上称会按期提交，后称需要更多时间梳理风险。",
+          "important": false
+        },
+        {
+          "actor": "CNBC/CBS/财新",
+          "actor_type": "新闻",
+          "text": "中国卫星公司用16块A800训练AI；Megaspeed最大客户为阿里新加坡",
+          "details": "CNBC：中国卫星公司用16块A800训练AI，其卫星据称被伊朗购得。CBS：Nvidia东南亚\"核心战略伙伴\"VSTECS部分由中国政府持股，总部在香港，在华有10家子公司，持有Nvidia在新加坡、泰国、印尼、菲律宾的四家芯片分销伙伴，与被美国列黑名单的中国军方关联企业合作。财新：Megaspeed最大客户是阿里新加坡子公司，预付超$2B，对应约5,000台服务器。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "ASML"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Politico",
+        "WSJ",
+        "Semafor",
+        "Reuters",
+        "CNBC",
+        "CBS",
+        "财新"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "trump-iran-fed-remarks-dec06",
+      "topic": "Trump发言-伊朗/Fed",
+      "topic_tag": "geo",
+      "title": "Trump：伊朗麻烦大了；Fed有\"inflation yips\"",
+      "summary": "Trump称Fed若降息美国经济可增长20%，批Fed有\"inflation yips\"、无真实通胀。对伊朗强硬表态，称可随时动手，伊朗出口从200万桶/日降到零，里亚尔失去80%。F-16坠机称没人知道发生了什么。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump：Fed降息经济可增长20%，批Fed有inflation yips",
+          "details": "Trump: When we do well, they should lower interest rates, not raise them，称Fed lower interest rates的话美国经济增长可达20%，称Fed有\"inflation yips\"；称\"no real inflation\"、物价在下跌。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump对伊朗强硬：可随时动手；里亚尔失去80%",
+          "details": "Trump称伊朗麻烦大了，在向我们要各种好处；任何协议必须是持久的，否则我们会再打；伊朗领导人没了，很多时候我们不知道打交道的人有没有权力。在Reagan国防论坛称我们可以随时干掉他们，但我们在等，想客气一点，可以很快、很近就动手，也可以再等一等，伊朗出口因封锁从200万桶/日降到零，里亚尔失去80%；战争对选举有伤害也值得。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump对F-16坠机：没人确切知道发生什么",
+          "details": "对Fox称F-16，没人确切知道发生了什么，飞行员状态很好。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Fox",
+        "Reagan Defense Forum"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "ai-crypto-quantum-dec06",
+      "topic": "AI量子破解加密货币",
+      "topic_tag": "ai",
+      "title": "AI数学突破+NSA拟限制AI密码学研究冲击加密",
+      "summary": "美国国家安全局考虑限制AI驱动的密码学研究，要求AI行业从业人员取得安全许可。OpenAI用内部AI模型构造出四维光滑庞加莱猜想反例，DeepSeek发布系统性风险管理政策。Anthropic的Sam McCandlish称今年发布的多数Claude模型训练算力低于1e26 FLOPs。Arkham标为\"中本聪\"的钱包沉睡17年后苏醒（后澄清为Arkham系统被黑客添加假标签）。Musk转发称BTC私钥组合安全、把密码从256位加到2048位即可。",
+      "bullets": [
+        {
+          "actor": "NSA",
+          "actor_type": "US-Executive",
+          "text": "NSA考虑限制AI驱动的密码学研究",
+          "details": "美国国家安全局正在考虑限制人工智能驱动的密码学研究，潜在规定包括要求AI行业从业人员在开展敏感密码学工作时取得美国政府颁发的安全许可，并采取档旅限制商业AI用户发现密算法漏洞的能力。",
+          "important": true
+        },
+        {
+          "actor": "OpenAI",
+          "actor_type": "Corporate",
+          "text": "OpenAI发布预印本：用AI构造四维光滑庞加莱反例",
+          "details": "OpenAI发布预印本，称用内部AI模型构造出四维光滑庞加莱猜想反例。",
+          "important": false
+        },
+        {
+          "actor": "DeepSeek",
+          "actor_type": "Corporate",
+          "text": "DeepSeek发布系统性风险管理政策，部分前沿模型可能不开源",
+          "details": "DeepSeek发布系统性风险管理政策，部分前沿模型可能不再开放权重，拟开源模型须在无服务层护栏下测网络攻击、化学或生物、有害操纵、失控四类风险。",
+          "important": false
+        },
+        {
+          "actor": "Sam McCandlish (Anthropic)",
+          "actor_type": "Corporate",
+          "text": "Anthropic：今年多数Claude模型训练算力低于1e26 FLOPs",
+          "details": "Anthropic的Sam McCandlish：今年发布的多数Claude模型训练算力低于1e26 FLOPs。",
+          "important": false
+        },
+        {
+          "actor": "Arkham",
+          "actor_type": "新闻",
+          "text": "标为\"中本聪\"钱包苏醒；市场传为Arkham被黑加假标签",
+          "details": "Arkham标为\"中本聪\"的钱包沉睡近17y后苏醒，链上显示该钱包在区块#30178挖出50 BTC，但没有证据关联中本聪，据市场报道黑客入侵Arkham系统添加假标签。",
+          "important": false
+        },
+        {
+          "actor": "Musk",
+          "actor_type": "KOL",
+          "text": "Musk转发称BTC私钥破解无近期风险",
+          "details": "Musk过去几天第5、第6次为比特币站台:转发tetsuo分析称私钥组合多到全世界矿机硬猜也要比宇宙年龄长，最快办法也要10B年，被盗都源于私钥泄露，不是数学被破；他认为不必恐慌，把密码从256位加到2048位即可，难点只是传输和计算成本。Musk另称AI/SI带来的加密漏洞\"no immediate risk\"银行账户和加密货币。",
+          "important": false
+        },
+        {
+          "actor": "Luke Hutchison",
+          "actor_type": "KOL",
+          "text": "KOL：P=BQP不违反主流后量子假设",
+          "details": "Luke Hutchison：𝖯 = 𝖡𝖰𝖯不违反主流后量子假设(LWE、P != NP、ETH等都不受影响)，即使成立也只击穿Abelian Cryptomania(RSA、ECC、DH)，LWE、hashes和全部5个post-quantum Impagliazzo worlds完好，Decision BQP弱于量子采样，RCS/BosonSampling仍可保持困难。",
+          "important": false
+        },
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "KOL：NSA限制属搞破坏；AI训练成本早被DeepSeek验证可低",
+          "details": "2030FY：NSA限制属于\"纯搞破坏、不创造价值\"；网安攻防一体，能限制美国大公司不搞破解，限制不了外面基于开源破解，再让大公司卖安全方案，最终等于给全世界多收一道\"安全税\"。DeepSeek两年前就验证单次预训练成本可以很低且持续下降；如Gavin Baker所说，大开销在强化学习、消融实验和反复尝试，使Anthropic训练支出可占70%；现在更重要的是推理收入端打开新场景的商业化空间。ANT这个玩法下去，早晚也会有反噬。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "MSTR",
+        "COIN"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Arkham",
+        "OpenAI",
+        "DeepSeek",
+        "Anthropic"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "crypto-kol-views-dec06",
+      "topic": "KOL观点-加密市场",
+      "topic_tag": "macro-other",
+      "title": "多位KOL唱衰BTC：量子/治理/估值三重压力",
+      "summary": "多位KOL看空BTC：Joseph Wang称加密货币基本终结，崩盘将通过margin call溢出到纳斯达克；Brandon Carl批治理慢；Andy Constan、@hughesanalytics、Breitstein、Cassandra、Dow均看空。MSTR相关STRC优先股被THE SHORT BEAR和Trade_the_Matrix警告反馈循环，可能归零。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：BTC基本终结，崩盘将溢出纳指",
+          "details": "AI数学突破动摇密码学根基，虽然加密货币可以通过更新协议来防御，但比特币等去中心化网络达成升级共识极其缓慢（可能需要数月甚至一年），Joseph直言比特币及整个加密资产类别已经基本终结；加密货币作为美联储官方统计之外的\"影子资产\"，曾让大量年轻男性实现财富跃升并支撑消费；其崩盘不仅会迫使这批群体削减开支甚至重返职场，还会因币圈与投机性科技股交易者高度重合，通过保证金追缴（Margin calls）引发向纳斯达克科技股的抛售溢出。",
+          "important": true
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "STRC显示MSTR断点，低mNAV增发形成反馈循环",
+          "details": "STRC显示MSTR面临的断点，MSTR普通股的卖压今年第二次传到优先股STRC；STRC优先于普通股，mNAV低于1时增发普通股是稀释，相当于折价卖BTC；Strategy已在低于或接近1的mNAV增发，主要用于付优先股股息和在低于面值时回购STRC，折价扩大而优先股义务仍大，会形成增发—股价承压的反馈循环，若加密新闻严重性上升，BTC可能面对MSTR和其他DATS本轮未见过的连锁抛售。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "Trade_the_Matrix：STRC将归零，MSTR 2028初耗尽现金",
+          "details": "STRC会归零，Bitcoin是预告片，预计全球risk-off下STRC在三个月内崩盘；Bitcoin在50k下方待得越久，STRC卖压越大，50是关键位，到2027年底MSTR开始大规模卖Bitcoin，若Bitcoin持续疲弱，现金约在2028年初耗尽；他认为按4th turning周期这很可能。SPR即将降到最低运行水平，USDT储备缓冲也在趋零，储备耗尽守不住1.00锚定。",
+          "important": false
+        },
+        {
+          "actor": "Brandon Carl",
+          "actor_type": "KOL",
+          "text": "Brandon Carl：加密治理反应慢是最大问题",
+          "details": "加密货币最明显的问题是治理:共识驱动、反应慢，所以必须最主动应对未来风险；方案应早已定好以便加速执行；换作BlackRock或Coinbase会更多介入。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "Andy Constan：BTC不配作beta组合核心",
+          "details": "BTC不配作beta组合的核心资产，除非与黄金驱动和价格相关、与股票相关性大降、波动率大降；在42069持有一枚，涨跌都无所谓，宁愿归零。",
+          "important": false
+        },
+        {
+          "actor": "@hughesanalytics",
+          "actor_type": "KOL",
+          "text": "BTC未来三个月可能再腰斩",
+          "details": "@hughesanalytics：BTC未来三个月可能再腰斩，没有基本面底，持有者需小心。",
+          "important": false
+        },
+        {
+          "actor": "Lance Breitstein",
+          "actor_type": "KOL",
+          "text": "Breitstein六点看空BTC：五年名义-17%、实际-32%",
+          "details": "Lance Breitstein关于crypto的六点观察：1.把BTC当身份的人不接受这条新闻可能是真威胁；BTC价格取决于认知，价值储存要靠大众相信；2.反驳只有\"FUD\"和\"buy the dip\"；Bitcoin近五年名义回报-17%、实际-32%，跑输多数大类资产；本人没有做空；3.阴谋论者只假设有人制造FUD，却不考虑\"私有LLM在密码学上的进展比公开的更大\"；4.crypto圈对风险极度degen，上万人加杠杆爆仓被视为常态；5.十五年过去，区块链实际经济效用相对投入的资本和估值很弱；6.很多所谓交易者只是无脑抄底或赌徒。结论：Bitcoin的技术寿命可很短，要保持认错的开放和风控。",
+          "important": false
+        },
+        {
+          "actor": "Cassandra Unchained/Dow",
+          "actor_type": "KOL",
+          "text": "更多KOL：BTC可能因量子威胁被恐慌抛售",
+          "details": "Cassandra Unchained：BTC \"that rat poison\"可能在因量子计算威胁被恐慌抛售，但估值依旧可笑。Dow：\"RIP #Bitcoin\"：建立在对货币政策的幼稚误解和对GFC救助的偏执解读上，最后由腐败的总统炒作到顶，接盘的是被误导的小人物。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "MSTR",
+        "COIN"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-kol-views-dec06",
+      "topic": "KOL观点-NVDA",
+      "topic_tag": "ai",
+      "title": "KOL评NVDA：多层不确定性、盈利面临下修",
+      "summary": "El-Erian列举NVDA新增不确定性层；theleahfiles称囚徒困境需看股东诉讼和民主党传唤权；Stahel警告市场开始计入更小业务、低利润率和盈利下修；Muddy Waters称10-Q是否交难判断；Gavin Baker为A800合法性辩护、批NYT。",
+      "bullets": [
+        {
+          "actor": "El-Erian",
+          "actor_type": "KOL",
+          "text": "El-Erian：NVDA再添内控失效和财报存疑不确定性",
+          "details": "又一层英伟达不确定性：芯片和地缘变化、出口与循环融资不确定性之外，再加上内控失效和过往财报存疑；听证\"great theatre\"；对全球经济和市场的影响：对华科技出口收紧、英伟达作为\"AI's central bank\"的角色更不确定、后续调查扩大。",
+          "important": true
+        },
+        {
+          "actor": "Alexander Stahel",
+          "actor_type": "KOL",
+          "text": "Stahel：Trump能找回黄但不能赦免盈利",
+          "details": "Trump能把黄仁勋找回来，但不能赦免Nvidia的盈利；激励第一天就分化：黄仁勋把出口决定推给Teter，Teter次日作证相反；\"the captain was first into the lifeboat\"；市场开始计入更小的业务、更低利润率和大量盈利下修，且很可能长期没有黄仁勋。",
+          "important": false
+        },
+        {
+          "actor": "theleahfiles",
+          "actor_type": "KOL",
+          "text": "theleahfiles：囚徒困境需靠股东诉讼/民主党传唤破局",
+          "details": "英伟达丑闻是教科书式囚徒困境，每个人的最优解是先甩锅；Trump的赦免权让多数人沉默，听证后他改了规则，能打破局面的是Trump赦免不了的：股东诉讼、1月民主党的传唤权。",
+          "important": false
+        },
+        {
+          "actor": "Muddy Waters",
+          "actor_type": "KOL",
+          "text": "Muddy Waters：10-Q是否交难判断，\"uncharted territory\"",
+          "details": "NVDA是否交10-Q很难判断：内部有董事会、黄仁勋及其一派高管、Teter和非一派高管、审计师、法务；外部有POTUS与DOC、国会、SEC、DOJ、客户和CCP；\"genuine uncharted territory\"。",
+          "important": false
+        },
+        {
+          "actor": "Gavin Baker",
+          "actor_type": "KOL",
+          "text": "Gavin Baker：涉事16块A800是合法出口；训练支出会加速",
+          "details": "涉事的16块A800是按拜登政府出口管制规则合法卖到中国的，称收紧出口管制会让华为追上英伟达，批NYT和对华鹰派。训练支出会加速，超大规模云对OAI/Anthropic的依赖在下降。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ORCL"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "kol-market-macro-dec06",
+      "topic": "KOL观点-宏观/美股",
+      "topic_tag": "macro-other",
+      "title": "KOL：就业温和、信用未确认底、年底痛苦交易向上",
+      "summary": "Diane Swonk称劳动力市场停滞不崩；Warren Pies称初始反应可能过度、FOMC反应函数转鹰；Ernie Tedeschi估breakeven -24K；Mikko称财政结构性恶化；Bob Elliott称信用不认可股市底；Dan Niles列NVDA四件事；Alphatica/Trade_the_Matrix/Kyle Bass给出技术与头寸观点。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：Fed下周再加息，还可能暗示明年再加1-2次",
+          "details": "受美国老龄化和移民减少等人口结构变化影响，Fed当下更看重失业率而非新增岗位数量；失业率逐步降至4.0%，清晰表明劳动力市场仍在趋于紧，表面薪资增速放缓主要是因为当月新增岗位集中于低薪行业，剔除岗位结构变化后，实际薪资增长依然坚挺；预计下周的美联储议息会议将再次加息，并可能强烈暗示明年还会继续加息1-2次。Joseph另称黄仁勋复职难挽AI泡沫终，若AI capex见顶放缓，由于本轮投资主力是基本面极佳的科技巨头，停止烧钱反而可能被投资者视为利好，即便引发经济衰退程度也将远温和于2000年，大概率浅度衰退；衰退压低抵押贷款利率将释放住房需求，地产成下一增长引擎。",
+          "important": true
+        },
+        {
+          "actor": "Warren Pies",
+          "actor_type": "KOL",
+          "text": "Warren Pies：Trump成\"史上最跛鸭\"，FOMC反应函数转鹰",
+          "details": "11月就业偏温和，初始市场反应可能过度：FOMC有两派，FCI派(如Warsh)和Phillip's曲线派(如doves里的Williams)；后者只看失业率是否更低。中期选举后Trump是\"the lamest duck in recent history\"，游说只会适得其反，FOMC成员会想证明独立性；\"Reaction function has shifted hawkish\"。",
+          "important": false
+        },
+        {
+          "actor": "Diane Swonk",
+          "actor_type": "KOL",
+          "text": "Diane Swonk：劳动力市场停滞不崩",
+          "details": "劳动力市场没有崩，是停滞：裁员低、离职也低，\"stability without dynamism\"。",
+          "important": false
+        },
+        {
+          "actor": "Ernie Tedeschi",
+          "actor_type": "KOL",
+          "text": "Tedeschi：非农breakeven增速可能为负-24K/月",
+          "details": "Ernie Tedeschi：美国非农\"breakeven\"增速很可能为负，他的模型估-24K/月。",
+          "important": false
+        },
+        {
+          "actor": "智堡Mikko",
+          "actor_type": "KOL",
+          "text": "Mikko：财政结构性恶化，利率只能上升至财政退出或AI熄火",
+          "details": "美国财政已是结构性恶化，财政不退出，美联储利率只能上升，直到财政退出或AI周期熄火。",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "Bob Elliott：信用市场不认可股票的底",
+          "details": "信用市场不认可股票的底：股票多头在力推把10天前的走势当作AI相关抛售的底部，信用市场远没那么确信风险峰值已过。",
+          "important": false
+        },
+        {
+          "actor": "Dan Niles",
+          "actor_type": "KOL",
+          "text": "Dan Niles：NVDA短期会被关进penalty box",
+          "details": "Dan Niles：1)两党国会围攻NVDA CEO；2)OpenAI Q4收入比目标少约20%；3)$ANT +37.1%；4)$HACK因AI可能破解加密+15.5%。NVDA 10-Q推迟、两党施压→NVDA短期会被关进penalty box。",
+          "important": false
+        },
+        {
+          "actor": "Alphatica",
+          "actor_type": "KOL",
+          "text": "Alphatica：周五大跌后74%未来5日有更低收盘",
+          "details": "\"Markets don't bottom on Friday\"是神话：1999年以来SPY周五跌1%以上共198次，74%的情况下未来5个交易日出现更低收盘。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "Trade_the_Matrix：SPY空头降2018年来最低，预示明年大熊",
+          "details": "SPY空头头寸降到2018年初以来最低(盘面见上)→明年可能出现大熊市。",
+          "important": false
+        },
+        {
+          "actor": "Kyle Bass",
+          "actor_type": "KOL",
+          "text": "Kyle Bass：盯ORCL CDS，隐含5年违约概率最高30%",
+          "details": "Kyle Bass盯住Oracle的CDS：Oracle与OpenAI绑定，OpenAI可说是最可能失败的LLM开发者；CDS定价隐含未来五年违约概率最高30%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "SPY"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-us-equity-dec06",
+      "topic": "卖方观点-美股",
+      "topic_tag": "earnings",
+      "title": "卖方美股：SPX目标7800-8700，终值占比接近历史高",
+      "summary": "GS 12M SPX目标8,700(+19.2%)，MS维持看多8,700、看好修正已结束；BofA 2027年底7800、维持risk-off至2/14；SPX较10月高点跌7%，AI基建跌22%、其余+7%。前10贡献占2027/2028共识EPS增长70%/60%，SPX终值占股权总价值~80%接近25年最高，17x forward P/E已计入ROE回落至~19%。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：12M SPX 8,700，2027 EPS增速11%低于一致17%",
+          "details": "GS 12个月SPX 8,700，较现价上行19.2%；上周MSCI US +5.6%领涨。2027年EPS增速11%，明显低于一致17%，2026年36%高于一致32%。GS认为SPX eps增速将从2026年的约30%放缓至2027年的18%，并在2028年降至11%(460美元)，略低于市场一致预期21%和16%(499美元)，考虑2028年半导体利润率温和压缩。前10大贡献股占2027年共识盈利增长近70%、2028年60%；一旦AI capex实质下滑或半导体利润率回落至历史均值，大盘盈利将显著下行。基于10年股息贴现模型，SPX终值占股权总价值约80%，接近25年最高；17x forward P/E已计入ROE从25%回落至约19%(接近过去十年均值)的前景。",
+          "important": true
+        },
+        {
+          "actor": "Morgan Stanley",
+          "actor_type": "Analyst",
+          "text": "MS维持看多：修正已结束，SPX基准8,700",
+          "details": "MS维持看多：修正已结束，SPX基准8,700，期货回补缺口，低点回测量能更弱。2027年EPS $420(+14%)，市场尚计入负增长。ERP模型显示估值低约3倍P/E。超配金融、工业、可选；6月以来首次看多半导体，维持超配半导体，半导体修正广度在35-40%企稳。美IG利差基准看窄至80bp、HY 310bp，上周CDX HY收窄17bp。新增Buy List加入AVGO、TSM等10只(风险标题已被市场消化定价)；已平仓Buy List移除ABBV、WMT等10只(转向顺周期和AI潜在赢家)。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：2027年底SPX 7800，维持risk-off至2/14",
+          "details": "BofA：Fed put远在价外，股市支撑有限，通胀恶化令put行权价下移。Flow Show仅倾向维持risk-off，至2月14日前做多美元，硬着陆风险被低估，等三条件再转向。US Equity Strategy年度展望2027年底SPX目标7800，回调是入场点，区间6600-8500约8%上行。权益情绪极悲观但可快速反转，企业盈利仍强；Fed权益put深度价外。全球EPS模型35%信号为增速上升，S&P前瞻EPS同比38%。2027年SPX EPS $420(+14%)低于一致$428，2026年增速约35%最大超预期已过。Flow Show条件触发：软着陆可见后转周期首选模拟半导体；科技基金10周来首次流出$1.4B。超配金融、可选、地产、通信、医疗，主题从建设AI转向使用AI。最大下行风险：芯片价格见顶引发AI信用事件。IG超配银行、AI、公用事业，AI债较指数便宜约76bp。最早3/18或4/28 FOMC前后布局加息见顶，美见顶等是加息担忧见顶信号。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "Barclays：美股从局部低点反弹，VIX回落",
+          "details": "美股从局部低点反弹，VIX回落，AI担忧缓解。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：SPX较高点跌约7%，FCI仍宽松；年内+5%",
+          "details": "SPX较高点跌约7%，按FCI仍提供宽松；SPX年内仍涨近5%。",
+          "important": false
+        },
+        {
+          "actor": "GS Thoughts from the Floor",
+          "actor_type": "Analyst",
+          "text": "GS Floor：金价平仓放缓，看多航空航天/国防/运输",
+          "details": "gold下行资金压力似乎正在减弱，模型显示系统性头寸现已处于最大空头，近期ETF持仓的平仓也在放缓。已看到基金试探性重新参与、寻求建立上行头寸，25d风险逆转近期一度接近历史低点但现已接近持平。交易台持仓偏多，等待美联储明确信号后以更大规模重新参与。看好航空航天、国防、运输板块多头；明年重大主题是AI能力加速及二阶影响，更倾向于对地区银行略微悲观、小盘股相对大盘股略微更悲观。",
+          "important": false
+        },
+        {
+          "actor": "GS markets/macro",
+          "actor_type": "Analyst",
+          "text": "GS：短期痛苦交易向上，前10大占SPX EPS增长70%",
+          "details": "短期\"痛苦交易\"向上：虽然大局上股市真正的痛苦交易通常是下跌（因多数人做多），但自主型和系统型\"快钱\"近几个月已大幅清理敞口。未来四周若全球股市（尤其是核心AI股）出现逼空上涨，对交易圈而言反而会成为一笔痛苦交易。美股与亚股共同面临前瞻盈利增长（尤其是2028年）缺乏可见度的问题，投资者都在寻找\"非AI\"交易，但现实是增长高度集中——前10大贡献者占标普500共识EPS增长的70%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "NVDA",
+        "AVGO",
+        "TSM",
+        "ABBV",
+        "WMT"
+      ],
+      "image_indexes": [
+        0,
+        1,
+        2
+      ],
+      "importance": 3,
+      "sources": [
+        "GS",
+        "MS",
+        "BofA",
+        "Barclays",
+        "DB"
+      ],
+      "date": "2026-12-07",
+      "image_urls": [
+        "/uploads/2026-12-07/4581ed53c465.jpg",
+        "/uploads/2026-12-07/73a2ae11f60d.jpg",
+        "/uploads/2026-12-07/02f6745d7628.jpg"
+      ]
+    },
+    {
+      "id": "sellside-rates-fed-dec06",
+      "topic": "卖方观点-利率/Fed",
+      "topic_tag": "rates",
+      "title": "卖方利率：12/1/3月连续加息，10y目标4.75-5.09%",
+      "summary": "BofA Fed路径12/1/3月各加25bp至4.50-4.75%，维持做空2y；DB新增receive 12月会议；MS进入2027Fed路径比市场预期更不鹰派；10y 27年底GS 4.6/BofA 4.75/Barclays 5.0/MS 5.0/DB 5.05。GS预期Fed 12月恢复RMP约$20B/mo；类比2018年12月，今年美国FCI收紧约80bps、布伦特较10月高点跌19%，缺的一环是信贷利差。",
+      "bullets": [
+        {
+          "actor": "GS Rates",
+          "actor_type": "Analyst",
+          "text": "GS：市场已定价80bps额外紧缩，预期Fed 12月恢复RMP",
+          "details": "美国前端风险取决于通胀数据：11月非农偏软降低了更激进紧缩的风险，但劳动力市场不冷不热，美联储聚焦通胀，下周CPI和2027年点阵图是前端关键驱动。市场已定价约80bps额外紧缩，FCI收紧主要由利率驱动，不会让美联储停手；中期仍看好久期和实际利率多头，偏好波动率加权持有3m5y相对3m2y接收方，押腹部跑赢前端。融资收紧：TGA增加、净息票供应上升和月末因素推高融资成本，常备回购使用量达2025年年终以来最高；财政部预计TGA在11月底和1月底达约$1.025T峰值，GS预期美联储12月恢复RMP，规模约$20B/mo。",
+          "important": true
+        },
+        {
+          "actor": "GS Thoughts from the Floor",
+          "actor_type": "Analyst",
+          "text": "GS：12/1/3月连续加息成基准，类比2018年12月风险",
+          "details": "临近岁末2027年利率的结果分布依然和以往一样宽。预计中位数点阵为4.625，票委分布将显示除下周利率决定之外还倾向于再加息三次（或更多）；此外通过重申2026年底点阵为4.375，还有若干对10月按兵不动的隐性异议。最关键问题是理事会内部分歧——历史上作为统一阵营投票但随Waller以愈发对抗方式与Warsh分道扬镳似乎正在分裂——究竟仍集中在4.375还是会有若干加入Waller/Cook/Barr及地区联储主席的鹰派提交。12/1/3月连续加息作为基准情景获得更多认同。客户仍预计随能源价格回落通胀将消退，但美联储是对即期通胀和数据反应。类比2018年：今年GS美国FCI收紧约80bps，而2018年同期约100bps；布伦特较10月底高点下跌约19%。缺失的一环是信贷。当前收紧来自利率、美元和股市，信贷利差全年持平。2018年转折出现在第四季度，当时股市和信贷接过主导权。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：Fed 12/1/3月各加25bp至4.50-4.75%，10y 4.75%",
+          "details": "BofA Fed路径12、1、3月各加25bp至4.50-4.75%，维持做空2y。核心通胀黏性，市场只定价56bp，低估此路径。年度展望Rates/US Economics：三次加息、中值4.625%到2028年底；新增pay 2Y、多M7 SOFR/FF；Taylor rule给出约5.25%，AI投资或推到5%以上。Securitized年度展望：Fed暂停概率高于经济团队的三次加息判断，风险资产抛售大幅收紧金融条件。Flow Show：全球加息周期2027年3月见顶，Fed软着陆收尾，12月全球10家央行加息、下半年转降息。长端：10y YE26 5.00%、YE27 4.75%；仅倾向5%小口做多；10yT较基本面便宜约60bp，5%上有缓冲。Global Rates Research维持做多10y20y通胀互换入场2.35%目标2.55%，Fed可信度风险。CIO Summary 10y 1H27或达5.60%-5.75%，条件触发屈时加久期，赤字2028年底超GDP 6%，长端上行历史上少%实际利率岬破2008次贷。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：Fed 12/1/3月各加25bp至4.50-4.75%，新增receive 12月",
+          "details": "Fed 12、1、3月各加25bp至4.50-4.75%，新增receive 12月会议，FCI转中性但尚未让Fed确信足以压通胀。美国核心通胀维持黏性并高于目标，通胀环境已回到GFC前状态。10y 2027年底5.05%，仅倾向久期中性、转向跨市场，前端定价已与较高均衡利率一致。2027年底曲线更陡，2s10s由22bp到50bp，ASW走宽，Fed储备购买、SLR调整、回购支持spread。Macro Portfolio维持SOFR 5s10s TP。US Rates Strategy：债务上限bill-OIS收窄、repo偏软，X-date约10月，春夏季削减bill发行。2027年约$1,000B净bill发行，需求足以吸收，固收ETF整体流入$9.4B偏弱，MMF AUM 2027预计增约8%。超长债期货大幅净卖(-1.9z)，CTA全期限short，CTA整体对美欧利率中性偏空。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "Barclays：Fed 2027年初完成加息，全年无衰退、无降息",
+          "details": "Fed 2027年初完成加息，全年无衰退、无降息；1yf/2yf隐含实际政策利率约2%，利于前端。10y 2027年底5.00%，30y 5.40%，维持做BE，已平仓iota，中性利率抬升与期限溢价下降大体抵消。2s10s 2027年底陡至50bp，10s30s flattener，实际终点2%使市场定价2028/29年降息。US Rates Strategy已平仓SFRM7/M8 flattener与1yf。US Money Markets预计Fed 12月中重启RMP，每月$10B、1月升至$20B，Q1 bill净发行约$500B，TGA回升。bill占债务升至25%，10y等价久期供给降约20%，融资需求由bill吸收，QRA未加长端。卖6m10y ATM±50 strangle，模型1y10y公允约80bp/y、市场约100bp/y。新增6m1y 1x1.5 payer spread，做空激进加息概率、保留温和加息敞口。维持2y10y/6m10y receiver组合与10y tail vol三角，short gamma、long vega、初始正carry。",
+          "important": false
+        },
+        {
+          "actor": "MS",
+          "actor_type": "Analyst",
+          "text": "MS：进入2027 Fed路径比市场预期更不鹰派",
+          "details": "进入2027 Fed路径比市场预期更不鹰派，金融条件已接近2022年底程度。Cross-Asset Strategy：10y Q4 2027基准5.00%，熊5.90%、牛3.55%，现值4.93%(11/27)。客户年末前仓位轻，对Fed分歧大，一派需再加125bp以上，一派12月后结束。",
+          "important": false
+        },
+        {
+          "actor": "Citi Repo",
+          "actor_type": "Analyst",
+          "text": "Citi：年末回购不太可能显著压力",
+          "details": "年末回购不太可能出现显著压力：10-11月T-bill供应激增是回购利率上升的主因，私人持有T-bill余额创新高$7.02T（较9月下旬低点高$460B以上），可流通余额$7.61T。SOFR75/TGCR利差稳定，交易商资产负债表未见明显压力；11/30 SRP使用$41B，为2025年末以来最高，SOFR仍高出区间上限3bps。回购利率将继续正常化：财政部已削减4wk/8wk bill拍卖，下周可能再各削$5B，年末TGA目标$850B，EFFR可能在12月某个时点下降1bp。2026年银行准备金需求曲线左移，基准情景是美联储在12/11宣布的操作周期维持RMP暂停，SOFR回到区间上限附近才有恢复购买风险。",
+          "important": false
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "Nomura：外资美债ETF/基金当周流出$274M",
+          "details": "Asia FX Strategy：外资美债ETF/基金当周流出$274M，前一周流入$757M。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "GS",
+        "MS",
+        "BofA",
+        "DB",
+        "Barclays",
+        "Citi",
+        "Nomura"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-us-economy-dec06",
+      "topic": "卖方观点-美国经济",
+      "topic_tag": "macro-other",
+      "title": "卖方美国经济：核心通胀黏3%+，Q3增长强、劳动力边际走强",
+      "summary": "共同判断：Q3增长强、核心通胀在3%以上且黏、Fed要加息。11月core PCE预期0.20% MoM/同比3.3%；非农BofA 70K/BarclaysU 67.5%/DB +75K。2027 GDP BofA 2.4%/GS 2.3%；BofA FY2027赤字占GDP 6.1%。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：11月core PCE预期0.20% MoM，同比3.3%",
+          "details": "Citi 11月core PCE预期0.20% MoM，同比3.3%，10月实际0.29%超预测，来自非营利机构价格。核心PCE 27Q4：Citi Q4/Q4 2.4%，BofA 2.6%（上调0.1）。工资增速放缓，劳动力市场非通胀压力来源，Atlanta Fed工资追踪与AHE均放缓。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：通胀黏性CPI 2026年均3.4%、2027年2.6%",
+          "details": "通胀黏性，CPI年均2026年3.4%、2027年2.6%，总需求太强，名义消费同比超6%。core PCE 4Q27同比2.6%，高于一致预期2.4%，冲击消退后需求型通胀回升。Flow Show：2020年代供给冲击频发，通胀难以终结，Fed已连续66个月未达2%目标。Global Rates/The View：前端通胀互换跌过度，11月core CPI预期0.3%，1y通胀互换1.79%已定价油价回到战前。就业：劳动力边际走强，就业不给Fed放松理由，失业率低于FOMC长期中值估计。Flow Show：人口增速降至每年1M，Fed加息延续至2027，职位空缺强增往往先于加息周期。2027年非农月均约60K，失业率维持平4.1%，失业率一致预期为4.2%。Global Rates/The View：11月非农预期70K，低于共识90K，失业率4.1%，劳动力好转是2026年被低估的主线。增长有韧性，GDP年均2026年2.5%、2027年2.4%，3Q GDP 4.3%，名义消费同比超6%。实际GDP 2027年2.3%、2028年2.1%，商业投资至少到1H27保持强劲。Flow Show：名义GDP自2020年年化约8%，无硬着陆担忧，财政过度扩张、K型财富和AI capex。Global Rates：或处再通胀峰值，共识过度关注下行风险，企业投资未急剧放缓，高频数据有韧性。其他：新301关税最早1月下旬实施，有效税率升3.5pp，收回最高法院裁决后流失的大部分关税收入；FY2027赤字占GDP 6.1%，Brent 2027年均$80，和平下限约$70、中东再战可超$150。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "Barclays：下周core CPI预期0.23% MoM，PCE同比3.3%",
+          "details": "下周core CPI预期0.23% MoM，core PCE同比3.3%。住房去通胀基本结束，CPI只会缓慢回落。非农偏软但失业率降至4%、U 67.5%，payroll proxy 3个月增速4.2%高于1年3.9%。基线为2027年稳健扩张，AI不确定性上升，近期就业与失业率不显示经济脆弱。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：核心通胀黏，长期CPI 25bp抬升；11月非农+75K",
+          "details": "核心通胀黏性，维持long 1y CPI。新301关税或推高CPI约25bp，美国核心通胀黏性并高于目标，通胀环境已回到GFC前状态。11月非农预期+75K，失业率持平4.1%，接近六个月均值+83K。若无AI capex重估，2027年经济保持韧性，Q3 GDP上修至4.3%，政策未显限制性。重大财政立法或推迟到2028年或更晚，政府僵局与债务上限之争。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "GS：美国GDP 2026 2.4%、2027 2.3%",
+          "details": "Portfolio Strategy：美国GDP 2026年2.4%、2027年2.3%，同一致预期；2025年为2.3%。",
+          "important": false
+        },
+        {
+          "actor": "MS",
+          "actor_type": "Analyst",
+          "text": "MS：2027工业活动扩散，初请仍历史低位",
+          "details": "MS US Equity Strategy：初请失业金人数仍处历史低位。2027年工业活动扩散，高端消费保持韧性，与AI应用、能源价格下行共同支撑盈利。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Citi",
+        "BofA",
+        "Barclays",
+        "DB",
+        "GS",
+        "MS"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "gs-ai-infrastructure-eps-dec06",
+      "topic": "AI基建盈利贡献",
+      "topic_tag": "ai",
+      "title": "GS：AI基建贡献SPX EPS增长半壁，2028年焦虑升温",
+      "summary": "GS Kickstart：AI投资支出贡献当前SPX约一半盈利增长，2026E SPX EPS增长30%中AI基建16pp+超大规模3pp，2027E 21%中AI基建13pp+超大规模3pp，2028E 16%中AI基建8pp+超大规模4pp。前10贡献股占2027E 68%、2028E 59%。AI推理费用仅占SPX总收入<0.5%但增速快，近70%企业预计增加网络安全预算。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：AI基建贡献2026E SPX EPS增长的16pp(30%中)",
+          "details": "GS Kickstart：AI投资支出贡献当前SPX约一半盈利增长。Exhibit 6：Contribution to consensus S&P 500 EPS growth：2025年11%(AI基建4pp+Hyperscalers 2pp+Energy+Rest 6pp)；2026E 30%(AI基建16pp+Hyper 3pp+Energy 5pp+Rest 6pp)；2027E 21%(AI基建13pp+Hyper 3pp+Energy -? +Rest 6pp)；2028E 16%(AI基建8pp+Hyper 4pp+Rest 6pp)。Exhibit 7 AI capex beneficiaries EPS增长：2025 35%、2026 106%、2027 54%、2028 26%；Hyperscalers：11/24/25/26%；Energy -13/122/-7/-18%；Rest of SPX 8/9/10/11%；SPX总计11/30/21/16%，GS top-down 2027 18%、2028 11%。",
+          "important": true
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：前10贡献股占2028E EPS增长59%",
+          "details": "Exhibit 8 Top contributors 2028：NVDA 市值6%、2026 EPS 8%，贡献2026/27/28 16%/27%/21%；AVGO 3/2，4/6/9；GOOGL 5/4，3/6/6；MSFT 5/4，3/4/6；AMZN 4/3，3/4/6；AAPL 8/4，2/1/3；META 2/2，2/2/2；AMD 1/0，1/2/2；MU 1/4，16/14/2；ORCL 0/0，0/1/2。前10合计36%/32%市值/EPS，贡献2026 57%、2027 68%、2028 59%。AI基础设施ex hyperscalers占2026 EPS 24%贡献52/60/47，Hyperscalers占2026 EPS 14%贡献11/16/22。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：AI推理成本仅占SPX总收入0.2%，网安讨论Q3 26升至8%",
+          "details": "Exhibit 13：S&P 500 estimated expenses as share of revenues：COGS 52%、SG&A 12%、Labor 10%、R&D 4%、AI inference 0.2%。Exhibit 14：Share of SPX companies discussing AI expenses on quarterly earnings calls从2025 Q2 2%升至2026 Q3 7%。Exhibit 15：Russell 3000提及cybersecurity公司比例Q3 2026 8%创新高。Exhibit 16：GS May 2026 IT支出调查：31%无影响、42%增0-5%、23%增5-10%、4%增超10%，近70%预计增加安全预算。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：SPX终值占股权总价值78%接近2000年高，forward P/E 17x",
+          "details": "Exhibit 17：S&P 500终值占股权价值份额78%（10年股息贴现模型），接近2000年和2021年的历史高位。Exhibit 18：S&P 500 forward 12m P/E从2025年末23x下降25%至当前17x。Exhibit 19：S&P 500 ROE升至25%创纪录高。Exhibit 20：基于当前利率和通胀的ROE隐含P/E情景：16% ROE→15x、18%→16x、20%→18x、22%(2021高)→20x、25%(当前)→23x；当前17x意味着市场在定价ROE回落至约18-20%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "GOOGL",
+        "MSFT",
+        "AMZN",
+        "AAPL",
+        "META",
+        "AMD",
+        "MU",
+        "ORCL"
+      ],
+      "image_indexes": [
+        3,
+        5,
+        4
+      ],
+      "importance": 3,
+      "sources": [
+        "GS"
+      ],
+      "date": "2026-12-07",
+      "image_urls": [
+        "/uploads/2026-12-07/04cce3a19909.png",
+        "/uploads/2026-12-07/a3420d146209.png",
+        "/uploads/2026-12-07/a27c7c360400.png"
+      ]
+    },
+    {
+      "id": "db-metals-stablecoin-dec06",
+      "topic": "DB金属-稳定币黄金储备",
+      "topic_tag": "oil",
+      "title": "DB：稳定币持180t黄金，相当于全球第16大储备",
+      "summary": "DB Metals Flows：黄金杠杆参与已降至2008年去杠杆水平，CME黄金未平仓降至350K手，CTA黄金-36%最大空头。截至3Q26稳定币发行方持180t黄金储备相当全球第16大国家储备。CTA仓位：白银-41%、铂-37%、钯-39%、铜-37%。上行触发Gold $4068、白银$56.35、铜$12573。",
+      "bullets": [
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：稳定币持180t黄金，AI破解加密或引发赎回抛售",
+          "details": "市场未计入的风险在稳定币：截至3Q26稳定币发行方持有约140t黄金储备，加上黄金支持稳定币40t，合计180t，相当于全球第16大国家储备。若AI突破威胁区块链加密安全，赎回压力下储备黄金可能被抛售，但黄金支持稳定币的底层金条无法强制清算，对供需更可能中性；加密信心受损和避险流入则会增加黄金需求。",
+          "important": true
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：CTA黄金-36%最大空头，Fed 12-4月恢复RMP将缓解",
+          "details": "黄金杠杆参与已降至2008年去杠杆水平，CME黄金未平仓合约降至350K手，CTA黄金仓位约-36%为最大空头，而现货电子流需求强于2025年、ETF持仓和官方部门需求保持强劲，月末融资压力后的市场失调有所缓解但未完全消除。Fed预计12月至4月恢复RMP购买，应缓解杠杆压力；战术上CME未平仓回升显示对冲基金兴趣增加，但可能在美国就业数据前解除。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：铂钯银租赁利率升，钯面临2027H1俄罗斯供应延迟风险",
+          "details": "伦敦铂、银、钯租赁利率过去1mo显著上升，金银EFP在大跌中收紧，显示实物稀缺；钯空头极端，面临2027H1俄罗斯供应可能大幅延迟的风险。包括铜在内多个金属库存同时偏紧，资源安全主题被严重低估，CAPs（铜、铝、铂族）最受益，但短期CTA或加铜空头。CTA仓位白银-41%、铂-37%、钯-39%、铜-37%；上行触发Gold $4068/oz、白银$56.35/oz、铜$12573/t（下行$11805/t）。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GLD",
+        "SLV"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "DB"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    },
+    {
+      "id": "misc-other-dec06",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "其他新闻：OpenAI Q4收入少20%、财政停摆风险",
+      "summary": "Punchbowl：参院mega-bill若通过可避免12月11日停摆；路透：陈吉宁落马后中国AI公司暂停IPO。",
+      "bullets": [
+        {
+          "actor": "Punchbowl",
+          "actor_type": "新闻",
+          "text": "参院mega-bill若通过可避免12月11日停摆",
+          "details": "Punchbowl：参院mega-bill若能通过，参议员称可避免12月11日停摆；但在众院有\"mega problems\"。",
+          "important": true
+        },
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "路透：陈吉宁落马后中国AI公司暂停IPO",
+          "details": "路透：陈吉宁落马后中国AI公司暂停IPO，证监会审查相关投资。",
+          "important": false
+        },
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "两党参议员周日节目质疑Lutnick出口管制监管",
+          "details": "路透：两党参议员周日节目质疑Lutnick出口管制监管。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "Punchbowl",
+        "路透"
+      ],
+      "date": "2026-12-07",
+      "image_urls": []
+    }
+  ]
+}

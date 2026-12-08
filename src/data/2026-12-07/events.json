@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "tag": "ARR追踪",
+      "tagCls": "hot",
+      "title": "Anthropic 11月ARR达$90B，12月预计升至$95B",
+      "body": "卖方分析师披露Anthropic 11月ARR约$90B，12月预计约$95B，净新增ARR $5B回到正常增长节奏。市场因网安新收入叙事调高12月ARR增长预期，但暂无明确区间。第三方Yipit估计11月$88B，Funda认为高增主要由网安贡献且或延续至12月。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "ARR追踪",
+      "tagCls": "hot",
+      "title": "OpenAI 11月ARR仅$50B不及预期，27年目标$105B",
+      "body": "WSJ报道OpenAI 11月ARR $50B，其中广告ARR达$3B（Cyber Monday单日年化）；FT报道26年收入指引$35B、27年目标$105B。低于此前市场预期$55-60B，ARR两个月不增长令市场对OAI未来趋于悲观。Greg Brockman称IPO前重点从拓展用户转向短期增收，当前WAU 12亿。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "融资困境",
+      "tagCls": "warn",
+      "title": "OpenAI本轮$20B融资估值下调至$1.25T仅认购$11B",
+      "body": "OpenAI本轮$20B融资估值下调至$1.25T，截至12/1 FT报道仅$11B获认购。公司现金流可支撑至2028年中，但据传私募市场对其关闭、2027年IPO也可能不顺，市场开始担忧破产风险。Oracle受OAI sentiment拖累，隐含5年违约率飙至29%、10年53%，创历史新高。",
+      "tickers": [
+        "ORCL"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "一级融资",
+      "tagCls": "",
+      "title": "Cognition run-rate升至$1.4B，估值$78B",
+      "body": "Coding Agent公司Cognition run-rate从9月约$0.9B升至$1.4B，最新估值$78B。一级市场仍有dry powder但选择性投资，资金流向快速增长的Agent应用层。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "GPU租赁",
+      "tagCls": "warn",
+      "title": "B300/GB300 11月合同价环比下跌10%，初创转售算力",
+      "body": "SemiAnalysis称11月B300/GB300合同价环比下跌10%，解释为供给上线节奏导致的回落；Musk则称大集群价格仍在上涨。The Information报道AI初创公司开始尝试转售已承诺的租赁算力，暗示短期产能过剩。",
+      "tickers": [
+        "NVDA"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "AI网安",
+      "tagCls": "hot",
+      "title": "NSA催促银行向PQC迁移，支出或达$25B",
+      "body": "FT报道因AI破解加密风险，NSA催促银行加快向后量子密码(PQC)迁移。BCG估算若快速迁移可能支出$25B，有序过渡则支出$12B。Anthropic被视为主要受益者，网安ARR估计在$2-10B区间，OpenAI网安贡献约$1B ARR。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "模型份额",
+      "tagCls": "hot",
+      "title": "Google Neon API两周100T token，年化约$2B ARR",
+      "body": "Pichai披露Gemini Neon上线两周API用量达100T token，Dylan Patel估算约合$2B ARR。OpenRouter上Google的支出份额11/29首次超过Anthropic。Developer端模型切换几乎无壁垒，Google在API份额上快速提升。",
+      "tickers": [
+        "GOOGL"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "企业AI支出",
+      "tagCls": "",
+      "title": "摩根士丹利：企业token支出预算2026年+30%",
+      "body": "Morgan Stanley调研显示企业token支出budget 2026年预计同比+30%，印证推理端企业需求持续扩张。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "数据壁垒",
+      "tagCls": "",
+      "title": "多家金融/药企拒绝向Anthropic开放数据",
+      "body": "The Information报道多家金融机构和药企拒绝把专有数据提供给Anthropic，主要出于IP保护考量。垂类workflow缺乏领域数据，预计进展会放缓。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "监管",
+      "tagCls": "warn",
+      "title": "白宫AI工作组要求前沿实验室12/31前聘外部审计",
+      "body": "白宫AI工作组要求前沿AI实验室在12月31日前聘请外部审计机构，当前偏自愿遵守性质。",
+      "tickers": [],
+      "date": "2026-12-07"
+    },
+    {
+      "tag": "指数纳入",
+      "tagCls": "hot",
+      "title": "Anthropic本周涨37%，MSCI/S&P TMI纳入贡献被动买盘",
+      "body": "Anthropic本周累计+37%五连阳，11/30纳入MSCI/S&P TMI当日+15.9%，约三成来自被动买盘。流通盘小、情绪博弈放大价格反馈。前瞻关注12/11 Russell纳入、12/15解禁和12/18 NDX纳入(占流通盘约10%)等事件节点。",
+      "tickers": [],
+      "date": "2026-12-07"
+    }
+  ]
+}
