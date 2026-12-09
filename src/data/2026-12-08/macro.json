@@ -1,0 +1,386 @@
+{
+  "topics": [
+    {
+      "id": "govt-shutdown-dec",
+      "topic": "政府停摆/拨款",
+      "topic_tag": "policy",
+      "title": "周五停摆期限：参院 megabill vs 众院短期 CR 之争",
+      "summary": "周五停摆期限临近,众议院 Cole 倾向 CR 到 3月19日并附两项全年法案,反对参院 megabill;参院 megabill 可能含 CR、NDAA、农业、医疗、FISA 702 等,但担心拿不到 60 票。Trump 警告再停摆将撤军并暂停包括乌克兰在内的全部外援。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "警告再停摆将从全球撤军、暂停全部外援",
+          "details": "Trump 警告再停摆将从全球撤军、暂停包括乌克兰在内的全部外援。",
+          "important": true
+        },
+        {
+          "actor": "众议院 Cole",
+          "actor_type": "US-Congress",
+          "text": "众院考虑 CR 到 3月19日,反对参院 megabill",
+          "details": "Cole 称考虑 CR 到 3月19日,附 milcon-va 和 leg branch 2 个全年法案,反对参院 megabill(\"Ain't going to work\");Politico Playbook PM 称 Johnson 团队在做撑到 3月31日 的 CR。",
+          "important": false
+        },
+        {
+          "actor": "参议院 Thune",
+          "actor_type": "US-Congress",
+          "text": "参院 megabill 内容庞杂但 60 票难拿",
+          "details": "参院 megabill 拟含 CR、NDAA、农业法案、医疗等,还可能加 FISA 702、空管、灾害援助;共和党领导层考虑取消当晚程序性投票,担心拿不到 60 票;Thune:文本未发布,仍在谈,\"Got to have a willing partner\"。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Politico"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "nvidia-huang-controversy",
+      "topic": "英伟达/黄仁勋争议",
+      "topic_tag": "ai",
+      "title": "黄仁勋多线调查:捐款换政策、姐姐涉外代、董事会诉讼",
+      "summary": "参议员 Blumenthal 就英伟达向白宫宴会厅 25M 捐款展开调查,质疑付费换 H200 对华出口政策;司法部调查 Alice Huang 涉嫌充当外国代理人;股东在特拉华起诉董事会复聘黄违反信义义务。Vance 为黄辩护称他未被司法部调查。英伟达启动首任合规官招聘,并暂缓 RTX Pro 5500 Blackwell 对华出货约 200 万订单。",
+      "bullets": [
+        {
+          "actor": "Richard Blumenthal",
+          "actor_type": "US-Congress",
+          "text": "就宴会厅 25M 捐款对黄展开付费换政策调查",
+          "details": "Richard Blumenthal（民）就宴会厅捐款对黄展开调查，记录显示英伟达2025年10月先承诺5M，数周后再加20M，共25M，英伟达要求在所有捐款名单上署名「匿名」，第二笔捐款约五周后，特朗普宣布允许英伟达向中国卖H200，政府抽成25%，称这一连串事件具备付费参与的一切特征，要求说明政府是否以捐款换取对黄或英伟达的优待，要求列出募捐的政府官员和决定捐款的公司人员。一些共和党人对 Politico 表示，他们希望 Lutnick 内阁生涯就此结束。",
+          "important": true
+        },
+        {
+          "actor": "Vance",
+          "actor_type": "US-Executive",
+          "text": "称黄未被司法部调查,呼吁国会加强出口管制",
+          "details": "Vance 在白宫反欺诈工作组记者会上被问黄复职的国安风险称只是告诉黄他没有被司法部调查，过去也没有，称黄的作证说明应关注不让最好的技术落入错误之手，呼吁国会认真加强出口管制，称政府正积极执法。",
+          "important": false
+        },
+        {
+          "actor": "司法部/CBS",
+          "actor_type": "新闻",
+          "text": "司法部调查 Alice Huang 涉嫌充当外国代理人",
+          "details": "CBS首发：司法部调查Alice Huang涉嫌充当外国代理人，与现有的英伟达芯片出口管制调查是两条线，调查性质和范围不明；她未被起诉。",
+          "important": false
+        },
+        {
+          "actor": "股东/路透",
+          "actor_type": "新闻",
+          "text": "股东在特拉华起诉董事会复聘黄违反信义义务",
+          "details": "路透：股东在特拉华起诉董事会复聘黄违反信义义务，指黄隐瞒与Alice Huang的关系，指董事会在Alice Huang报道后复聘黄，索赔公司所受损失，可能包括被隐瞒推高的2900亿美元回购计划的损失。",
+          "important": false
+        },
+        {
+          "actor": "CBS",
+          "actor_type": "新闻",
+          "text": "中国国企用 H800 配 Mellanox 组网,2020 协议含保密条款",
+          "details": "CBS首发：中国备案显示国企用H800配Mellanox组网，2020年为让中国批准收购Mellanox，英伟达接受监管总局七项条件，其中两项保密，条件之一是继续向中国市场供应GPU加速器；另一条款承诺不把Mellanox关键技术转回美国。",
+          "important": false
+        },
+        {
+          "actor": "英伟达/彭博",
+          "actor_type": "新闻",
+          "text": "聘 Russell Reynolds 物色首任合规官",
+          "details": "彭博独家：英伟达聘猎头公司 Russell Reynolds 物色首任合规官。",
+          "important": false
+        },
+        {
+          "actor": "英伟达/FT",
+          "actor_type": "新闻",
+          "text": "RTX Pro 5500 Blackwell 对华出货暂缓,涉约 200 万订单",
+          "details": "英伟达告知中国客户，在重新评估对华业务之前，RTX Pro 5500 Blackwell 出货不太可能，涉及约 200 万订单，FT 报道。该限制日后可能解除。报道还提到，中国走私者日益经欧洲将英伟达芯片转运至香港和中国。",
+          "important": false
+        },
+        {
+          "actor": "Semafor",
+          "actor_type": "新闻",
+          "text": "延迟季报周三定稿,或重列 Megaspeed 收入",
+          "details": "Semafor:财务团队仍在赶,预计周三定稿;部分董事宁愿多花时间处理财报和内控问题;改动可能从扩充风险因素和内控披露,到对 Megaspeed 相关收入重新分类。",
+          "important": false
+        },
+        {
+          "actor": "BIS",
+          "actor_type": "US-Executive",
+          "text": "11月19日新规取消 AI Diffusion 国家上限",
+          "details": "BIS 11月19日新规:取消 AI Diffusion 国家上限,境外数据中心向中国公司出租算力需许可证。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "CBS",
+        "Reuters",
+        "Bloomberg",
+        "FT",
+        "Politico",
+        "Semafor"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "us-iran-dec",
+      "topic": "美伊紧张",
+      "topic_tag": "geo",
+      "title": "美军对伊作战计划屡次临门喊停,情报显示伊朗更不愿谈",
+      "summary": "美军近几周至少一次准备对伊朗发动重大作战行动后被临时叫停;CENTCOM 司令要求幕僚拟定白宫可接受的\"胜利\"设想;情报评估显示制裁伤害伊朗但未软化其立场。以方指控反对党领袖艾森科特企图破坏以美联合打击伊朗行动,美方否认存在该计划。",
+      "bullets": [
+        {
+          "actor": "美军/CNN",
+          "actor_type": "新闻",
+          "text": "美军近期准备对伊重大作战行动被临时叫停",
+          "details": "四名美国官员告诉 CNN，美军近几周至少一次准备对伊朗发动重大新作战行动，随后在计划行动前数日内被命令停止。",
+          "important": true
+        },
+        {
+          "actor": "CENTCOM 库珀上将",
+          "actor_type": "US-Executive",
+          "text": "指示幕僚拟定白宫可视为\"胜利\"的设想",
+          "details": "美国中央司令部司令布拉德·库珀海军上将上周指示幕僚拟定几种关于白宫可能视为\"胜利\"的设想，以及实现它需要什么。批评者称，这暴露特朗普政府明显缺乏战略，并默认现状行不通。",
+          "important": false
+        },
+        {
+          "actor": "美情报界/CNN",
+          "actor_type": "新闻",
+          "text": "情报评估伊朗认为能比华盛顿耗得更久",
+          "details": "CNN 报道，与美国最亲密盟友分享的近期情报显示，制裁和封锁伤害了伊朗，但并未使其更愿意谈判。美国情报评估德黑兰认为自己能比华盛顿耗得更久，一些官员称压力强化了其领导人的决心。",
+          "important": false
+        },
+        {
+          "actor": "以色列国防部长/Axios",
+          "actor_type": "Foreign-Gov",
+          "text": "指反对党领袖艾森科特欲破坏以美联合打伊计划",
+          "details": "以色列总理本雅明·内塔尼亚胡的国防部长周一发表惊人声明，指责即将掌权的反对党领袖加迪·艾森科特企图破坏本周计划中的一次以美联合打击伊朗行动。美国官员否认存在这样的计划。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "CNN",
+        "Axios"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "fed-kol-dec-fomc",
+      "topic": "Fed/12月FOMC",
+      "topic_tag": "fed",
+      "title": "KOL:12月FOMC增量更鹰,Fed或成牛市最大威胁",
+      "summary": "多位 KOL 认为 12 月 FOMC 可能增量更鹰,Fed 已成牛市主要威胁;Bob Elliott 称本周是鹰派顶点、债券将是 2027 资产;Warsh 上任半年倾向少说话不绑定路径。Tedeschi 等估盈亏平衡就业远低于疫情前水平。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "12月 FOMC 增量更鹰易判断",
+          "details": "12 月 FOMC 很容易判断:增量更鹰。核心通胀似在拐头向上,失业率趋降;市场已经走在前面,但可能顺势再多定价一点。",
+          "important": true
+        },
+        {
+          "actor": "Anna Wong",
+          "actor_type": "KOL",
+          "text": "FOMC 难成出清事件,Fed 或意外偏鹰",
+          "details": "FOMC 不太可能成为美股反弹的出清事件,Fed 可能意外偏鹰。",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "本周是鹰派顶点,债券是 2027 资产",
+          "details": "本周是鹰派顶点,债券可能是 2027 年的资产，Fed 准备把鹰派立场投射到 2027 年,而推高通胀和名义增长的因素将见顶回落，工资补偿在周期低点,而壮年就业率在峰值,劳动力市场远不如传统紧张度指标显示的强。",
+          "important": false
+        },
+        {
+          "actor": "Duality Research",
+          "actor_type": "KOL",
+          "text": "Fed 本身可能成牛市最大威胁",
+          "details": "市场已经替 Fed 做了很多工作,Fed 本身可能成为牛市最大威胁;预计周三 FOMC 后科技和其余板块的表现差距会再次拉大,不论同向还是反向。Zaccardi 引其图:鹰派 Fedspeak 对应更低的 S&P 500 P/E。",
+          "important": false
+        },
+        {
+          "actor": "@EconstratPB",
+          "actor_type": "KOL",
+          "text": "鹰派顶点可能在 1月CPI 到 3月FOMC 之间",
+          "details": "\"Yes\":同意 Conor Sen,鹰派顶点可能在收到 1 月 CPI(2 月中)到 3 月 FOMC 之间。",
+          "important": false
+        },
+        {
+          "actor": "Ernie Tedeschi",
+          "actor_type": "Analyst",
+          "text": "盈亏平衡就业估算低,共识远低于疫情前 100k+",
+          "details": "盈亏平衡就业估算很多,但大家都同意\"it's low\";BrianLe_Blanc 估约 20k/月(疫情前 >100k),Tedeschi -24k/月,EconstratPB -41k 至 -110k;Veuger 等 10k 至 20k。",
+          "important": false
+        },
+        {
+          "actor": "Warsh/WSJ Timiraos",
+          "actor_type": "新闻",
+          "text": "Warsh 想\"说得更少\"不绑定路径",
+          "details": "WSJ/Timiraos:Warsh 上任半年,想\"说得更少\"、不绑定路径;不少同事认为仍须讲清怎么看经济、会怎么反应。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "ai-kol-openai-pqc",
+      "topic": "AI/半导体 KOL",
+      "topic_tag": "ai",
+      "title": "KOL:OpenAI 多空交锋、PQC 推高网安需求、CBS 时间线质疑",
+      "summary": "KOL 围绕 OpenAI ARR 口径与 12 月环比展开多空辩论,多头驳\"Q4 零增长\";Jeff Pu 指 PQC 迁移提前将推动 2026 网安 TAM 约 $100bn;AB Kuai.Dong 质疑 CBS 对英伟达 2020 协议的时间线。NSA 已与 OpenAI、Anthropic 就 AI 破解密码学风险进行机密简报。",
+      "bullets": [
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "OpenAI Q3 营收 $10B 同比 140%+,\"Q4 零增长\"不成立",
+          "details": "OpenAI 多空争论,多头:空头把逻辑夸大成 OpenAI 要倒闭;一位既投 OpenAI 又在做空的投资人口径:Q3 营收 $10B,同比 140%-150%,Q4 同比和环比增速差不多,\"Q4 零增长\"不成立;空头:不是赌 OpenAI 倒闭,而是全行业算力相对营收超前建设;OpenAI 只是最大的一块。ARR 口径:宽松按环比能到 $65B,按同比只有 $50B,多数人认 $50B;CFO 表态可信度存疑,此前多次口径失准、传出计费异常。11 月底疑似变相涨价:Astra 额度耗快 40%、同样工作多烧约 67%,Sol 快 25%、多烧约 33%;反方称公开承认、免费重置、不追溯收费。12 月预期偏谨慎:有效工作日少约 25%,基准是 12 月环比下滑;Anthropic 1 月 ARR 估 $87B–$92B,12 月到 $90B 中段即超预期;若 12 月走弱,半导体反而容易反弹。",
+          "important": true
+        },
+        {
+          "actor": "Jeff Pu/P Equity Research",
+          "actor_type": "Analyst",
+          "text": "PQC 迁移推高网安,2026 TAM 约 $100bn",
+          "details": "Jeff Pu:Anthropic 密码学论文、NSA 表态、Cloudflare 把 PQC 迁移提前到 2027,推高网络安全紧迫性;2026 TAM 约 $100bn,2027 增 +30%,AI 实验室拿 10–15% 份额,可贡献 OpenAI 加 Anthropic 2027 共识收入的 6–8%;PQC 密钥和签名大 20–38x,带动 CPU、FPGA、加密加速器、安全 NOR 等硬件更新换代。",
+          "important": false
+        },
+        {
+          "actor": "NSA/彭博",
+          "actor_type": "新闻",
+          "text": "NSA 与 OpenAI、Anthropic 密简 AI 破解密码学风险",
+          "details": "知情人士告诉彭博，NSA 已举行机密简报，并与 OpenAI、Anthropic 会面，担心未来两到三代 AI 模型可能破解密码学。官员敦促这些实验室将相关数学发现交由政府渠道处理。",
+          "important": false
+        },
+        {
+          "actor": "AB Kuai.Dong",
+          "actor_type": "KOL",
+          "text": "质疑 CBS 对英伟达时间线:2020 无高端芯片管制",
+          "details": "CBS 报道时间点对不上:对英伟达高端 AI 芯片的出口管制 2022 年才出台,2020 年没有这条规矩,\"有点故意抹黑\";协议本身也没让企业买到高端芯片。",
+          "important": false
+        },
+        {
+          "actor": "Hedgie",
+          "actor_type": "KOL",
+          "text": "英伟达问题是治理而非已证实违法",
+          "details": "论点:英伟达的问题是治理,不是已证实违法,承诺外国政府把最好的网络技术留在美国之外,投资者六年后才知道,不该靠国会委员会挖出来,CBS 也说文件未显示部分芯片如何进入中国,目前没有证据证明违法,预期周三到期的延迟季报会带一长串法律风险;英伟达在几乎所有 401(k) 和指数基金里。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Bloomberg"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "sellside-2027-outlook",
+      "topic": "卖方 2027 展望",
+      "topic_tag": "earnings",
+      "title": "GS/Citi/UBS/DB 跨资产与 AI 劳动力展望",
+      "summary": "GS 称 AI 与前端利率是跨资产两大驱动,AI 投资约占当前 SPX EPS 增长一半;Citi 2027 SPX 目标 8300、10Y 中段 4%,超配柴油对冲伊朗风险;UBS 预计 Fed 2027 按兵不动、曲线牛陡、年底重启 RMP;DB 称 AI 对总体劳动力市场影响有限但替代型使用与 WARN 温和相关。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "SPX 2027 目标 8300,10Y 中段 4%,超配柴油对冲伊朗",
+          "details": "基本情景良性但不确定性极高：Fed 12月和1月各加息 25bps 后暂停,2027年晚些时候可能降息;SPX 年终目标 8300,UST 10Y 中段 4%。组合轻风险：战术小幅超配欧股（+0.5）、结构性超配久期（Gilts +0.5），以做多柴油对冲,低配美国 HY。股票：AI capex 增速从 106% 降至 64%,EPS 增速从 35% 降至 11%;量化团队认为美股2025年6月进入泡沫,但短期超卖和 VIX 回落支持战术做多;低配美国金融（ROE 比 SPX 低 7%、估值充分、中期选举后监管风险）。信用与大宗：从低配 IG 转为低配美国 HY,HY 中 AI 篮子权重从 1% 升至 4.5%,解释 YTD HY 利差走阔的三分之一;超配柴油对冲伊朗风险（基准情景 60%、上行情景 30%）,Brent 公允价值低于 $65/bbl、物流溢价约 $30/bbl;黄金、铜中性,G10 外汇中性偏多美元、逢低买入。",
+          "important": true
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "AI 投资约占当前 SPX EPS 增长一半",
+          "details": "AI 和前端利率是跨资产两大驱动：AI 相对非 AI 股票表现与 RAI 的 3mo 相关性处多年高位,半导体高波动驱动近 2wk 市场;前端利率12月因数据稳健上行,非农不及预期后周五回落。GS 股票策略估计 AI 投资约占当前 SPX EPS 增长一半。DXY、黄金、铜都与半导体正相关,低波股与半导体负相关;铜持仓与 AI capex 预期挂钩,10月以来大幅重置,CTA 等系统性去杠杆拖累金价;黄金与前端利率、与 BTC 的相关性均转负,put/call 偏斜仍高,建议用风险逆转做多黄金。2027年配置适度亲风险：超配股票和债券、中性商品和现金、低配信用;用选择性期权对冲 Fed 鸽派转向、AI 乐观情绪重燃或中国盈利加速带来的股市上行风险。",
+          "important": false
+        },
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "Fed 2027 按兵不动,曲线牛陡,年底重启 RMP",
+          "details": "预计 Fed 2027年按兵不动,前端下行快于受期限溢价支撑的长端,曲线牛陡;建议持有 1y 远期 5s/30s SOFR 陡峭化（目标 38bps、止损 6bps）,2027年底 2Y 4.35%、10Y 4.80%。财政部预计5月起增加 2-10Y 附息拍卖、小幅削减 20Y/30Y,否则 T-bill 占比将从 23% 升至2029财年末近 32%;附息净发行2027年 $1.29T（2026年 $1.21T）,中国 YTD 净卖长期美债 $56B、日本 $9B,股债相关转负和银行需求改善可部分吸收供给。预计年底前 Fed 以每月约 $10B 重启 RMP,明年资产增约 $130B、准备金近 $3.0T;建议持有 30Y 互换利差扩大（目标 -61bps、止损 -71bps）和 5Yx5Y 通胀互换多头（目标 241bps、止损 225bps）,10Y BEI 2027年底目标 230bps;Fed 暂停后左上角隐含波动应回落。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "AI 采用率近 25%,但对劳动力市场总体影响有限",
+          "details": "AI 采用率上升但对劳动力市场总体影响有限：全国企业采用率接近 25%,高采用州约为低采用州 3x,企业主要用 AI 补充而非替代员工;Ramp 数据显示前 1% 企业人均月 AI 支出近 $10K,中位数 $16。JOLTS 和 Indeed 职位空缺近几个月回升;JOLTS 裁员率、Challenger、WARN 均低于2019年均值,初请处低位且下降;州级数据中职位空缺、失业金申请与 AI 采用率基本无关,只有替代型使用与 WARN 和失业金申请温和正相关。年轻大学毕业生失业率高于2000–2019年均值但低于前高,就业不足率近期改善;高学历工资增速放缓、与其他群体差距收窄,AI 采用率高的行业工资减速略快。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Goldman Sachs",
+        "Citi",
+        "UBS",
+        "Deutsche Bank"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "misc-dec-08",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "23×5 隔夜交易上线、数据中心暂停令、国务院支付系统遭入侵",
+      "summary": "美股 23×5 首个隔夜时段上线,公开交易所取代暗池路由;数据中心暂停令从纽约州扩散至更多地方;国务院一套海外付款系统遭入侵后关闭;Tesla 与 SpaceX 终止合并谈判。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "美股 23×5 隔夜交易首个时段:公开交易所取代暗池",
+          "details": "美股 23×5 首个隔夜时段:隔夜交易从暗池转到公开交易所;此前券商把隔夜单主要路由到 Blue Ocean ATS,约 1,100 只股票;现在上 Nasdaq、NYSE Arca、Cboe EDGX、MEMX、24X,进 SIP 统一行情,10,000+ 只股票和 ETF 均可交易,价格带和熔断适用;隔夜成交仍不到总量 1%。",
+          "important": true
+        },
+        {
+          "actor": "Politico",
+          "actor_type": "新闻",
+          "text": "数据中心暂停令走向主流,DSA 推 AI 监管",
+          "details": "Politico:数据中心暂停令走向主流,纽约州 7月 签全国首个州级暂停令;DSA 及盟友不到一年前开始推数据中心限制和暂停;Seattle 通过一年期全市暂停;Ocasio-Cortez 和 Sanders 提过联邦层面暂停法案;Gonzalez 希望把暂停运动转向更广的 AI 监管。",
+          "important": false
+        },
+        {
+          "actor": "国务院/NBC",
+          "actor_type": "新闻",
+          "text": "国务院海外付款系统遭入侵后关闭",
+          "details": "NBC News 报道，美国国务院一套处理外交官海外付款的支付系统在两周前遭入侵后被关闭，这是席卷联邦网络的一系列网络攻击中的最新一起。美国国务院表示已修补漏洞，并找到变通办法以维持海外付款。",
+          "important": false
+        },
+        {
+          "actor": "Tesla/SpaceX",
+          "actor_type": "Corporate",
+          "text": "Tesla 与 SpaceX 终止合并谈判",
+          "details": "Tesla 与 SpaceX 终止合并谈判,未就估值等条款达成一致。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "WSJ",
+        "Politico",
+        "NBC",
+        "CNBC"
+      ],
+      "date": "2026-12-08"
+    }
+  ]
+}
