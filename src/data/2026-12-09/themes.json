@@ -1,0 +1,257 @@
+{
+  "themes": [
+    {
+      "id": "ai-app-infoflow-1130-1206",
+      "theme": "AI应用",
+      "title": "AI应用信息流总结 11/30-12/6",
+      "date_range": "11/30-12/6",
+      "date": "2026-12-09",
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "ORCL",
+        "MSFT"
+      ],
+      "summary": "本周AI labs ARR分化显著：ANT 11月ARR beat至$90B叠加网安新叙事，股价+37%；OAI 11月ARR仅$50B miss预期并融资困难，市场担忧现金流。供给端O/A发现可能破解加密的算法引发BTC大跌，GOOGL快速抢夺模型份额。",
+      "groups": [
+        {
+          "label": "产业主线-ARR",
+          "entries": [
+            {
+              "source": "ANT",
+              "source_type": "官方",
+              "important": true,
+              "points": [
+                "Jukan转发sellside分析师消息，称11月ARR $90B",
+                "12月ARR预计～$95B，NNARR +$5B, 回到正常增长",
+                "&*市场因网安调高12月ARR增长预期，但暂无明确区间"
+              ]
+            },
+            {
+              "source": "OAI",
+              "source_type": "官方",
+              "important": false,
+              "points": [
+                "FT报道OAI 26 Rev $35B，27年Rev目标$105B。WSJ报道11月ARR $50B, 广告ARR达到$3B（Cyber Mondday单日年化）",
+                "Greg Brockman称IPO前重点从用户数拓展转向短期内增加收入，目前WAU 1.2B",
+                "&*低于此前市场预期$55-60B，ARR两个月不增长让市场对OAI未来变得更悲观, 对OAI 27年画饼完全不买账"
+              ]
+            },
+            {
+              "source": "Funda",
+              "source_type": "第三方",
+              "important": false,
+              "points": [
+                "ANT: 解释ANT高增是因为网安收入，认为高增可能延续到12月",
+                "OAI: Q4 ARR 增速 10% 出头，年底 $50-60B，当前重点应是提高推理效率"
+              ]
+            },
+            {
+              "source": "Yipit",
+              "source_type": "第三方",
+              "important": false,
+              "points": [
+                "预计ANT 11月$88B, OAI ARR $55-61B"
+              ]
+            },
+            {
+              "source": "Tickertrends",
+              "source_type": "第三方",
+              "important": false,
+              "points": [
+                "ANT: 无更新",
+                "OAI: 追踪数据显示OAI ARR增长率走平，ARR estimate $56B"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "需求",
+          "entries": [
+            {
+              "source": "训练",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "市场担忧训练需求下降，因ANT发声推迟下一次预训练，称单次训练所需算力低于外界预期(详细解读见post)"
+              ]
+            },
+            {
+              "source": "GPU租赁",
+              "source_type": "推理",
+              "important": false,
+              "points": [
+                "SA称11 月 B300/GB300 合同价环比 10%，SA解释是供给上线节奏导致的价格回落，Musk挽尊称大集群价格仍在上涨",
+                "TI报道AI Startups开始尝试转售已承诺租赁的算力"
+              ]
+            },
+            {
+              "source": "MS",
+              "source_type": "企业",
+              "important": false,
+              "points": [
+                "企业token支出budget明年预计+30%"
+              ]
+            },
+            {
+              "source": "网安/金融",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "FT报道因AI破解加密的风险，NSA催促银行向PQC迁移，BCG估计若快速迁移可能支出$25B，有序过渡则支出$12B"
+              ]
+            },
+            {
+              "source": "法律/医疗",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "本周无重大变化"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "供给-模型能力",
+          "entries": [
+            {
+              "source": "网安",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "ANT和OAI发现可能影响现有加密的算法，引发BTC大跌，网安和ANT大涨。详情见post（1，2）"
+              ]
+            },
+            {
+              "source": "TI",
+              "source_type": "金融/医疗",
+              "important": false,
+              "points": [
+                "多家金融机构和药企拒绝把数据给 ANT，主要是出于IP保护考量",
+                "垂类workflow无领域数据，预计进展会放缓"
+              ]
+            },
+            {
+              "source": "OAI",
+              "source_type": "AI4S",
+              "important": false,
+              "points": [
+                "OAI 称未发布的内部模型推翻了光滑四维庞加莱猜想",
+                "AI4S：无三要素变化"
+              ]
+            },
+            {
+              "source": "GOOGL模型快速提升份额",
+              "source_type": "竞争与定价",
+              "important": false,
+              "points": [
+                "Pichai 称 Neon 上线两周 API 用量 100T token，Dylan Patel 估算约合 $2B ARR",
+                "OpenRouter 上 Google 的支出份额 11/29 首次超过 ANT",
+                "developer端模型切换几乎没有壁垒，大企业直签更换供应商更困难，粘性更强"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "融资",
+          "entries": [
+            {
+              "source": "OAI",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "本轮融资$20B，估值下调到$1.25T，融资仍停留在12/1 FT报道融资目标中只有$11B认购",
+                "OAI现金流足够支撑到28年中，但据传目前私募市场对其关闭，27年IPO可能也不顺利",
+                "&*市场担忧其破产风险"
+              ]
+            },
+            {
+              "source": "ORCL",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "受OAI sentiment影响，隐含 5 年违约率 29%（10 年 53%），达自身历史最高"
+              ]
+            },
+            {
+              "source": "Cognition",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "run-rate $1.4B（9 月约 $0.9B），估值 $78B",
+                "一级市场仍有dry powder但选择性投资，流向快速增长的Agent 应用层"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "监管",
+          "entries": [
+            {
+              "source": "NVDA/Jensen",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "三场国会问询后两党多数不信任他，当前判断是刑事风险短期低、再下台风险不低，关键看 Trump 是否继续支持。详情见post(1,2,3,4)",
+                "后续节点：12/9 Teter 闭门笔录公布, 12/17 Lutnick 参院作证, 1/3 新国会就任",
+                "NVDA 因内控缺陷推迟 10-Q，详情见post"
+              ]
+            },
+            {
+              "source": "AI labs",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "白宫 AI 工作组要求前沿实验室 12/31 前聘请外部审计, 偏自愿遵守性质"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "交易主线",
+          "entries": [
+            {
+              "source": "整体",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "AI labs开始分化",
+                "ANT受益于即期ARR beat和未来网安收入预期，OAI则因ARR即期miss，市场担忧其现金流",
+                "往前看OAI 12月ARR大概率走平，ANT ARR正常增长。网安可能出脉冲式利好但这部分实际节奏较难估计"
+              ]
+            },
+            {
+              "source": "ANT",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "盘面：本周+37%，五天连涨，释放明显正α。流通盘小，情绪博弈下价格反馈放大，不是基本面重估",
+                "资金面：11/30 MSCI/S&P TMI纳入，当天+15.9%，约三成来自被动买盘，其余来自叙事",
+                "驱动因素：11月ARR beat叠加网安新收入叙事，即期情绪很高",
+                "网安量级黑盒，但并非coding级别增量",
+                "ANT网安量级估计在$2-$10B, 因较为黑盒无法确认具体数据。考虑和OAI同量级应该是$2B靠谱。但若ANT 11月ARR中增量大部分由网安贡献，则ANT网安部分ARR已达$10B",
+                "OAI网安贡献~$1B ARR",
+                "OAI ARR miss叠加ANT披露高训练效率，巩固ANT行业龙头认知，同时引发算力利空的猜测",
+                "往前看：实际节奏预计12月正常增长，关注网安后续是否有大单落地",
+                "盘面上关注12/11 Russell 纳入,12/15解禁和12/18 NDX指数纳入（占流通盘～10%）"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "市场热点",
+          "entries": [
+            {
+              "source": "BTC加密和Jensen听证会",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "见上"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

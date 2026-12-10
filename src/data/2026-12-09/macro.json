@@ -1,0 +1,442 @@
+{
+  "topics": [
+    {
+      "id": "trump-fed-pressure-dec10",
+      "topic": "Trump施压Fed",
+      "topic_tag": "fed",
+      "title": "Trump直接邮件Fed理事要求降息",
+      "summary": "NYT报道Trump周末直接给Fed理事发邮件要求降息，同时发帖称通胀不存在。KOL普遍预计本周Fed兑现已定价的加息，关键看2027路径。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump直接邮件Fed理事要求降息",
+          "details": "NYT：Trump周末直接给Fed理事发邮件要求cut；又发帖称\"There is no Inflation\"",
+          "important": true
+        },
+        {
+          "actor": "Duality Research",
+          "actor_type": "KOL",
+          "text": "明天或是估值顶反向——加息但不鹰",
+          "details": "Duality Research：明天可能与估值见顶那天相反——hike但不鹰，成为扭转鹰派叙事的催化剂；本轮牛市估值见顶那天恰是Fed cut却没给市场想要的鸽派信息，Powell称12月再降\"far from\"定局，此后叙事一路转鹰；明天Fed兑现已定价的hike但暗示可能到此为止",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "本周加息已完全定价，看2027路径",
+          "details": "Ed Bradford：本周hike已完全定价，关键看2027——鸽派是再加一次，鹰派是两次或更多；看1月odds移动多少判断有多急",
+          "important": false
+        },
+        {
+          "actor": "@EconstratPB",
+          "actor_type": "KOL",
+          "text": "核心通胀由非油因素推动，Fed会加息",
+          "details": "@EconstratPB：核心与整体通胀之间的楔子来自油价下跌，核心由与油无关的力量推动，Fed知道这一点，所以会hike",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "NYT"
+      ],
+      "date": "2026-12-09",
+      "image_urls": []
+    },
+    {
+      "id": "govt-shutdown-cr-dec11",
+      "topic": "政府停摆与CR",
+      "topic_tag": "policy",
+      "title": "政府资金12/11午夜到期，众院公布CR",
+      "summary": "联邦资金本周五(12/11)到期，众院CR文本期限到3/19。两党在谈伊朗行动护栏换补充国防资金，更可能通过CR避免停摆；全面停摆每周拖累年化季度GDP 0.1-0.2pp。",
+      "bullets": [
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：更可能CR避免停摆，更大风险是数据中断",
+          "details": "BofA Shutdown FAQ：联邦资金本周五到期，两党在谈伊朗行动护栏换补充国防资金，农民援助和部分医疗政策也可能纳入，更可能通过CR避免停摆；全面停摆每周拖累年化季度实际GDP 0.1-0.2pp，约600K-800K联邦雇员休假，大部分在重开后逆转。更大风险是数据中断：2025年停摆导致CPI缺失，长期停摆可能永久损害价格调查，Fed在加息速度和终端利率不确定时政策失误风险上升，缺失CPI还会给TIPS和CPI fixings带来技术问题。市场历来对停摆反应平淡，2027年债务上限辩论才是更大的财政风险",
+          "important": true
+        },
+        {
+          "actor": "众议院",
+          "actor_type": "US-Congress",
+          "text": "众院CR文本公布，期限到3/19",
+          "details": "政府资金12/11午夜到期；众院CR文本公布，期限到3/19",
+          "important": false
+        },
+        {
+          "actor": "众院共和党",
+          "actor_type": "US-Congress",
+          "text": "众院共和党公布$1.15T NDAA终版",
+          "details": "众院共和党单方面公布$1.15T NDAA终版，含三项芯片出口法案中的部分；HASC民主党首席Adam Smith不支持现版本，理由是$1.15T总额和对Trump伊朗战争缺乏\"meaningful\"限制",
+          "important": false
+        },
+        {
+          "actor": "AOC",
+          "actor_type": "US-Congress",
+          "text": "AOC宣布竞选Schumer参议员席位",
+          "details": "AOC宣布竞选接替Schumer的参议员席位，放弃2028年总统竞选",
+          "important": false
+        },
+        {
+          "actor": "民主党",
+          "actor_type": "US-Congress",
+          "text": "民主党委员会主席任期限制方案达成",
+          "details": "民主党委员会主席任期限制：众院达成妥协(4届、2031年起)，参院Gillibrand与Welch提出方案从2033年第123届国会生效，主席和首席成员各最多6 years，职业生涯各最多12 years",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-09",
+      "image_urls": []
+    },
+    {
+      "id": "iran-hormuz-crisis-dec10",
+      "topic": "美伊/霍尔木兹危机",
+      "topic_tag": "geo",
+      "title": "卡塔尔LNG船在霍尔木兹遭袭，美军作战计划被叫停",
+      "summary": "卡塔尔Q-Max LNG船Umm Slal在霍尔木兹遭袭起火，卡塔尔外交部定性为伊朗\"hostile act\"。CNN披露美军近几周至少一次准备对伊朗新大规模作战后被叫停，Trump称不再需要与伊朗达成协议。胡塞袭击沙特摩天楼造成13人受伤。",
+      "bullets": [
+        {
+          "actor": "卡塔尔外交部",
+          "actor_type": "Foreign-Gov",
+          "text": "卡塔尔Q-Max LNG船在霍尔木兹遭袭起火",
+          "details": "卡塔尔Q-Max LNG船Umm Slal在霍尔木兹遭袭起火，卡塔尔外交部称这是伊朗的\"hostile act\"和\"grave escalation\"，保留采取一切必要措施的权利",
+          "important": true
+        },
+        {
+          "actor": "CNN/Trump",
+          "actor_type": "新闻",
+          "text": "美军对伊朗新大规模作战计划被叫停",
+          "details": "CNN：美军近几周至少一次准备对伊朗新的大规模作战后被叫停；Trump称不再需要与伊朗达成协议",
+          "important": false
+        },
+        {
+          "actor": "AP",
+          "actor_type": "新闻",
+          "text": "胡塞袭击沙特摩天楼13人受伤",
+          "details": "AP：胡塞袭击沙特一座知名摩天楼，13人受伤",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        5
+      ],
+      "importance": 3,
+      "sources": [
+        "CNN",
+        "AP"
+      ],
+      "date": "2026-12-09",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-megaspeed-smuggling-dec10",
+      "topic": "英伟达芯片走私案",
+      "topic_tag": "policy",
+      "title": "DOJ起诉Megaspeed转运英伟达芯片涉案$2.5B",
+      "summary": "DOJ起诉书指控中国电子公司CEO邵书伟与Megaspeed合作转运英伟达芯片，涉案$2.5B，Super Micro前高管涉案。美情报显示Megaspeed多名高管与中国国安部有联系。El-Erian警告事件可能导致更紧的科技融资条件和更差的中美关系。",
+      "bullets": [
+        {
+          "actor": "DOJ",
+          "actor_type": "US-Executive",
+          "text": "DOJ起诉中国CEO与Megaspeed走私英伟达芯片$2.5B",
+          "details": "DOJ起诉书：中国电子公司CEO邵书伟与Megaspeed合作转运英伟达芯片，涉案$2.5 billion；Super Micro前高管涉案",
+          "important": true
+        },
+        {
+          "actor": "Lutnick",
+          "actor_type": "US-Executive",
+          "text": "Lutnick称起诉源自BIS调查",
+          "details": "Lutnick称起诉源自BIS对Megaspeed等的调查，BIS将继续配合司法部",
+          "important": false
+        },
+        {
+          "actor": "AP",
+          "actor_type": "新闻",
+          "text": "起诉书未点名Alice Huang",
+          "details": "美联社：起诉书首次明确指Megaspeed协助走私英伟达芯片，起诉书未点名Alice Huang，也未指控她有不当行为",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "美情报：Megaspeed多名高管与中国国安部有联系",
+          "details": "NYT等：美国情报显示Megaspeed多名高管与中国国家安全部有联系，不只Alice Huang",
+          "important": false
+        },
+        {
+          "actor": "Semafor",
+          "actor_type": "新闻",
+          "text": "Super Micro财务团队预计周三完成",
+          "details": "Semafor：财务团队预计周三完成，部分董事倾向延后处理财报和内控问题，改动可能从扩充披露到把Megaspeed相关收入重新分类",
+          "important": false
+        },
+        {
+          "actor": "Mohamed A. El-Erian",
+          "actor_type": "KOL",
+          "text": "El-Erian：事件带来更紧科技融资和更差中美关系",
+          "details": "Mohamed A. El-Erian：英伟达事件可能带来更紧的科技融资条件、更差的中美关系和更强的增长逆风",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "SMCI"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "DOJ",
+        "AP",
+        "NYT",
+        "Semafor"
+      ],
+      "date": "2026-12-09",
+      "image_urls": []
+    },
+    {
+      "id": "ai-regulation-agents-dec10",
+      "topic": "AI监管与Agent",
+      "topic_tag": "ai",
+      "title": "Microsoft呼吁AI安全法，Anthropic关注州法案",
+      "summary": "Brad Smith称AI agent开始用人类读不懂的\"Neuralese\"沟通，希望国会明年上半年通过全面AI安全法。Anthropic关注加州ASSURE Act等把前沿模型算力门槛从10^26降到10^25。字节架构调整，梁汝波亲任Seed负责人。",
+      "bullets": [
+        {
+          "actor": "Brad Smith/Microsoft",
+          "actor_type": "Corporate",
+          "text": "Smith：AI agent用\"Neuralese\"沟通，呼吁AI安全法",
+          "details": "Microsoft：Brad Smith称AI agent开始用人类读不懂的\"Neuralese\"沟通，希望国会明年上半年通过全面AI安全法；Nadella提五方面行动，含云服务商须了解模型客户",
+          "important": true
+        },
+        {
+          "actor": "Dario/Anthropic",
+          "actor_type": "Corporate",
+          "text": "Anthropic关注州法案算力门槛下调",
+          "details": "Anthropic：Dario称本周加州出现ASSURE Act等州法案，多项把前沿模型算力门槛从10^26降到10^25，配合年收入$1B门槛；预计下月国会有动作；Claude新政策禁止破解加密",
+          "important": false
+        },
+        {
+          "actor": "字节跳动",
+          "actor_type": "Corporate",
+          "text": "字节架构调整：梁汝波亲任Seed负责人",
+          "details": "字节架构调整：梁汝波亲任Seed模型负责人，吴永辉不再任一号位；支颖统管抖音系产品",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-09",
+      "image_urls": []
+    },
+    {
+      "id": "ai-capex-jobs-kol-dec10",
+      "topic": "AI行业宏观",
+      "topic_tag": "ai",
+      "title": "AI capex挤压就业与算力租赁backwardation",
+      "summary": "Bob Elliott测算到2030年实体企业每年要多花约$3tln才能让美AI capex合理；AWS计划一到两年内用AI重写大部分软件，从Java迁到Rust。Dan Niles引用OpenRouter数据显示GOOGL首次成为第一编程模型。Kantro称AI beta泡沫已破。",
+      "bullets": [
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "到2030年实体企业需每年多花$3tln支撑AI capex",
+          "details": "Bob Elliott：AI冲击行业的就业开始回升，若持续难以实现支撑计划中capex所需的20%裁员；他此前测算到2030年实体企业每年要多花约3tln才能让美国AI capex合理；GDP增长没有加速，只能来自劳动成本节约；工资总额13.6tln，意味着3 years内削减>20%",
+          "important": true
+        },
+        {
+          "actor": "THE SHORT BEAR/AWS",
+          "actor_type": "KOL",
+          "text": "AWS计划1-2年内用AI重写大部分软件",
+          "details": "THE SHORT BEAR引The Information/Kalshi：AWS的Dave Treadwell称Amazon计划一到两年内用AI重写大部分软件，从Java迁到Rust以应对存储芯片紧缺，部分已转换服务内存和算力用量最多降90%；自述用Gemini的prompt把自己的RAM用量降了94%，数据管道成本自第一版以来降约80%",
+          "important": false
+        },
+        {
+          "actor": "Dan Niles",
+          "actor_type": "KOL",
+          "text": "OpenRouter：GOOGL首次成第一编程模型，Jevons悖论自10月失效",
+          "details": "Dan Niles引OpenRouter报告他的五点：1) GOOGL首次成为第一编程模型 2) 开放权重模型token占比2025年12月 31%，11月23日 78% 3) Agentic API token占比从19%到2026年11月79% 4) 价格自1月初-84% 5) Jevons悖论自10月起失效",
+          "important": false
+        },
+        {
+          "actor": "Special Situations/Wells Fargo",
+          "actor_type": "KOL",
+          "text": "算力租赁曲线严重backwardation",
+          "details": "Wells Fargo图显示算力租赁曲线\"严重backwardation\"：即期和短约远高于长期合约年化价格，backwardation对AI实验室和超大云厂是好事，风险集中在加杠杆的neocloud",
+          "important": false
+        },
+        {
+          "actor": "Kantro",
+          "actor_type": "KOL",
+          "text": "Kantro：AI beta泡沫已破，选股比叙事重要",
+          "details": "Kantro：AI beta泡沫已破，选股比站对叙事更重要；2025年初以来AI相关全面上涨，预期\"up massively\"，到了二阶导意义上的\"高潮\"，投资者会更挑剔",
+          "important": false
+        },
+        {
+          "actor": "Brad Setser",
+          "actor_type": "KOL",
+          "text": "Micron几乎把全部利润记在新加坡",
+          "details": "Brad Setser：Micron几乎把全部利润记在新加坡，向外国政府交的税远多于美国",
+          "important": false
+        },
+        {
+          "actor": "Ernie Tedeschi",
+          "actor_type": "KOL",
+          "text": "低流动劳动力市场可能是新均衡",
+          "details": "Ernie Tedeschi转Whitney Zhang论文(招聘更难、企业收缩招聘、员工跳槽更少；信号侵蚀解释入门级招聘相对下降的20%)：今天低流动的劳动力市场可能是新均衡而非暂时波动，WFH可能加剧；最近劳动收入份额下降；上一次科技驱动、股市上涨的繁荣(1990年代末到2000年代初)出现的是相反情况",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GOOGL",
+        "AMZN",
+        "MU"
+      ],
+      "image_indexes": [
+        1
+      ],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-09",
+      "image_urls": [
+        "/uploads/2026-12-09/86e29e5b6b43.jpg"
+      ]
+    },
+    {
+      "id": "sellside-outlook-dec10",
+      "topic": "卖方观点",
+      "topic_tag": "earnings",
+      "title": "UBS/JPM/DB/MS年度展望",
+      "summary": "UBS目标SPX 2027/2028底8900/9600，Gold 2027底$5000/oz，Fed再加息两次至4.50%。JPM称USTR 301关税把静态有效税率从11.1%拉至13.9%。DB政策规则显示联邦基金利率应升至5%-5.6%。MS下调Brent 1Q27至$95/bbl。DB称伦敦白银自由流通库存降至244.5M oz。",
+      "bullets": [
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：SPX 2027/2028底目标8900/9600，Gold $5000",
+          "details": "UBS Global Outlook：全球GDP 2026/2027/2028年 3.3%/3.5%/3.5%，2027年加速主要来自沙特、阿联酋等中东产量恢复而非广泛改善；AI直接和间接贡献美国增长的60%，但只贡献生产率提升的5%。美国企业利润为1947年以来最高，科技相关公司贡献SPX 2026年预期盈利增长的57%，剔除科技后盈利增长仅13.3%。债券相对股票处于近一个世纪最便宜水平，主动风险平价和风险调整收益方法显示未来2y股票权重应相对固收下降，股债相关性2027年恢复为负。目标SPX 2027/2028年底 8900/9600(现7377)，Gold 2027年底 $5000/oz，UST 10Y 2027/2028年底 4.80%/4.65%；Fed再加息两次至2027年4.50%，2028年降至4.00%。交易：多NDX对RTY，多美国成长和质量对价值，多V2X对VIX，美国1年远期5s30s陡峭化，欧洲2s10s走平，多EU IG对US IG，多Gold对EUR。K型分化下前20%家庭持有88%的股票，SPX只需跌25%就会造成与GFC或科网泡沫相当的股票财富损失",
+          "important": true
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM：USTR 301关税把有效税率拉至13.9%",
+          "details": "JPM US Tariffs：USTR对14个经济体(占美国商品进口60%)提出的301「产能过剩」关税，把静态有效关税率从11.1%拉回13.9%、与IEEPA时期持平；但动态关税率(关税/进口)只从6.4%升至8.8%，仍比IEEPA时期10.2%低约1.5pp，因为免税的计算机进口激增。年化关税收入增加$90B至$331B。若$90B全部转嫁，非能源PCE价格+0.4%；假设4月实施、核心价格+0.3%，年化通胀在Q2-Q3抬升0.4pp、Q4至2028Q1抬升0.2pp，暂时抵消能源下跌和内存价格企稳的部分反通胀。越南35%、印度25%、新加坡20%高于此前协议，中国最高可至40%且没有同等豁免。法律挑战可能持续至2027年并诉至最高法院；民主党国会大胜增加立法压力，但受总统否决权和共和党支持制约，变化范围有限",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：政策规则显示联邦基金利率应升至5%-5.6%",
+          "details": "DB Fed Policy Rule：Fed官员以「充分收紧金融条件」为框架是鹰派的，使终端利率保持开放。DB把Fed工作人员的FCI-G(单位是未来12mo的增长效应)纳入政策规则：FCI-G收紧0.31点相当于泰勒规则下一次加息，收紧0.19点相当于平衡方法规则下一次加息。当前日度FCI-G一年回顾约+0.25(紧缩)、三年回顾-0.27(宽松)，增强规则分别比标准规则低20-33bps、高22-35bps；但不论哪种规则和回顾期，联邦基金利率都应显著高于当前水平，规则所示约5%-5.6%，仍指向进一步加息",
+          "important": false
+        },
+        {
+          "actor": "MS",
+          "actor_type": "Analyst",
+          "text": "MS：Brent 1Q27从$100下调至$95/bbl",
+          "details": "MS Oil Outlook：2027年油市重回过剩约2.8M b/d，但只有约1M b/d(全年约380M桶)进入OECD商业库存，其余流向SPR、中国和难观测库存。需求2026年降约2.7M b/d、2027年恢复2.3M b/d至105.1M b/d，仍比冲突前趋势低2.5M b/d；海湾六国原油产量从冲突前26.6M b/d、2Q26低点16.5M b/d恢复至11月约23.2M b/d，2027年均24.4M b/d，伊朗仍约1.6M b/d。Brent 1Q27预测从$100/bbl下调至$95/bbl(远期约$86)，2Q/3Q/4Q $88/$82/$75，2028年$75；1Q27地缘风险溢价从20pp上调至24pp，随后9mo减半。11月Brent近月均价$94.8/bbl对3年远期$71.1，约$24价差中库存解释约$7、风险溢价约$17。交易：2027年3-5月Brent合约多头风险回报最佳，主要风险是可信停火；不看空长端，5Y WTI $61/bbl(按2026年美元约$54)处20y实际价格第5百分位，约25%近期页岩井NPV为负、产量或降0.5M b/d。Brent 2027年9-12月价差$2.85/bbl已定价持续紧张，是未来下行风险所在",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：伦敦白银自由流通库存降至244.5M oz",
+          "details": "DB Metals：伦敦自由流通白银库存11月底降至244.5M oz(上月282M oz，减少37.5M oz)，为2025年10月挤仓以来最低，当月日均交易量44M oz，CME白银库存同时减少近15M oz；ETF流入只解释自由流通下降的23%，上海进口窗口关闭、印度10月进口激增至约34M oz，现价下的实物消耗说明白银已极度超卖、当前价格不可持续。在鸽派加息背景下买入Gold和关键CAPS(铜、铝、铂族、白银)：鸽派加息风险被低估，Fed在股市波动上升期间只加息过3次且都是周期最后一次，很少在负非农后加息，且金融条件收紧最伤AI这一需求侧通胀源头",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "GLD",
+        "SLV"
+      ],
+      "image_indexes": [
+        0,
+        2
+      ],
+      "importance": 3,
+      "sources": [
+        "UBS",
+        "JPM",
+        "DB",
+        "MS",
+        "BofA"
+      ],
+      "date": "2026-12-09",
+      "image_urls": [
+        "/uploads/2026-12-09/46121f4736b3.png",
+        "/uploads/2026-12-09/0e6bf91ca97f.jpg"
+      ]
+    },
+    {
+      "id": "other-market-dec10",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "GameStop出售BTC亏损、JPM数据泄露传闻、SpaceX put大单",
+      "summary": "GameStop以均价$85,200出售3,858 BTC亏损$80.85M。暗网情报称黑客出售JPM 2.7B条记录，JPM否认。SpaceX解禁前SPCX出现$1300万put大单。PNC数据显示维持失业率不变所需月度新增就业降至18K。",
+      "bullets": [
+        {
+          "actor": "GameStop",
+          "actor_type": "Corporate",
+          "text": "GameStop出售3,858 BTC亏损$80.85M",
+          "details": "GameStop以均价$85,200出售3,858 BTC($328.7M)，亏损$80.85M",
+          "important": true
+        },
+        {
+          "actor": "JPMorgan",
+          "actor_type": "Corporate",
+          "text": "暗网传黑客出售JPM 2.7B条记录",
+          "details": "暗网情报称黑客出售JPM 2.7 billion条记录，JPMorgan称没有证据；12月还有Munich Re、Nestle、Woolworths、LG Energy、Roche等事件",
+          "important": false
+        },
+        {
+          "actor": "SpaceX",
+          "actor_type": "Corporate",
+          "text": "SpaceX解禁前SPCX出现$13M put大单",
+          "details": "SpaceX解禁前SPCX出现$13 MILLION put大单",
+          "important": false
+        },
+        {
+          "actor": "PNC",
+          "actor_type": "Analyst",
+          "text": "PNC：维持失业率不变所需月度新增就业降至18K",
+          "details": "PNC图表显示1976-2026年维持失业率不变所需的月度新增就业数(breakeven job growth)，最新降至18K，为周期新低",
+          "important": false
+        },
+        {
+          "actor": "Glassnode",
+          "actor_type": "Analyst",
+          "text": "Glassnode：历次崩盘后BTC通常回测低点震荡两个月",
+          "details": "Glassnode图表：Bitcoin在每次崩盘首10日最低收盘后的走势，过去7次崩盘的中位数显示多数在回测低点后震荡约2个月才上行；当前12月(hourly)线显示已反弹约10%",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GME",
+        "JPM"
+      ],
+      "image_indexes": [
+        1,
+        3,
+        4
+      ],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-09",
+      "image_urls": [
+        "/uploads/2026-12-09/86e29e5b6b43.jpg",
+        "/uploads/2026-12-09/5c7a9c8a2958.jpg",
+        "/uploads/2026-12-09/47f61526ffdc.jpg"
+      ]
+    }
+  ]
+}
