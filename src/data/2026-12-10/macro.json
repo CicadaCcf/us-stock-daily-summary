@@ -1,0 +1,497 @@
+{
+  "topics": [
+    {
+      "id": "fomc-dec-2026",
+      "topic": "12月FOMC加息",
+      "topic_tag": "fed",
+      "title": "FOMC 加息25bp至4.0-4.25%，SEP与Warsh发布会明显偏鹰",
+      "summary": "12月FOMC一致通过加息25bps至4.0-4.25%，仅Waller支持50bps异议未果；2027年点阵中位数再加两次（9人50bps、8人75bps），长期中性上调至3.438%。Warsh定性此次为\"移除第二剂宽松\"，称金融条件\"尚未偏紧\"，多次强调Jackson Hole框架，整体被市场解读为鹰派但不超预期。",
+      "bullets": [
+        {
+          "actor": "Fed/FOMC",
+          "actor_type": "Central-Bank",
+          "text": "12月FOMC加息25bps至4.0-4.25%，Waller异议支持50bps",
+          "details": "12-0一致加息25bps至4.0-4.25%，Waller或因支持50bps异议；会前CME计入概率近100%，Kalshi给出98%，声明几无实质变化，预期仅Waller异议、支持50bps。核心PCE连三次超预期，Warsh难偏鸽。",
+          "important": true
+        },
+        {
+          "actor": "Fed SEP点阵图",
+          "actor_type": "Central-Bank",
+          "text": "2027年点阵中位加两次至4.625%，长期利率上调至3.438%",
+          "details": "中位点阵：2027年再加息一次至4.375%，2028年降两次至3.875%，2029年至3.625%；中性略高于3.3%。2027年点中位加两次（9人50bps、8人75bps），长期中性上调至2.2%/长期利率3.438%，视为认可AI结构性转变。SEP上调2026年GDP 0.6pp至2.9%，2027年核心PCE升至2.7%/或升0.1pp至2.6%。",
+          "important": false
+        },
+        {
+          "actor": "Warsh (Fed Chair)",
+          "actor_type": "Central-Bank",
+          "text": "Warsh称加息是\"移除第二剂宽松\"，暗示金融条件尚未偏紧",
+          "details": "Warsh称加息是「移除第二剂宽松」，淡化金融条件收紧，暗示点阵图或改；记者会偏鸽但把握较低；声明仅一处改动，恢复9月\"更及时回到2%\"措辞；5次以上提\"Jackson Hole framework\"，长篇谈美元和与他国同步加息，认为别人加息Fed也该加，因美元是货币政策传导渠道之一。",
+          "important": false
+        },
+        {
+          "actor": "前Fed官员调查 (BofA)",
+          "actor_type": "Analyst",
+          "text": "前Fed官员调查：近90%认为应保留点阵图，Warsh或公布沟通工作结论",
+          "details": "前Fed官员调查：过半预期今日加25bps、明年再加50bps，与BofA一致；近90%前官员认为应保留点阵图；Warsh或公布沟通工作结论。2027年中值再加两次（接近三次），8人支持第三次，AI交易延续则鹰派占上风。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：基准情景2027年6月转向降息，今日会议风险偏鹰",
+          "details": "Citi：股市波动不改路径，本周加息25bps，会议风险偏鹰；基准情景2027年6月转向降息。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        4
+      ],
+      "importance": 3,
+      "sources": [
+        "Citi",
+        "BofA",
+        "JPM",
+        "DB",
+        "GS",
+        "Nomura",
+        "东吴宏观",
+        "中金",
+        "兴业固收",
+        "老虎证券"
+      ],
+      "date": "2026-12-10",
+      "image_urls": [
+        "/uploads/2026-12-10/8bccf304b477.png"
+      ]
+    },
+    {
+      "id": "fomc-kol-reactions",
+      "topic": "FOMC KOL解读",
+      "topic_tag": "fed",
+      "title": "Timiraos/Furman/Wong等KOL解读Warsh鹰派转向",
+      "summary": "多位KOL围绕Warsh发布会表态展开解读：Timiraos指出Warsh处于\"做少/做多\"两难；Furman质疑\"移除第二剂宽松\"措辞；Anna Wong指Warsh重提Jackson Hole框架是政治精明鹰派；Joseph Wang认为每任主席都想做Volcker，Warsh会出手。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：点阵与发布会均释放明确鹰派信号，Warsh会像Volcker一样出手",
+          "details": "每个央行行长都想被记成Volcker，但不总有通胀可打、也不总有民意支持。Warsh两者都有，他会出手。点阵图与Warsh记者会措辞释放明确无误的鹰派信号，加息背景是通胀拐头向上与过热风险，SEP明年再加息两次，上半年激进/下半年适度放缓可能并存；记者会核心信号是金融条件\"尚未偏紧\"，将本次加息25bp定性为\"缩减第二剂宽松\"。会议当天美股先跌后涨主要受期权对冲影响；反驳\"财政主导\"理论——高利率扩大赤字带来刺激，但股市10%-20%下跌的财富毁灭远大于赤字利息支出增加的刺激。",
+          "important": true
+        },
+        {
+          "actor": "Nick Timiraos (WSJ)",
+          "actor_type": "KOL",
+          "text": "Timiraos：Warsh 2027年要穿针——做少通胀卡住，做多繁荣可能破裂",
+          "details": "Fed 2027年的难题：做得太少，通胀卡在目标之上；做得太多，靠借贷和股市上涨撑起的繁荣可能破裂，这是Kevin Warsh要穿的针，而总统已经和一任Fed主席翻过脸。",
+          "important": false
+        },
+        {
+          "actor": "Jason Furman",
+          "actor_type": "KOL",
+          "text": "Furman：不知如何理解Warsh\"移除第二剂宽松\"措辞",
+          "details": "Warsh说\"we removed a second dose of accommodation\"，不知怎么理解：Fed原以为在cut走向中性，他是说现在低于中性，还是只是给hike找个更政治正确的词。",
+          "important": false
+        },
+        {
+          "actor": "Anna Wong",
+          "actor_type": "KOL",
+          "text": "Anna Wong：Warsh重提Jackson Hole框架是政治精明的鹰派说法",
+          "details": "Warsh发布会至少5次提\"Jackson hole framework\"，是政治上精明的鹰派说法；长篇谈美元和与他国同步hike，认为别人hike Fed也该加，因为美元是货币政策传导渠道之一；淡化股市与他近20年一致。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "Constan：Warsh三选一——谄媚能干政客、无能领导、或\"叛徒\"",
+          "details": "Warsh处境：要么是谄媚但能干的政客、能让委员会暂停；要么是无能领导、做不到暂停；要么是\"traitor\"。",
+          "important": false
+        },
+        {
+          "actor": "Jens Nordvig",
+          "actor_type": "KOL",
+          "text": "Nordvig：点阵2027年均值上移57bp，不太可能受未公布CPI影响",
+          "details": "有人问点阵图变化这么大(2027点平均上移57bp)是否因为FOMC提前拿到CPI：总统、财长等高级官员确实可能提前拿到CPI但通常只是前一天下午；鹰派在点阵图，点阵图一般周五提交(可能修改到今早)，不太可能受未公布CPI影响。",
+          "important": false
+        },
+        {
+          "actor": "宏观边际MacroMargin",
+          "actor_type": "KOL",
+          "text": "宏观边际：鹰鸽指数或见顶，明年3月FOMC后或暂停加息",
+          "details": "推演12月点阵图每位官员立场：整体偏鹰，有投票权的官员集中在明年加2次(共50BP)；FOMC后鹰鸽指数小幅回落，判断大概率见顶，最鹰阶段差不多过去；较大概率明年3月FOMC后暂停加息，通胀如期回落时市场可能交易明年Q4降息，鹰鸽指数领先风险资产约3个月。",
+          "important": false
+        },
+        {
+          "actor": "智堡Mikko",
+          "actor_type": "KOL",
+          "text": "Mikko：Fed是后验机构，应关注财政与AI周期及银行资本规则",
+          "details": "市场认为偏鹰，但仍是按Jackson Hole定调在行动；长期利率和增长预测还在往上；美联储是\"后验\"机构(后验于数据、产业、财政和周期)，应把精力放在财政和AI经济周期这些先验问题上；美联储能控制通胀的时际分布，不能控制由财政决定的通胀；要关心这两天银行业最终资本规则(流动性来源)；结构性赤字若不改，流动性就必须扩张。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Twitter/X"
+      ],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "cpi-nov-2026-preview",
+      "topic": "11月CPI前瞻",
+      "topic_tag": "rates",
+      "title": "卖方11月CPI预测中值：整体-0.14% mom、核心+0.22% mom",
+      "summary": "16家卖方对11月CPI预测中值：整体-0.14% mom/3.6% yoy，核心+0.22% mom/2.9% yoy；10月环比为0.35%/0.30%。核心商品连涨第5个月，二手车、机票、OER分化，能源对整体为年内最弱。",
+      "bullets": [
+        {
+          "actor": "卖方中值 (WSJ/Timiraos)",
+          "actor_type": "新闻",
+          "text": "11月CPI预测中值：整体-0.14% mom/3.6% yoy，核心+0.22%/2.9%",
+          "details": "16家预测中值：整体-0.14% mom/3.6% yoy，核心+0.22% mom/2.9% yoy；上月(10月)为0.35%/0.30%。各家区间：BofA -0.11/3.7/0.26/2.9，Barclays -0.09/3.7/0.23/2.9，BNP -0.13/3.7/0.26/2.9，Citadel 3.7/0.23/2.9，Citi 0.16/2.8，DB -0.15/3.6/0.22/2.9，Econvitals -0.13/3.6/0.20/2.8，Employ America -0.17/0.22，GS -0.18/3.6/0.16/2.8，JPM -0.15/3.6/0.26/2.9，MS -0.20/3.6/0.20/2.9，Nomura -0.20/3.6/0.18/2.9，Pinebrook 0.00/0.19，Santander -0.10/3.6/0.22/2.8，TD -0.10/3.7/0.26/2.9，UBS -0.14/3.6/0.24/2.9。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：核心0.3% mom仍有粘性，核心商品续涨强化加息理由",
+          "details": "BofA Trading Catalysts：整体CPI 0.1% mom (yoy 3.7%)，核心0.3% mom仍有粘性；核心商品价格预计连第5个月上涨；核心商品续涨将强化背靠背加息的理由。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM：整体-0.15% mom，核心0.26%高于共识，与掉期一致",
+          "details": "JPM US Economics：整体mom -0.15%，核心mom 0.26%，高于共识0.22%、与市场定价一致；OER上调至0.28%、租金0.23%；二手车、新车各反弹0.3%。维持能源对冲的5年期多盈亏平衡扩大交易，较公允价值便宜超1个标准差。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：整体-20bps mom为6月以来最弱，核心19bps略低于预期",
+          "details": "DB US Economics/Inflation Strategy：整体-20bps mom为6月以来最弱，核心19bps略低于市场定价和共识；二手车拖累核心近4bps，机票预计首次环比下降，租金中期有上行风险。1年期CPI多头换成2年期多头，目标223bps、止损193bps。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "GS：核心+0.16% mom (共识0.2%)，二手车-1.5%、机票+2%",
+          "details": "GS US Economics：核心CPI +0.16% mom (共识0.2%)，yoy 2.84%；整体-0.18% mom，yoy 3.64%。二手车-1.5%、机票+2%、住宿持平；健康保险持续拖累医疗服务。",
+          "important": false
+        },
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：维持整体-0.14% mom、核心+0.24% mom预测",
+          "details": "UBS US Economics：维持预测：整体-0.14% mom、核心+0.24% mom，yoy 3.63%/2.89%。Adobe DPI 11月跌幅创13y最大，JD Power指向12月二手车走弱。核心CPI升至2.8%-2.9%的路径存在下行风险。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0,
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "WSJ",
+        "UBS",
+        "BofA",
+        "JPM",
+        "DB",
+        "GS"
+      ],
+      "date": "2026-12-10",
+      "image_urls": [
+        "/uploads/2026-12-10/b47f9bab5d63.png",
+        "/uploads/2026-12-10/c9b45686d12a.png"
+      ]
+    },
+    {
+      "id": "sellside-2027-outlook",
+      "topic": "卖方2027展望",
+      "topic_tag": "earnings",
+      "title": "JPM/BofA/Citi/GS 2027年展望：加息路径与资产配置",
+      "summary": "多家卖方发布2027年展望：JPM预期Fed再加息3次、SPX目标8200、UST 10Y见顶5.10%；BofA看好收益与滞胀交易并关注\"ex-AI\"轮动；Citi预期Fed 2027年净降50bps；GS调查显示投资者普遍预期停摆与温和AI监管。",
+      "bullets": [
+        {
+          "actor": "JPM Cross-Asset QIS",
+          "actor_type": "Analyst",
+          "text": "JPM：SPX目标8200，UST 10Y 1Q27见顶5.10%，Brent $72",
+          "details": "JPM Cross-Asset QIS：2027基线对风险资产有利，但货币紧缩加大尾部风险，QIS核心敞口偏向与市场状态无关的防御性风险溢价。预期Fed再加息3次、大部分已定价，UST 10Y 1Q27见顶约5.10%、年底4.95%；SPX目标8200（EPS +17%、估值约19x），VIX中值17-18；看多美元（1Q27信心最高），Brent 2027均价$72/bbl，Gold 4Q27约$4500/oz，US HG利差年底90bps、HY收窄35bps、全年回报8-9%。",
+          "important": true
+        },
+        {
+          "actor": "BofA RIC",
+          "actor_type": "Analyst",
+          "text": "BofA：全球隐含38次加息/21次降息，看好收益和滞胀交易",
+          "details": "BofA RIC 2027 Outlook：隐含至6月全球加息38次、H2降息21次，政策转向明确前偏好收益和滞胀交易，但\"ex-AI\"轮动加速，可选消费、价值和中小盘有补涨空间。预测全球GDP增速>3%、全球通胀<3%、UST 10Y 4.75%，Gold、市政债、EM债和日本风险调整回报最好。七个想法：持美债至Fed最后一次加息、美国中小盘至首次降息、美国价值股至相对成长估值合理，AI带来3%生产率增速之前买可选消费；日本中小盘、印度、EM债、Gold。圆桌：Hartnett基准是\"广度\"，加息Q2见顶后领涨扩散至AI赢家以外；Subramanian预期SPX +8%但要看到AI被使用；Khoda偏好IG债(+8.2%)。",
+          "important": false
+        },
+        {
+          "actor": "Citi US Outlook",
+          "actor_type": "Analyst",
+          "text": "Citi：2027年Fed先加后降，全年净降50bps，4Q27政策区间3.75-4.0%",
+          "details": "Citi US Outlook：2027年通胀压力逆转——核心PCE从4Q26 3.2%降至4Q27 2.4%，核心CPI 2.2%。航空票价目前对核心CPI/PCE贡献约30bps，将至少拖低20-30bps；计算机/软件/电子产品对核心PCE贡献25bps将减弱。Fed路径先加后降：2027年初(1月)加息25bps，6/9/11月各降25bps，全年净降50bps，4Q27政策区间3.75%-4.0%；Warsh不再给前瞻指引；2027年票委轮换略偏鸽。2027年GDP平均2.3%，AI投资放缓是主要下行风险；失业率4.0%-4.2%；2027年赤字GDP 6.0%(2026年6.2%)，财政脉冲略负。",
+          "important": false
+        },
+        {
+          "actor": "JPM UST",
+          "actor_type": "Analyst",
+          "text": "JPM UST：维持2s5s10s蝶式，看5Y BE走阔",
+          "details": "JPM UST：12月FOMC加息25bps，SEP比JPM和市场更鹰：2027年点阵中位加两次(9人50bps、8人75bps)，长期中性利率上调至3.438%，收益率下行4-5bps、中段领涨。OIS远期曲线倒挂加深带动2s5s倒挂，已平掉2s5s走平，继续持有2s5s10s蝶式。预期11月核心CPI mom 0.26%；10月CPI超掉期定价12bps为2024年1月以来最大，10Y BE剔除carry和季节性后反而收窄4bps，维持能源对冲5Y BE走阔。技术面10Y BE在206-208bps支撑上方收敛，阻力217.5-221bps，跌破206bps下看193bps。明日$22B 30Y续发：上次终端用户降4.6pp至88.6%，外国参与降4.7pp至20.2%，公允值合理但拍卖可能需要更多让步。",
+          "important": false
+        },
+        {
+          "actor": "GS Midterm Survey",
+          "actor_type": "Analyst",
+          "text": "GS调查：69%投资者预期2027年停摆，68%预期国会对伊朗仅象征性限制",
+          "details": "GS Midterm Survey：140多名投资者调查：41%预期要求承担增量电网成本，54%预期政策变化使AI capex减少不到10%，仅6%预期国会实质性限制AI发展；GS预期AI安全立法成法但不实质限制。69%预期2027年出现停摆，68%预期国会对伊朗最多象征性限制，GS认为限制进攻性行动资金概率相当高。投资者预期未来两年政策使赤字增加GDP 0.5%-1%($175B-$350B)，高于GS；GS预期赤字略高于GDP 6%，民主党医保提案每年仅$50B。301调查后GS预期有效关税率升至约9%；投资者压倒性认为基础赤字而非加税是未来5y美国资产更大风险。",
+          "important": false
+        },
+        {
+          "actor": "兴业固收",
+          "actor_type": "Analyst",
+          "text": "兴业固收：2027年九大云厂商capex $1.56T +65%，FCF缺口扩大至$396B",
+          "details": "兴业固收AI Capex 2027：彭博一致预期九家云厂商2027年capex合计$1.56T，yoy +65.0%(2026年$945.7B、+115.1%)；经营现金流对capex覆盖率降至75.0%，FCF缺口由$133.5B扩大至$396.2B，折旧摊销$358.4B(+59.0%)，收入高度依赖OpenAI与Anthropic。美国IT投资占GDP 4.73%已超2000年高点3.79%，五大云Q3合计FCF转负、缺口$30.4B，覆盖率86.7%介于1999年93.8%与2000年78.1%之间；ROIC-WACC仍+6.4%(2000年-7.7%)，外部融资占比35.9%低于2000年52.0%。压力集中弱资质：ORCL 5Y CDS 376.4bp超2008年高点197.8bp，CRWV 1463.2bp、隐含5y违约率71.2%，CCC利差1167bp。SOX季度EPS yoy从2026Q2 129.0%降至2028Q1 35.1%，SOX较前高已回撤36.0%仅次于2022年46.5%。SPX席勒PE 37.7x接近2000年44.2x，远期PE 17.2x不极端；市场隐含2027H1加息1.9次。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "TLT",
+        "GLD",
+        "ORCL",
+        "CRWV"
+      ],
+      "image_indexes": [
+        1
+      ],
+      "importance": 2,
+      "sources": [
+        "JPM",
+        "BofA",
+        "Citi",
+        "GS",
+        "兴业固收"
+      ],
+      "date": "2026-12-10",
+      "image_urls": [
+        "/uploads/2026-12-10/207179a5ad20.jpg"
+      ]
+    },
+    {
+      "id": "govt-shutdown-dec2026",
+      "topic": "政府停摆/立法",
+      "topic_tag": "policy",
+      "title": "众院344-74通过CR，参院megabill程序性投票失败，停摆周五逼近",
+      "summary": "众院344-74通过持续决议(CR)，但参议院共和党megabill程序性投票失败；停摆期限周五午夜临近。参议院年终包CR至3月19日，捆绑farm bill、NDAA、FISA、医疗包，并就限制对伊进攻行动换取国防经费展开谈判。",
+      "bullets": [
+        {
+          "actor": "US Congress",
+          "actor_type": "US-Congress",
+          "text": "众院344-74通过CR，参院megabill程序性投票失败，停摆周五午夜逼近",
+          "details": "众院344-74通过CR，参院共和党megabill程序性投票失败；停摆期限周五午夜。",
+          "important": true
+        },
+        {
+          "actor": "参议院",
+          "actor_type": "US-Congress",
+          "text": "参院年终包CR至3月19日，捆绑farm bill、NDAA、FISA、医疗包",
+          "details": "参院年终包：CR至3月19日，捆绑farm bill、NDAA、FISA、医疗包；限制对伊进攻行动换取更多国防经费仍在谈。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "trump-fed-pressure",
+      "topic": "Trump施压Fed",
+      "topic_tag": "fed",
+      "title": "Trump周末直接邮件Fed理事要求降息，由Natalie Harp代发",
+      "summary": "NYT报道Trump周末直接给Fed理事发邮件要求降息，由Natalie Harp代发；叠加FOMC偏鹰决议，总统与Fed主席之间的张力再度上升。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "NYT：Trump周末直接邮件Fed理事要求降息",
+          "details": "NYT：Trump周末直接给Fed理事发邮件要求cut，由Natalie Harp代发。",
+          "important": true
+        },
+        {
+          "actor": "Nick Timiraos",
+          "actor_type": "KOL",
+          "text": "Timiraos：总统已经和一任Fed主席翻过脸，Warsh处境微妙",
+          "details": "Fed 2027难题：做少通胀卡住、做多繁荣可能破裂，是Warsh要穿的针，而总统已经和一任Fed主席翻过脸。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "NYT"
+      ],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "ai-datacenter-earnings-dec10",
+      "topic": "AI基建与半导体",
+      "topic_tag": "ai",
+      "title": "Broadcom超预期上调FY27 AI收入指引至$125B，Nscale暂停Anthropic数据中心",
+      "summary": "Broadcom Q4超预期并上调FY27 AI收入指引至$125B，AI半导体收入+245%；Nscale因融资延误暂停为Anthropic建设的西弗吉尼亚旗舰数据中心至1Q27，与Nvidia信用兜底谈判延误并推迟IPO。贝叶斯之美指出Nvidia正从最大AI利润获取者转为资本组织者与信用提供者。",
+      "bullets": [
+        {
+          "actor": "Broadcom",
+          "actor_type": "Corporate",
+          "text": "Broadcom Q4超预期，上调FY27 AI收入指引至$125B",
+          "details": "Broadcom Q4超预期，上调FY27 AI收入指引至$125B，AI半导体收入+245%。",
+          "important": true
+        },
+        {
+          "actor": "Nscale",
+          "actor_type": "Corporate",
+          "text": "Nscale融资延误暂停为Anthropic建设的西弗吉尼亚旗舰数据中心至1Q27",
+          "details": "Nscale因融资延误暂停为Anthropic建设的西弗吉尼亚旗舰数据中心至1Q27；FT/Bloomberg：Nscale现金紧张，与Nvidia的信用兜底谈判延误，暂停Monarch数据中心建设，预计Q1拿到融资后复工，并推迟IPO。",
+          "important": false
+        },
+        {
+          "actor": "贝叶斯之美",
+          "actor_type": "KOL",
+          "text": "贝叶斯之美：Nvidia正从AI利润获取者转为资本组织者和信用提供者",
+          "details": "英伟达正从AI最大利润获取者变成资本组织者和信用提供者，AI超级周期进入资本信用验证阶段。最大信用担保敞口$118B：$105B与SB Energy为OpenAI关联方建的数据中心有关（约4.25GW、20年租期、8月已签），本季新增$9.5B，另$3.5B涉及Neocloud；供应链及产能承诺半年从$119B增至$390B。",
+          "important": false
+        },
+        {
+          "actor": "Nvidia",
+          "actor_type": "Corporate",
+          "text": "Nvidia提交延期10-Q：历史财务无需重述，但此前内控与审计报告不再可靠",
+          "details": "Nvidia赶在截止前提交延期10-Q：历史财务无需重述，但此前内控和审计报告不再可靠；台湾交付涉出口管制可能\"material\"罚款。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "AVGO",
+        "NVDA",
+        "ANTH"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "FT",
+        "Bloomberg"
+      ],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "ai-crypto-security-dec10",
+      "topic": "AI与加密安全",
+      "topic_tag": "ai",
+      "title": "Anthropic禁Claude破解加密，美政府称AI进展不构成即时威胁",
+      "summary": "Anthropic禁止公开版Claude用于破解加密；Google论文称破解比特币私钥需13台尚不存在的量子计算机；Anthropic/OpenAI用内部模型发现常用加密弱点并报告联邦政府；美政府称近期AI进展不构成\"即时广泛\"网络安全威胁。",
+      "bullets": [
+        {
+          "actor": "Anthropic/OpenAI/美国政府",
+          "actor_type": "Corporate",
+          "text": "Anthropic禁Claude破解加密，美政府称AI不构成即时威胁",
+          "details": "Anthropic禁止公开版Claude用于破解加密；Google论文称破解比特币私钥需13台尚不存在的量子计算机；Anthropic和OpenAI用内部模型发现部分常用加密的弱点并报告联邦政府；美国政府称近期AI进展不构成\"immediate and widespread\"网络安全威胁。",
+          "important": true
+        },
+        {
+          "actor": "贝叶斯/Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "Trade_the_Matrix：与2022年设置非常相似，股市将长期疲弱",
+          "details": "Trade_the_Matrix：与2022年设置非常相似，股市将长期疲弱。2022年美元走强、Fed开始hike、地缘冲突点燃、股市和热门板块泄气，2026年底\"可以照抄\"；FOMC后美债曲线倒挂，进一步像2022年3月。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GOOGL",
+        "BTC"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "hormuz-sts-dec10",
+      "topic": "霍尔木兹STS船只遇袭",
+      "topic_tag": "geo",
+      "title": "阿曼湾STS船遭三枚弹药连续击中，CENTCOM闭门召集航运石油业",
+      "summary": "阿曼湾锚地STS(船对船转运)船只遭三枚弹药连续击中；印度港口争揽STS转运。CENTCOM在伦敦召集航运和石油业闭门会，恳请船东多走霍尔木兹并承诺加强保护STS。",
+      "bullets": [
+        {
+          "actor": "航运业/伊朗",
+          "actor_type": "新闻",
+          "text": "阿曼湾锚地STS船遭三枚弹药连续击中",
+          "details": "阿曼湾锚地STS船遭三枚弹药连续击中；印度港口争揽STS转运。",
+          "important": true
+        },
+        {
+          "actor": "CENTCOM",
+          "actor_type": "US-Executive",
+          "text": "CENTCOM伦敦闭门召集航运石油业，承诺加强保护STS",
+          "details": "CENTCOM在伦敦召集航运和石油业闭门会，恳请船东多走霍尔木兹、承诺加强保护STS。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-10",
+      "image_urls": []
+    },
+    {
+      "id": "market-structure-dec10",
+      "topic": "市场结构与估值",
+      "topic_tag": "macro-other",
+      "title": "SPX 0DTE占比创76.7%新高，Fidelity CAPE显示SPX远期估值26.5",
+      "summary": "12月8日SPX 0DTE占总期权成交76.7%创新高（前高8月26日76.0%）；Fidelity 5y fwd CAPE显示SPX n12m为26.5，R50 n12m 29.4（曾达35.2高点）。",
+      "bullets": [
+        {
+          "actor": "SpotGamma",
+          "actor_type": "Analyst",
+          "text": "12月8日SPX 0DTE占总期权成交76.7%创新高",
+          "details": "12月8日收盘SPX 0DTE占总期权成交76.7%创纪录（前高8月26日76.0%），当日4.01M 0DTE合约、总5.22M。",
+          "important": true
+        },
+        {
+          "actor": "Fidelity",
+          "actor_type": "Analyst",
+          "text": "Fidelity 5y fwd CAPE：SPX n12m 26.5、R50 n12m 29.4",
+          "details": "Fidelity 5y fwd CAPE Ratios (月度数据，FMRCo/Bloomberg)：SPX n12m 26.5、R50 n12m 29.4（曾达35.2）、SPW n12m 20.4、RLV n12m 21.8、EAFE n12m 17.7、EM n12m 14.7；SPX历史轨迹从2009年667低点上行至7845。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "SPX"
+      ],
+      "image_indexes": [
+        1,
+        2
+      ],
+      "importance": 1,
+      "sources": [
+        "SpotGamma",
+        "Fidelity"
+      ],
+      "date": "2026-12-10",
+      "image_urls": [
+        "/uploads/2026-12-10/207179a5ad20.jpg",
+        "/uploads/2026-12-10/84e9a4712e77.jpg"
+      ]
+    }
+  ]
+}
