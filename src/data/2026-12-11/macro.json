@@ -1,0 +1,631 @@
+{
+  "topics": [
+    {
+      "id": "fed-basel3-capital-dec10",
+      "topic": "Fed 巴塞尔III 终版",
+      "topic_tag": "fed",
+      "title": "Fed 4-3 通过巴塞尔III终版 大行资本要求全面下调",
+      "summary": "美联储理事会以4-3罕见通过巴塞尔III终版及G-SIB附加资本规则，2028年1月1日生效，较3月提案更松。最大国际活跃银行资本要求平均降4.1%，其他大型银行降5.2%，较小银行降7.9%。Jefferson、Cook、Barr三位民主党任命理事反对，Bowman 主导。",
+      "bullets": [
+        {
+          "actor": "Fed",
+          "actor_type": "Central-Bank",
+          "text": "4-3通过巴塞尔III终版，大行CET1要求降4.1%",
+          "details": "Fed 理事会以 4-3 通过巴塞尔 III 终版资本规则，Jefferson、Cook、Barr 反对。最大的国际活跃银行资本要求平均降 4.1%，其他大型银行降 5.2%，较小银行降 7.9%。由监管副主席 Bowman 主导；三位民主党任命理事反对、副主席 Jefferson 反对较少见；Cook 称总体降幅\"让人不安\"。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "一二类银行CET1合计降约3.5% 比提案更松",
+          "details": "BofA：Fed敲定巴塞尔III终局和G-SIB附加资本规则，2028/1/1实施，比3月提案更松：一、二类银行CET1要求合计降约3.5%（提案2.4%），其中巴塞尔III部分从+1.4%改为+0.4%、G-SIB附加从-3.8%改为-3.9%，计入压力测试改革后较2025年规则降4.1%。提升国债融资、衍生品和交易商中介资本效率，支持做多2Y和30Y资产互换利差，但回购转向集中清算会带来初始保证金和违约基金成本，并非决定性利好。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "下一步转向流动性规则 LCR或认可贴现窗口抵押",
+          "details": "资本改革完成后Fed转向流动性规则，考虑让LCR认可贴现窗口预置抵押品的借款能力（FHLB借款能力可能类似），预计明年初出提案。这将放松LCR约束、降低银行对HQLA和准备金的结构性需求，给Fed缩表更大空间。BofA认为更大的利好是国债久期供需错配的修正：长端久期需求下降、公司久期供给与国债同步上升，拍卖规模缩减对长端利差更有利，预期财政部明年会更有效地处理供需缺口，列为利差扩大的首要催化剂。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C",
+        "GS",
+        "MS",
+        "WFC"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "BofA"
+      ],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "trump-warsh-china-dec10",
+      "topic": "Trump 表态",
+      "topic_tag": "policy",
+      "title": "Trump 施压Fed 并预告延长对华贸易休战",
+      "summary": "Trump 继续攻击Fed 理事会，称其让股市跌1500点、$2.3T，并暗示提名的Warsh\"不想挑战理事会\"。同时表示将延长1月到期的对华贸易休战，下周G20与习近平会面。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "将延长1月到期对华贸易休战 下周G20见习",
+          "details": "Trump 称将延长 1月到期的对华贸易休战，下周 G20 与习近平会面，他们会买更多大豆和其他东西。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "攻击Fed理事会 称让股市跌1500点、$2.3T",
+          "details": "Trump 称 Warsh\"不想挑战理事会\"；称 Fed 理事会让股市跌了 1500 点、$2.3T；称 Warsh 其实不想加息但不愿\"挑战理事会\"，\"他会有段轻松的旅程\"。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "us-congress-dec10",
+      "topic": "美国国会",
+      "topic_tag": "policy",
+      "title": "拨款CR、NDAA芯片条款、伊朗战争权力、AI破解加密",
+      "summary": "参院放弃大包、改投众院版窄口径CR，停摆风险低，现有拨款12/11到期。众议院规则委员会以7:5将2027财年NDAA推进到全院表决，MATCH法案走向成焦点。众院将首次对限制伊朗战争权力决议表决。Dimon 和微软 Brad Smith 关于AI可能破坏加密的闭门简报令多位参议员不安。",
+      "bullets": [
+        {
+          "actor": "Jensen Huang",
+          "actor_type": "Corporate",
+          "text": "黄仁勋众院情报委闭门作证 NVDA海外改终身所有权模式",
+          "details": "Jensen在众院情报委员会闭门作证：为Alice Huang事件道歉；NVDA海外AI系统改为\"终身保留所有权\"，商业模式从对区域云服务商改为端到端合规模式，NVDA提供完整系统并在使用寿命内保留所有权，核实每块GPU位置，合作方须披露终端用户；将与美国政府协调限制Vera Rubin的销售；与商务部共享情报。",
+          "important": true
+        },
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "参院改投众院版窄口径CR 停摆风险低",
+          "details": "拨款周五11:59 p.m.到期，参院放弃大包、改投众院版窄口径CR，停摆风险低。众议院通过的CR将大部分拨款延至3月中旬（10项拨款法案按2026财年水平延至3/19），立法部门和军事建设-退伍军人两项给全年资金、预算授权分别增$1B（+15%）和$20B（+13%），现有拨款12/11到期。另有约$25B\"异常\"拨款，主要是国防：潜艇和航母$22B、网络安全和AI$2B、国务院安全和反无人机$805M、污水处理厂$325M。医保相关延期成本约$3B，通过把Medicare 2%自动减支延长1mo（至2033财年）抵消；CR还清空PAYGO记分卡，避免明年$13.8B的自动减支（占2027财年预计支出0.2%）。",
+          "important": false
+        },
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "NDAA芯片条款：Overwatch远程访问、MATCH收窄范围",
+          "details": "NDAA芯片条款：Overwatch远程访问覆盖美国设施，MATCH收窄窄覆盖的设备范围。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "NDAA全院表决 MATCH走向取决于特朗普是否否决",
+          "details": "Jefferies：众议院规则委员会以7:5将2027财年NDAA推进到全院表决，科技投资者关注MATCH法案能否随之通过；票数不到三分之二特朗普可能否决，众议院431名议员需288票，即使共和党218票全投赞成，仍需民主党70票（33%）。两院版本不同（参院12/8公布4110页、众院3700页），差异与MATCH或对华芯片限制无关，而在军事拨款打包方式、五角大楼工会和文职集体谈判权；措辞不完全一致就无法送交总统，需\"乒乓\"或会议委员会协调。参议院12/18起休会，12/17是第一个截止日，最晚1/2送交，否则1/3新国会开始后法案失效、从头再来。",
+          "important": false
+        },
+        {
+          "actor": "Barclays (P Equity Research 转述)",
+          "actor_type": "Analyst",
+          "text": "MATCH生效或令对华晶圆厂DUV出货实际停止 ASML EPS-10%",
+          "details": "Barclays谈MATCH法案：草案法定灵活性有限，结果取决于Trump的许可政策；若荷美没有替代安排，规则生效后对中资晶圆厂的浸没式DUV出货实际会停止；此前预测2027、2028年对华70台、此后50台；去掉后2027/28年$ASML收入和EPS约减10%。",
+          "important": false
+        },
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "众院将中期选举后首次表决伊朗战争权力",
+          "details": "中期选举后众院首次伊朗战争权力表决；众院就伊朗战争权力决议进行中期选举后的首次表决；参院上月以48-51否决了此前众院通过的限制冲突决议。",
+          "important": false
+        },
+        {
+          "actor": "Dimon & Brad Smith",
+          "actor_type": "Corporate",
+          "text": "AI或破解加密 参议员称\"危机状态\"",
+          "details": "Dimon和Brad Smith向参议员闭门简报AI破解加密风险；多位参议员在Jamie Dimon和微软Brad Smith关于AI可能破坏加密的闭门简报后表示不安；Andy Kim称\"危机状态\"，Cramer称\"担心坏事会很快发生\"。",
+          "important": false
+        },
+        {
+          "actor": "NBC",
+          "actor_type": "新闻",
+          "text": "美国网络司令部遭外国对手入侵",
+          "details": "NBC：美国网络司令部遭外国对手入侵。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Jefferies",
+        "Barclays",
+        "NBC"
+      ],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "china-cewc-dec10",
+      "topic": "中国 中央经济工作会议",
+      "topic_tag": "policy",
+      "title": "中央经济工作会议：扩内需就业优先 首次评估AI对就业影响",
+      "summary": "中央经济工作会议把扩大内需和就业优先并列，首次要求评估应对AI对就业的影响。多位分析认为财政力度基本稳定，稳投资抓手为109项重大工程和\"六张网\"，决策层对经济总体满意、结构调整决心坚定。",
+      "bullets": [
+        {
+          "actor": "中央经济工作会议",
+          "actor_type": "Foreign-Gov",
+          "text": "扩内需和就业优先并列 首次提评估AI对就业影响",
+          "details": "中央经济工作会议：扩大内需和就业优先并列，首次要求评估应对AI对就业的影响。",
+          "important": true
+        },
+        {
+          "actor": "不跪的世界",
+          "actor_type": "KOL",
+          "text": "新提\"人口\"\"统筹近中远期\" 公用事业价格改革",
+          "details": "解读中央经济工作会议提及与未提及的：1. 新提\"人口\"和\"统筹近中远期\"，经济发展不能让家庭部门承担过多压力；2) 新提\"渐进稳妥推动公用事业价格改革\"，对应广义财政偏紧；3) 提高居民收入和劳动报酬两个占比，是扩内需上策；4) 就业放在优先位置；5) 房地产转向城市更新；6) 延续增加城乡居民养老金；7) 强化优胜劣汰，扶持僵尸企业反而挫伤整体就业。",
+          "important": false
+        },
+        {
+          "actor": "CF40",
+          "actor_type": "Analyst",
+          "text": "财政赤字从\"必要\"改\"适当\" 109项重大工程为稳投资抓手",
+          "details": "CF40对中央经济工作会议通稿的五点观察：1. 决策层对经济总体满意，产业分化是转型结果，结构调整决心坚定；2) 对就业和稳定资本市场重视提高，但宏观政策力度基本稳定，财政赤字从\"必要\"改\"适当\"；3) 稳投资抓手是109项重大工程和\"六张网\"，年底一次性补助资金或来自财政存款；4) 化债目标按时完成，是否有增量支持待观察；5) 非常重视AI，首次提出监测评估AI就业影响、建立AI治理和风险防范体系。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "CF40"
+      ],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "israel-eisenkot-dec10",
+      "topic": "以色列政局",
+      "topic_tag": "geo",
+      "title": "艾森科特接替内塔尼亚胡任以色列总理",
+      "summary": "以色列议会以58-50通过Gadi Eisenkot政府，结束内塔尼亚胡任期。日本官房副长官表示将与新政府合作。市场解读为降低以伊主动开战概率。",
+      "bullets": [
+        {
+          "actor": "以色列议会",
+          "actor_type": "Foreign-Gov",
+          "text": "议会58-50通过 艾森科特接替内塔尼亚胡",
+          "details": "以色列议会58-50通过，Eisenkot接替内塔尼亚胡任总理；以色列议会以58票赞成、50票反对通过Gadi Eisenkot政府，结束内塔尼亚胡的任期；日本官房副长官表示将与新政府合作。",
+          "important": true
+        },
+        {
+          "actor": "混沌天成",
+          "actor_type": "Analyst",
+          "text": "艾森科特胜出降低以伊主动开战概率",
+          "details": "混沌天成：尾部风险在美伊以「不战不和」并非稳态：伊朗袭船已扩至阿曼湾，以色列大选艾森科特胜出降低主动开战概率，但强硬派若重新上台风险重燃。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "mideast-oil-outlook-dec10",
+      "topic": "原油市场展望",
+      "topic_tag": "oil",
+      "title": "混沌天成 2027 原油展望：市场适应海峡危机 等待高位做空",
+      "summary": "2027年市场对海峡危机的适应力继续提升、供需走向过剩，策略是等待高位做空原油。最乐观假设下全年过剩2.3M b/d。供应端海峡通行量仍比战前低3-4M b/d，但绕行管道能力扩至14.4M b/d；需求端高油价造成长期需求破坏或超1M b/d。",
+      "bullets": [
+        {
+          "actor": "混沌天成",
+          "actor_type": "Analyst",
+          "text": "2027 WTI中枢从$80-90降至$70-80 全年过剩2.3M b/d",
+          "details": "2027年市场对海峡危机的适应力继续提升、供需走向过剩，策略是等待高位做空原油：最乐观假设下全年过剩2.3M b/d，全球产量恢复至战前约108M b/d、需求约106M b/d，油价中枢由WTI $80-$90/bbl逐步下移至$70-$80/bbl。下跌空间受低库存限制：全球原油库存较五年均值低约200M bbl、较2025年低约300M bbl，美国SPR比战前低145M bbl，2027年各方或由抛储转向补库。",
+          "important": true
+        },
+        {
+          "actor": "混沌天成",
+          "actor_type": "Analyst",
+          "text": "供应：绕行管道2027总能力达14.4M b/d OPEC团结受创",
+          "details": "供应端：海峡原油通行量仍比战前低3M-4M b/d，现有绕行管道能力10.6M b/d（战前海峡通行21M b/d），在建7.6M b/d绕行管道使2027年总运输能力或达14.4M b/d，阿联酋1.8M b/d管道传2027年1月投产，2027年VLCC交付大增也缓解STS运力瓶颈。OPEC团结受创：阿联酋已退出、伊拉克谋求配额，配额维持到2027Q1，Q2会议或是矛盾爆发点；伊朗产量较战前-1.5M b/d，俄罗斯产能由年初10.6M b/d降至9.6M b/d、明年预计9.5M b/d。",
+          "important": false
+        },
+        {
+          "actor": "混沌天成",
+          "actor_type": "Analyst",
+          "text": "需求：中国汽油车销量跌约40% 欧洲电车首超油车",
+          "details": "需求端：高油价造成的长期需求破坏或超1M b/d，中国汽油车销量跌约40%、汽油表需累计yoy超-5%、新能源重卡占比25%，欧洲电车销量首次超过油车；中国和东亚需求从yoy-10%以上恢复至约-5%，美国仍正增长，若美国货币财政双紧缩持续，非美经济可能衰退。",
+          "important": false
+        },
+        {
+          "actor": "Commodity Context / Kpler",
+          "actor_type": "新闻",
+          "text": "中东石油出口仍较战前低约5M b/d 霍尔木兹缺口最大",
+          "details": "Commodity Context / Kpler 12/10数据：全中东石油流量30日均值较战前（Jan-Feb 2026）仍低约5-6M b/d；霍尔木兹海峡单独低约9M b/d；红海绕行+2M b/d、富查伊拉+1M b/d补偿有限。战前全中东约25M b/d，当前约19M b/d。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "XOM",
+        "CVX",
+        "USO"
+      ],
+      "image_indexes": [
+        0
+      ],
+      "importance": 3,
+      "sources": [
+        "混沌天成",
+        "Commodity Context",
+        "Kpler"
+      ],
+      "date": "2026-12-11",
+      "image_urls": [
+        "/uploads/2026-12-11/976adf5eeeb9.jpg"
+      ]
+    },
+    {
+      "id": "ai-infra-cracks-dec10",
+      "topic": "AI 基建裂缝",
+      "topic_tag": "ai",
+      "title": "AI数据中心多点停工：Nscale、Stack亚太、ERCOT德州18项目",
+      "summary": "AI基建端出现多起负面信号：Nscale暂停为Anthropic建设的$45bn西弗吉尼亚数据中心；Blue Owl与BlackRock/IFM对Stack亚太估值谈不拢暂停出售，东南亚出现停工潮；ERCOT审计推迟德州18个数据中心项目。KOL讽刺英伟达银行\"像带GPU的安然\"。",
+      "bullets": [
+        {
+          "actor": "Nscale",
+          "actor_type": "Corporate",
+          "text": "暂停为Anthropic建$45bn西弗吉尼亚数据中心",
+          "details": "Nscale暂停为Anthropic建设的$45bn西弗吉尼亚数据中心，董事会讨论紧急融资甚至出售园区。",
+          "important": true
+        },
+        {
+          "actor": "Blue Owl",
+          "actor_type": "Corporate",
+          "text": "估值谈不拢暂停出售Stack亚太($20-25bn) 东南亚停工潮",
+          "details": "Blue Owl因与BlackRock、IFM等买方在估值上谈不拢，暂停出售Stack亚太数据中心（估值$20-25 billion）；东南亚数据中心出现\"停工潮\"。",
+          "important": false
+        },
+        {
+          "actor": "ERCOT",
+          "actor_type": "Corporate",
+          "text": "审计推迟德州18个数据中心项目",
+          "details": "ERCOT因州长要求的审计推迟18个德州数据中心项目；ERCOT在大规模并网前对200多个数据中心项目审计，推迟其中18个（超90%获批）。",
+          "important": false
+        },
+        {
+          "actor": "Alexander Stahel / BurggrabenH",
+          "actor_type": "KOL",
+          "text": "2028-30年数据中心支出每年超$1.7T 讽英伟达银行\"像安然\"",
+          "details": "Alexander Stahel转引Lisa Abramowicz：Eastdil Secured Savills预计2028、2029、2030年数据中心支出都超$1.7 trillion；美国州际公路系统37y通胀调整后成本$657 billion。BurggrabenH讽刺：OpenAI收入停滞、Musk警告连Meta都难借钱、新云/Oracle/软银CDS飙升、\"英伟达银行\"像带GPU的安然，\"能出什么错呢\"。",
+          "important": false
+        },
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "CSP中仅字节跑出商业闭环 行业找第三个爆款场景",
+          "details": "转发专家观点：CSP中目前只有字节跑出商业闭环（推理token主要在Seedance视频生成），豆包以免费为主，腾讯WorkBuddy距闭环仍有差距；行业在找AI coding和AI for science之后的第三个爆款场景。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ORCL",
+        "ANET",
+        "VRT",
+        "SMCI"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "ai-labor-impact-dec10",
+      "topic": "AI 对就业冲击",
+      "topic_tag": "ai",
+      "title": "Barclays & Furman：AI最暴露办公室初级岗-9.8% 但冲击仍窄",
+      "summary": "Barclays研究显示自Nov-22以来办公室初级岗减少110万人（-9.8%），AI最暴露组资深岗+3%、初级-11%，科技招聘下降集中在初级程序员。Jason Furman认为AI对劳动力市场的冲击\"出奇地窄\"。",
+      "bullets": [
+        {
+          "actor": "Barclays Research",
+          "actor_type": "Analyst",
+          "text": "办公室初级岗-110万(-9.8%) AI最暴露组资深+3%初级-11%",
+          "details": "Barclays：51%大型美企岗位为办公室岗位；Nov-22至Mar-26办公室初级岗减少1.1mn（-9.8%）、办公室资深+0.8%、其他初级-6.6%、其他资深+2.5%；按AI暴露分，Q1-Q5初级-2%/-9%/-8%/-9%/-11%、资深0%/+4%/+3%/+3%。初级在每个桶内降8-11%。CRE影响：办公慢性拖累，新租约已小约15%；多户型：35岁以下家庭65%租房，初级岗减少意味新租客减少。源自16k最大美国雇主数据。",
+          "important": true
+        },
+        {
+          "actor": "Lindsey Raymond",
+          "actor_type": "Analyst",
+          "text": "GitHub Copilot因果研究：可解释22-24科技招聘下降19-51%",
+          "details": "Lindsey Raymond新工作论文，用GitHub Copilot的因果证据（5,414家公司，覆盖美国38%的程序员）：科技招聘下降、离职持平；下降集中在初级程序员；对资深工程师门槛更高；可解释2022–24招聘下降的19–51%。",
+          "important": false
+        },
+        {
+          "actor": "Jason Furman",
+          "actor_type": "KOL",
+          "text": "AI对劳动力市场冲击目前出奇地窄",
+          "details": "Jason Furman：AI对劳动力市场的冲击目前出奇地窄：1）在总就业流量里看得到；2) 在净就业里看不到；3) 再配置比正常低得多（作者最意外的一点）。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        4
+      ],
+      "importance": 2,
+      "sources": [
+        "Barclays Research"
+      ],
+      "date": "2026-12-11",
+      "image_urls": [
+        "/uploads/2026-12-11/1ab1ca005d29.png"
+      ]
+    },
+    {
+      "id": "sellside-rates-housing-bills-dec10",
+      "topic": "卖方：利率/地产/票据供给",
+      "topic_tag": "rates",
+      "title": "DB房市锁定效应 & BofA票据供给与债务上限提前",
+      "summary": "DB：11月成屋销售年化3.49M套创2010年7月以来新低，但FHFA房价指数Q3创新高，核心是锁定效应。BofA：债务上限约束提前至2027年1月底至2月，X-date由11月提前至10月底。",
+      "bullets": [
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "美房成交与价格罕见背离 锁定效应制约",
+          "details": "DB US Housing：11月成屋销售mom-6.2%至年化3.49M套，为2010年7月以来最低，但FHFA房价指数Q3创新高、约为2006-07年泡沫峰值的2倍；NAR中位价11月yoy-0.1%，显示房价可能开始遇阻。核心是锁定效应：近一半存量按揭利率低于4%，新买家30Y利率超过7%，最近的可比期是1980年代初，当时高通胀使实际房价下跌约10%-15%，而当前通胀约3%，名义价格横盘的话实际调整要更久。Fed加息25bps至4.00%-4.25%、点阵图示2027年再加两次，但30Y固定利率按揭削弱了对家庭现金流的传导，Fed可能需要加得更多，痛苦不成比例落在其他领域。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "债务上限约束提前至27年1月底 X-date由11月提前到10月底",
+          "details": "BofA US Rates Bill Supply：债务上限约束提前到2027年1月底或2月（此前预期2027年晚些时候），X-date从2027年11月提前到10月底：当前票据拍卖规模隐含12月净偿还约$68B，按财政部融资需求和TGA预测应达约$145B，但近期票据削减偏慢，净偿还偏小、存量债务高于预期。8月财政部流动性缓冲更窄，提前指引X-date的风险上升，但基准仍是8月解决债务上限。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT",
+        "XHB",
+        "ITB"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "DB",
+        "BofA"
+      ],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-equity-dec10",
+      "topic": "卖方：美股/风格",
+      "topic_tag": "earnings",
+      "title": "JPM：散户购买力-75% 动量崩溃38.4%；BofA看好中盘",
+      "summary": "JPM：散户日买入从年初$2.3B降至11月$500M（-75%），下半年动量累计回撤38.4%为ChatGPT以来最大。BofA：RTY前瞻PE 14.0x为2023年11月以来最低，2027年偏好中盘、质量+价值+AI效率受益者。",
+      "bullets": [
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "散户购买力-75% 下半年动量累计-38.4% 为ChatGPT以来最大",
+          "details": "JPM Retail & Momentum：散户资金从年初约$2.3B/d降至11月$500M/d（-75%，两年低点），NDX单日跌超4%时散户平均净卖出-3.3z（2025年为+2.1z）；唯一例外是NVDA，自2024年1月以来90次下跌中散户69次净买入。下半年两轮动量崩溃（7月亚洲科技去杠杆、10月再度加剧）累计回撤38.4%，为ChatGPT发布以来最大；10月动量单月跑输5.8z、约40y最差，动量拥挤度从6月100%分位降至11/25 54%分位，为GFC复苏以来最大降幅。半导体拥挤度从99.7%分位降至62.7%、软件从8.3%升至63.8%，高波动从99.4%降至27.1%，分化转向收敛；1999年以来16次动量崩溃后6mo平均收复约一半损失。12mo动量组合仍约34%科技敞口、集中于半导体和硬件，3mo动量已转向制药和能源；若AI上游未来几个月横盘，将被轮出长期动量组合，2027Q2可能触发有意义的量化再平衡卖压。风格：超配动量和优质成长，低配低波动和小盘，价值和质量中性。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "RTY前瞻PE 14.0x为23年11月以来最低 2027偏好中盘",
+          "details": "BofA SMID Valuation：11月抛售后小盘是最便宜的规模段：RTY前瞻PE从14.5x降至14.0x，低于均值15.2x约8%、为2023年11月以来最低；Russell Midcap 15.5x与均值持平，Russell 1000 18.4x仍高于均值16%，Top 200 19.3x高20%。估值隐含未来10y RTY和中盘年化回报约+10%，Russell 1000约+6%。长期超配中小盘，但2027年更看好中盘：盈利修正更好、利润率扩张和AI采用更早，加息周期末和Fed按兵不动时回报更好，晚周期中盘跑赢小盘的概率超90%。2027年偏好质量和价值两个仍便宜的主题，另看好用AI提效的\"效率受益者\"，筛选名单中位PE仅14x。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "IWM",
+        "MDY",
+        "NVDA",
+        "QQQ"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "JPM",
+        "BofA"
+      ],
+      "date": "2026-12-11",
+      "image_urls": []
+    },
+    {
+      "id": "buyside-kol-macro-dec10",
+      "topic": "买方/KOL 宏观观点",
+      "topic_tag": "rates",
+      "title": "Gundlach警信用、Timmer看长端熊市、Harker论供给冲击",
+      "summary": "Gundlach称这是记忆中最鹰的FOMC之一，加至4.00-4.25%、点阵图27年再加两次，CCC银行贷款利差约1500bps、预计27年违约率升至5-6%。Jurrien Timmer认为长端处于结构性熊市、higher for longer。Harker强调AI capex、财政赤字、通胀溢价推高长端。",
+      "bullets": [
+        {
+          "actor": "Gundlach",
+          "actor_type": "Analyst",
+          "text": "记忆中最鹰FOMC之一 CCC利差1500bps 27年违约率升至5-6%",
+          "details": "Gundlach：这是他记忆中最鹰的FOMC之一，加到4.00%-4.25%、点阵图2027年再加两次、还上调通胀预测。最关心信用：CCC级银行贷款和高收益\"remarkable widening\"，CCC银行贷款利差约1,500基点，大量在未来两年到期；\"lack of refinance ability会significant increase，也就是违约\"，2027年违约率从极低升至约5%甚至6%。",
+          "important": true
+        },
+        {
+          "actor": "Harker",
+          "actor_type": "Analyst",
+          "text": "AI capex、财政赤字、通胀溢价推高长端 AI现在是纯通胀",
+          "details": "Harker（前费城联储主席）：我们已超过五年没低于趋势，问题是不断受供给冲击（关税、海峡），货币政策对此无能为力；推高长端的三件事：AI capex挤出、财政赤字、通胀溢价，再加25bps对实体经济影响不大，长端更重要且已重定价，但能表明Fed对2%是认真的；AI现在是纯通胀，推高电气设备和大宗投入价格。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "Fed落后曲线 长端处于结构性熊市higher for longer",
+          "details": "Jurrien Timmer：Fed落后于曲线，本周会加息，2027年Q1还会再加，按Taylor规则，去年那几次\"保险式\"降息不该做，现在需要收回。论点：长端利率处于结构性熊市，higher for longer，长端收益率今年突破，把10Y压到5%以下就像把沙滩球按在水下，财政主导会持续，伴随通胀和资本需求，意味着期限溢价更高。",
+          "important": false
+        },
+        {
+          "actor": "Warren Pies / Diane Swonk / EconstratPB",
+          "actor_type": "Analyst",
+          "text": "通胀顽固：supercore 4mo年化近5% 50%+涨价项>3%",
+          "details": "Warren Pies：11月CPI相对市场预期\"不是好数字\"，supercore过去4mo年化接近5%，上半年住房去通胀的顺风已经完全消失。Diane Swonk：油价回落不足以压住同比通胀，也掩盖了通胀扩散，超过50%的涨价项同比涨幅在3%以上，远高于回到物价稳定所需水平，食品价格明显上涨，抵消了加油站的缓解，企业转嫁涨价比过去更少犹豫。@EconstratPB：OER已从顺风变成逆风，这是数字上行的原因，3y前OER有用，是因为房市在消化疫情前后的结婚潮和婴儿潮，叠加低按揭利率，现在OER是逆风，不会自己消失。",
+          "important": false
+        },
+        {
+          "actor": "Claudia Sahm / Joseph Wang / Jens Nordvig",
+          "actor_type": "Analyst",
+          "text": "Fed每次25bp边做边看 2018模板不适用",
+          "details": "Claudia Sahm：Fed每次只动25bp是因为\"不想做过头\"，知道会带来痛苦，所以只做必要的，边做边看经济。Joseph Wang：曲线倒挂时才更接近Fed put，但还远；市场把Fed看成会加到出事为止，股价上涨或经济数据转强只会定价更多加息，现在买股票等于对抗Fed。Jens Nordvig：2018年模板不适用，Fed这次更难放松，原因：2018年Fed在目标上（核心PCE 2%），现在粘在3%以上高于目标时很难放松。",
+          "important": false
+        },
+        {
+          "actor": "Brandon Carl / Bob Elliott",
+          "actor_type": "KOL",
+          "text": "长端仍看多：AI工资通缩+数据中心发债减少；信用紧缩会自我强化",
+          "details": "Brandon Carl：做多长端入场早了，但长端仍有利好：1.不受加密技术影响；2) 长凸性；3) 正carry；4) 数据中心发债减少；5) AI带来的工资通缩；6) 中期受益于Fed加息（压低远期增长和通胀）；7) H1报告显示固收相对股票严重低配。最大的反方是政府支出继续失控。此前帖：债券已接近恐慌，AI会从实物通胀转向劳动力通缩。Bob Elliott：信用紧缩一旦启动会自我强化，信用成本上升会削弱产生现金流的能力，而还现有债务正靠这些现金流。",
+          "important": false
+        },
+        {
+          "actor": "Spectra Markets",
+          "actor_type": "Analyst",
+          "text": "Fed核心PCE预测：26年3.3% 27年2.7% 29年才回2%",
+          "details": "Fed core PCE projections图表：FOMC最新SEP中位数预测2026年3.3%（实际）、2027年2.7%、2028年2.3%、2029年才回到2%目标。历史显示Fed对核心PCE的预测在2021-23年严重低估。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "TLT",
+        "HYG",
+        "JNK"
+      ],
+      "image_indexes": [
+        2,
+        3
+      ],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-11",
+      "image_urls": [
+        "/uploads/2026-12-11/e8b895a564cf.jpg",
+        "/uploads/2026-12-11/d6869feb10e3.png"
+      ]
+    },
+    {
+      "id": "kol-equity-tactical-dec10",
+      "topic": "KOL 美股/技术面",
+      "topic_tag": "earnings",
+      "title": "Minervini 现金为王、Linda Raschke 警抛售高潮、TIME封面魔咒",
+      "summary": "多位KOL对美股偏谨慎：Minervini称不和Fed作对、现金为王；Linda Raschke指出收盘放量抛售高潮；Bob Elliott认为广度扩张能否延续待观察；TIME Person of the Year AI封面后1y平均回报-23.9%、负回报率89%。",
+      "bullets": [
+        {
+          "actor": "Mark Minervini",
+          "actor_type": "KOL",
+          "text": "不和Fed作对现金为王 不要抄底比特币或前领涨股",
+          "details": "Mark Minervini：不和Fed、不和盘面作对，两者都不利时现金为王。核心通胀顽固、就业稳健，Fed最新预测指向2027年继续加息；需要更多看空情绪和波动才会形成可靠底部。网络安全今天回调，但仍是领涨板块（AI加速安全领域的范式转移）。不要因为跌幅大就抄底比特币或前领涨股（2000年科技股、1970年代柯达和施乐：施乐用约24y才回到1973年高点），崩跌往往发生在动能见顶、市场看似超卖之后。",
+          "important": true
+        },
+        {
+          "actor": "Spectra Markets",
+          "actor_type": "Analyst",
+          "text": "TIME封面AI CEO 1y回报-23.9% 负回报率89%",
+          "details": "TIME Corporate Person of the Year：Post-Cover 6m平均-9.4%、1y平均-23.9%、1y负回报率89%。2025年AI Cover（NVDA为主的5公司市值加权）6m +7.4%、1y -9.4%/-23.9%。历史案例：1929 RCA -59.1%、1999 Amazon -85.8%、2021 Tesla -36.2%/-65%。理想做空窗口2-4月（Avg peak +2.1% Mar）、Q4清算/税损抛售加剧。",
+          "important": false
+        },
+        {
+          "actor": "Linda Raschke",
+          "actor_type": "KOL",
+          "text": "广度糟 收盘出现放量抛售高潮",
+          "details": "Linda Raschke：广度全天糟糕、价格缓慢下渗，收盘出现放幅放量的抛售高潮，明天还有；缓慢下渗是最强的趋势形态，通常以抛售高潮（区间扩张）结束。",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "广度扩张正阻止更大回撤 能否持续待观察",
+          "details": "Bob Elliott：本月是广度扩张在阻止更大的回撤；大型杠杆玩家的去总敞口基本结束后，广度扩张还能否持续。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "MU早盘挤压后反转 关键位遇阻",
+          "details": "THE SHORT BEAR：$MU早盘一度挤压收复关键位，随后全线反转走低；关键位遇阻、FOMC偏鹰、全市场广度极差，暂时不适合做多。",
+          "important": false
+        },
+        {
+          "actor": "Charlie Bilello",
+          "actor_type": "KOL",
+          "text": "2026YTD S&P500大跌日30天 含4次-2%、2次-3%",
+          "details": "S&P 500 Large Down Days (1928-2026)：2026YTD -1%日24次、-2%日4次、-3%日2次，共30次，高于2025年29次和2024年19次。历史峰值为1932年95次、1931年97次、2002年72次、2008年75次、2022年63次。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "MU",
+        "BTC"
+      ],
+      "image_indexes": [
+        1,
+        5
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-11",
+      "image_urls": [
+        "/uploads/2026-12-11/44ad2d16a079.png",
+        "/uploads/2026-12-11/eb871f26832b.png"
+      ]
+    },
+    {
+      "id": "gold-outlook-dec10",
+      "topic": "黄金",
+      "topic_tag": "macro-other",
+      "title": "Trade_the_Matrix 由看空转看多黄金 短期目标$4k",
+      "summary": "KOL Trade_the_Matrix全年看空黄金后转为更看多：2Y/10Y即将倒挂预示衰退，过去三次倒挂且衰退时黄金表现不错，短期目标$4k，仅在上升趋势中做日内交易。",
+      "bullets": [
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "全年看空后转更看多 短期目标$4k",
+          "details": "Trade_the_Matrix：全年看空黄金后转为更看多：两周前已有看多迹象；2Y/10Y即将倒挂预示衰退，过去三次倒挂且衰退时黄金表现不错；不确定明年美元继续走强是否会阻碍上涨；短期目标4k，只在上升趋势中做日内交易。",
+          "important": true
+        },
+        {
+          "actor": "Saxo/Bloomberg",
+          "actor_type": "Analyst",
+          "text": "黄金ETF持仓创新高 但现货回落至3500/3700附近",
+          "details": "图表显示：Spot Gold从2026/9高点约5000下跌至12月约3500-3700/oz；BBDXY（反转）显示美元指数显著走强（约1260+）；Gold ETF Holdings上升至近100mio oz新高，COMEX投机净多仓位降至约15mio oz两年低位；US 10y Real Yield约3%、与Fed Funds Projections（March 2027 SOFR 4.5%+、June 2027 4.75%）同步上行。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GLD",
+        "GDX"
+      ],
+      "image_indexes": [
+        2
+      ],
+      "importance": 1,
+      "sources": [
+        "Bloomberg",
+        "Saxo"
+      ],
+      "date": "2026-12-11",
+      "image_urls": [
+        "/uploads/2026-12-11/e8b895a564cf.jpg"
+      ]
+    }
+  ]
+}
