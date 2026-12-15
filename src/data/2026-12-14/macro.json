@@ -1,0 +1,716 @@
+{
+  "topics": [
+    {
+      "id": "fed-speak-hawkish-dec11",
+      "topic": "Fed官员发言",
+      "topic_tag": "fed",
+      "title": "Fed鹰派三连发：Waller/Barkin/Cook齐发声",
+      "summary": "Waller称支持25bp加息、点阵图\"appropriately hawkish\"；Barkin警告企业成本压力广泛且更愿意转嫁；Cook最担心通胀预期脱锚。整体口径延续H4L紧缩立场。",
+      "bullets": [
+        {
+          "actor": "Waller",
+          "actor_type": "Central-Bank",
+          "text": "支持25bp加息、点阵图给出鹰派信号",
+          "details": "Waller支持25bp hike、没有反对，点阵图给出了\"appropriately hawkish\"的信号；称收到Trump关于rate cut的邮件\"read it, and deleted it\"；AI通过股票或公司债出现修正\"that is fine\"，损失是\"part of capitalism\"；最担心受监管银行对AI热潮及其融资的敞口",
+          "important": true
+        },
+        {
+          "actor": "Barkin",
+          "actor_type": "Central-Bank",
+          "text": "一季度或现通胀反复，企业成本压力广泛且愿转嫁",
+          "details": "Barkin称一季度可能出现通胀反复，企业成本压力\"broad-based\"且更愿意转嫁，与2024年底企业\"转嫁无力\"不同；成本压力广泛：油价、运输、建材、芯片、钢铝、医保",
+          "important": false
+        },
+        {
+          "actor": "Cook",
+          "actor_type": "Central-Bank",
+          "text": "最担心通胀预期脱锚",
+          "details": "Cook称最担心通胀预期脱锚",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        1
+      ],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/3a4855c7d46b.png"
+      ]
+    },
+    {
+      "id": "trump-admin-iran-globalism-dec13",
+      "topic": "Trump政府立场",
+      "topic_tag": "policy",
+      "title": "Trump扬言对伊朗\"finish it all off\"，Vance宣告全球化时代终结",
+      "summary": "Trump威胁对伊朗战争可能转入进攻并否决限制对伊军事行动的国防法案；Lutnick推脱芯片出口管制称应找Bessent；Vance将在G20前宣布\"全球化时代终结\"。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "称对伊朗战争可能转入进攻，威胁否决限制拨款的NDAA",
+          "details": "Trump称美国在对伊朗的战争中\"may go offensive\"并\"finish it all off\"；若国防法案限制对伊朗军事行动拨款可能否决",
+          "important": true
+        },
+        {
+          "actor": "Vance",
+          "actor_type": "US-Executive",
+          "text": "将在G20前宣布\"全球化时代终结\"",
+          "details": "Vance将在G20前的商界聚会上宣布\"The era of globalism is over\"",
+          "important": false
+        },
+        {
+          "actor": "Lutnick",
+          "actor_type": "US-Executive",
+          "text": "向参院称芯片出口管制该找Bessent",
+          "details": "Lutnick向参院共和党人称芯片出口管制问题该找Bessent，\"Bessent is responsible for everything\"",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "us-congress-cr-ndaa-nvda-dec13",
+      "topic": "美国国会动态",
+      "topic_tag": "policy",
+      "title": "参院82-14通过CR避免停摆，NDAA陷伊朗僵局，众院查黄复职",
+      "summary": "参院通过CR避免周五午夜停摆，多数机构拨款到3/19；NDAA程序表决失败，民主党要求限制对伊朗动武；Waters和Crow要求SEC和FBI调查黄仁勋复职过程及可能的内幕交易。",
+      "bullets": [
+        {
+          "actor": "参院",
+          "actor_type": "US-Congress",
+          "text": "82-14通过CR避免周五午夜停摆",
+          "details": "参院82-14通过CR，避免周五午夜停摆；多数机构拨款到3/19",
+          "important": true
+        },
+        {
+          "actor": "Jeffries/众院民主党",
+          "actor_type": "US-Congress",
+          "text": "NDAA程序表决失败，要挂钩限制对伊动武",
+          "details": "NDAA程序表决失败，Jeffries称除非限制对伊朗动武，民主党将卡住NDAA",
+          "important": false
+        },
+        {
+          "actor": "Maxine Waters / Crow",
+          "actor_type": "US-Congress",
+          "text": "要求SEC和FBI调查黄仁勋复职与可能内幕交易",
+          "details": "众院金融服务委首席民主党人、下届主席Maxine Waters（民）致函SEC主席Atkins，要求调查黄复职过程和可能的内幕交易；众院情报委员会议员Crow要求FBI调查Nvidia",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "china-cewc-financial-work-dec13",
+      "topic": "中国经济政策",
+      "topic_tag": "policy",
+      "title": "中央经济工作会议点名内卷，金融工作会议强调稳市机制",
+      "summary": "习近平在中央经济工作会议侧记中点名低价无序竞争和平台过高抽成；全国金融系统工作会议要求健全资本市场稳市机制，严防爆雷。",
+      "bullets": [
+        {
+          "actor": "习近平",
+          "actor_type": "Foreign-Gov",
+          "text": "中央经济工作会议点名低价无序竞争和平台过高抽成",
+          "details": "中央经济工作会议侧记，习近平点名低价无序竞争和平台过高抽成",
+          "important": true
+        },
+        {
+          "actor": "何立峰",
+          "actor_type": "Foreign-Gov",
+          "text": "金融工作会议要求健全资本市场稳市机制，严防爆雷",
+          "details": "全国金融系统工作会议要求健全资本市场稳市机制，何立峰讲话称继续有力有序有效防范化解金融风险，严防增量、妥处存量、严防\"爆雷\"。健全用好资本市场稳市机制，促进资本市场平稳运行",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "mideast-hormuz-iran-dec13",
+      "topic": "中东/霍尔木兹",
+      "topic_tag": "geo",
+      "title": "霍尔木兹油轮袭击持续，沙特核协议卡在以色列承认问题",
+      "summary": "以色列前国安顾问Eisenkot称处于\"fateful crossroads\"；伊朗击中4艘油轮、锚地清空、船只掉头；美方要求沙特加入亚伯拉罕协议才签民用核协议；胡塞宣布打击沙特多处设施。",
+      "bullets": [
+        {
+          "actor": "FT/新闻",
+          "actor_type": "新闻",
+          "text": "伊朗上周末击中4艘油轮，锚地正在清空",
+          "details": "FT：老旧船把油运出海峡，在阿联酋Fujairah外海转给等候的油轮；伊朗上周末击中4艘，锚地正在\"emptying\"，数艘驶往海湾的船(含两艘日本船)已掉头",
+          "important": true
+        },
+        {
+          "actor": "Eisenkot",
+          "actor_type": "Foreign-Gov",
+          "text": "以色列处于\"fateful crossroads\"，伊朗仍是严重威胁",
+          "details": "Eisenkot在议会说以色列处于\"fateful crossroads\"，多个战场仍在交火、战争目标未实现，哈马斯仍控制加沙并在武装，伊朗仍是\"very grave threat\"",
+          "important": false
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "美方要求沙特加入亚伯拉罕协议才签民用核协议",
+          "details": "WSJ：美方称沙特不加入亚伯拉罕协议就不签民用核技术协议；沙特王储预计不出席G20",
+          "important": false
+        },
+        {
+          "actor": "胡塞",
+          "actor_type": "Foreign-Gov",
+          "text": "宣布打击东西管道9号泵站、利雅得金融区、吉达港等",
+          "details": "胡塞发言人宣布：东西管道9号泵站、利雅得King Abdullah金融区、吉达港、为利雅得供气的Gasco气厂",
+          "important": false
+        },
+        {
+          "actor": "兔主席/马兰迪",
+          "actor_type": "KOL",
+          "text": "德黑兰大学教授称伊朗不急，等待对方政治转折",
+          "details": "德黑兰大学教授马兰迪(经兔主席编译)：伊朗不急，油轮袭击造成持久航运危机，拖得越久美国受损越大；等待内塔尼亚胡下台和美国新国会1月就任，双方都在等对方国内政治转折，僵持还将持续",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "FT",
+        "WSJ"
+      ],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-ai-investigation-dec13",
+      "topic": "黄仁勋/NVDA调查",
+      "topic_tag": "ai",
+      "title": "黄仁勋复职与Blackwell走私调查风暴",
+      "summary": "WSJ/NBC爆料黄仁勋复职过程疑点，涉Vance介入；软银买下SkyVault后因Alice Huang关联卖回；Will DePue证实Blackwell集群已流入中国大陆六大前沿实验室；G20期间中美AI对话搁浅。",
+      "bullets": [
+        {
+          "actor": "Will DePue",
+          "actor_type": "KOL",
+          "text": "找到Blackwell集群在中国大陆的直接证据，六大前沿实验室均涉及",
+          "details": "Will DePue更新取证：找到Blackwell集群在中国大陆的直接证据，六大前沿实验室均涉及",
+          "important": true
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "国会调查转向政府，白宫转为支持NDAA对华芯片限制",
+          "details": "WSJ：国会调查转向政府，众院外委会与Kessler商谈作证，白宫此前反对NDAA中限制对华芯片交易的条款，现已转为支持，黄未接到美国官员关于其可能成为外国情报行动目标的简报",
+          "important": false
+        },
+        {
+          "actor": "NBC",
+          "actor_type": "新闻",
+          "text": "黄对情报委称Vance参与复职，与10-Q说法不一",
+          "details": "NBC：黄对情报委称Vance参与复职，与10-Q说法不一，黄在情报委闭门听证中称Vance告诉他政府支持他回任，并称Vance表示会向董事会保证不存在国安风险，10-Q只写\"白宫高级幕僚\"经外部律师向董事会作保证，未提特朗普或Vance",
+          "important": false
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "软银因Alice Huang关联，买下SkyVault后又卖回",
+          "details": "WSJ：软银因担心与Alice Huang有关联，买下SkyVault后又卖回，SkyVault联合创始人兼CTO Dustin Cho此前任上海龙睿CTO，龙睿由Alice Huang夫妇创办",
+          "important": false
+        },
+        {
+          "actor": "FT",
+          "actor_type": "新闻",
+          "text": "G20期间中美AI对话搁浅",
+          "details": "FT：G20期间的中美AI对话搁浅，黄案与远程访问新规是障碍",
+          "important": false
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "陈吉宁被查涉上海AI政策分歧，MiniMax等被传唤",
+          "details": "WSJ：陈吉宁被查与上海AI政策分歧有关，调查人员已传唤上海多家AI企业高管，报道点名MiniMax、沐曦、壁仞和阶跃星辰",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "SFTBY"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "WSJ",
+        "NBC",
+        "FT"
+      ],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "openai-ndx-rebalance-dec13",
+      "topic": "AI/指数动态",
+      "topic_tag": "ai",
+      "title": "OpenAI企业收入低于内部目标42%，NDX年调入ANT/GM等",
+      "summary": "WSJ爆OpenAI四季度企业产品收入比内部目标低42%，周五发布GPT-6.3 Astra试图加速；NDX年度调整纳入ANT、GM、HLT、KMB、MDLN，移出ALNY、CRWV、DXCM、MCHP、ODFL。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "OpenAI四季度企业收入比内部目标低42%",
+          "details": "WSJ：OpenAI四季度企业产品收入比内部目标低42%；周五发布GPT-6.3 Astra力图重新加速",
+          "important": true
+        },
+        {
+          "actor": "Nasdaq",
+          "actor_type": "Corporate",
+          "text": "NDX年度调整纳入ANT/GM/HLT/KMB/MDLN",
+          "details": "NDX年度调整纳入ANT、GM、HLT、KMB、MDLN；移出ALNY、CRWV、DXCM、MCHP、ODFL",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GM",
+        "HLT",
+        "KMB",
+        "ALNY",
+        "CRWV",
+        "DXCM",
+        "MCHP",
+        "ODFL"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "feds-note-gasoline-cpce-dec13",
+      "topic": "FEDS Note油价通胀",
+      "topic_tag": "oil",
+      "title": "FEDS Note：成品油已给CPCE贡献0.4%通胀",
+      "summary": "联储工作论文显示今年成品油涨价已给CPCE通胀加约0.4%；若维持9月水平，到2027年底CPCE再高约0.85%。",
+      "bullets": [
+        {
+          "actor": "FEDS Note",
+          "actor_type": "Central-Bank",
+          "text": "成品油涨价已给CPCE通胀加约0.4%",
+          "details": "FEDS Note：今年成品油涨价已给CPCE通胀加约0.4%；若成品油价维持9月水平，到2027年底CPCE价格再高约0.85%",
+          "important": true
+        },
+        {
+          "actor": "Warren Pies/3F Research",
+          "actor_type": "Analyst",
+          "text": "3F：2027年Brent多数时间在$70-80",
+          "details": "Warren Pies / 3F Research 2027展望：今天下跌前Brent实货市场已在走松；预计2027年Brent多数时间在$70-$80/bbl",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "kol-views-h4l-bear-dec13",
+      "topic": "KOL观点",
+      "topic_tag": "macro-other",
+      "title": "KOL：H4L新时代开启，美股进入庞氏寒冬",
+      "summary": "Joseph称鹰派FOMC开启H4L紧缩新时代，美股进入\"伴随猛烈反弹的缓慢阴跌\"熊市；多位KOL讨论Fed put位置、2027年hike定价与AI交易脆弱性。",
+      "bullets": [
+        {
+          "actor": "Joseph",
+          "actor_type": "KOL",
+          "text": "H4L紧缩新时代开启，美股步入\"庞氏寒冬\"",
+          "details": "Joseph：受鹰派FOMC会议影响，上周美股剧烈震荡，正式步入\"伴随猛烈反弹的缓慢阴跌\"熊市节奏。熊市从非直线崩盘，历史经验表明在下跌途中盲目抄底往往比做空泡沫更容易导致深套或破产。Fed已开启H4L的紧缩新时代，核心与\"超级核心\"通胀依然顽固，市场仍定价明年1月和3月继续加息；在Warsh主导下Fed必须确认通胀持续稳定回落否则绝不会转向降息。市场正迎来自2008年零利率终结后的\"庞氏寒冬\"，30年期TIPS实际收益率高达3%，无风险国债对高估值股市形成强力替代",
+          "important": true
+        },
+        {
+          "actor": "@EconstratPB",
+          "actor_type": "KOL",
+          "text": "市场定价软着陆而非崩盘，Fed put比多数人以为的更低",
+          "details": "@EconstratPB：市场在定价软着陆而非崩盘，Fed put比多数人以为的更低，经期限溢价调整的实际利率上升，可作增长代理，结合breakeven，市场定价的是软着陆而非崩盘，通胀已不再是供应链驱动，也不是暂时的，渗入了整个经济",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "发达国家央行都被定价2027加息，压力正反转",
+          "details": "Bob Elliott：发达国家央行都被定价在2027年hike，而hike的压力正急剧反转；黄金今年与风险资产异常相关，2027年可能是比多数人预期更好的分散工具",
+          "important": false
+        },
+        {
+          "actor": "BACH",
+          "actor_type": "KOL",
+          "text": "债市告诉Warsh他已经加完了",
+          "details": "BACH：债市在告诉Warsh他已经加完了；2027年的逆向观点是零hike(至少上半年)；周三以来10y已降13bp，尽管点阵图偏鹰",
+          "important": false
+        },
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "RMP是防回购事故的兜底，不是QE",
+          "details": "JH：RMP只是防止回购\"事故\"的最低限度兜底，不是QE",
+          "important": false
+        },
+        {
+          "actor": "Dan Niles",
+          "actor_type": "KOL",
+          "text": "2018重演？建议卖反弹、买深度超卖",
+          "details": "Dan Niles：2018重演？建议卖反弹、买深度超卖，Q1 AI预期重置后2027年余下时间应会不错",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "没有衰退就是\"牛市中的暂停\"，2027年横盘",
+          "details": "Jurrien Timmer：没有衰退就是\"牛市中的暂停\"，2027年情景是在修正与盘整中横盘，1994、2011、2014-2016、2022和2025都是基本面向好时的修正/盘整；投资时钟已过午夜：盈利增长见顶、流动性收紧，市场倾向原地踏步",
+          "important": false
+        },
+        {
+          "actor": "Mark Minervini",
+          "actor_type": "KOL",
+          "text": "市场\"armed and dangerous\"，需要更多看空情绪才有底",
+          "details": "Mark Minervini：市场\"armed and dangerous\"：客户总仓位约25%，多数突破失败、派发主导、抛售扩散；Fed预测2027年有further rate increases，需要更多看空情绪和波动才有可靠底部；网络安全仍是领涨板块",
+          "important": false
+        },
+        {
+          "actor": "Stockcoach",
+          "actor_type": "KOL",
+          "text": "年底反弹没来，准备税损卖盘",
+          "details": "Stockcoach：年底反弹没来，准备迎接部分持仓的税损卖盘",
+          "important": false
+        },
+        {
+          "actor": "Kuppy",
+          "actor_type": "KOL",
+          "text": "黑客事件指数增长或触发全球降杠杆",
+          "details": "Kuppy：黑客事件呈指数增长，商被黑可能触发全球降杠杆",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/f05027fed802.jpg"
+      ]
+    },
+    {
+      "id": "sell-side-us-equity-dec13",
+      "topic": "卖方美股观点",
+      "topic_tag": "earnings",
+      "title": "卖方周报：GS/BofA/MS/DB/JPM 2027展望",
+      "summary": "GS情绪指标从+0.7降至-0.4、2027 SPX目标8200；BofA维持金发女孩情景、消费换仓；MS预测2027 SPX base 8700；DB判断为波动率事件、目标9000；JPM 2027底SPX目标8200。",
+      "bullets": [
+        {
+          "actor": "GS US Weekly Kickstart",
+          "actor_type": "Analyst",
+          "text": "情绪指标从+0.7降至-0.4，距历史底部仍远",
+          "details": "美国股市情绪指标本周从+0.7大幅回落至-0.4，主要受融资余额下降和被动股票ETF资金流入放缓拖累。这向确立SPX回调底部的条件迈进了一步，但距离历史大跌底部的极度低迷水平仍有差距。另两个见底条件是：对AI盈利重拾信心或宏观环境改善。与2018年Q4增长恐慌不同，当前对美国增长预期下调仅约50bp。必需消费品整体远期P/E 23x（30年93分位）主要受COST 46x、WMT 39x推高，中位数仅17x",
+          "important": true
+        },
+        {
+          "actor": "GS Macro Headlines",
+          "actor_type": "Analyst",
+          "text": "点阵图比GS预期鹰，但GS仍只预期3月加25bp",
+          "details": "点阵图比GS预期更鹰（8人预期2027年加息3次、9人2次），但GS仍只预期3月再加25bps。GS预测联邦基金利率2027年4.13%、2028年3.38%（市场定价4.30%/4.24%），UST 10Y最新4.93%，预测2027年4.60%、2028年4.30%。SPX EPS增速2026/2027/2028约30%/18%/11%，2027/2028 EPS预测$415/$460，低于共识$429/$499。Brent最新$90/bbl，预测1Q27 $96、2Q27 $90",
+          "important": false
+        },
+        {
+          "actor": "GS TOM",
+          "actor_type": "Analyst",
+          "text": "中期选举蓝色浪潮本质是温和派胜利",
+          "details": "美国，中期选举的\"蓝色浪潮\"本质上是温和派的胜利（参众两院新当选民主党人多来自摇摆或偏红地区）。2027年多个财政截止期限（3月拨款、夏秋债务上限及新财年）将赋予民主党谈判筹码。分裂政府不会带来财政紧缩，明年美国支出反而可能微增；2028年若民主党横扫将带来恢复奥巴马税率和强监管风险。全球焦点在财政可持续性：卢拉巴西连任担忧赤字；法国2027大选是最大财政风险点，勒庞领跑民调；西班牙中右翼联合执政高盛看好国债",
+          "important": false
+        },
+        {
+          "actor": "GS US Equities Weekly Rundown",
+          "actor_type": "Analyst",
+          "text": "PB：通信/公用事业/可选消费获买入，工业/科技/医疗遭卖出",
+          "details": "pb数据：美股小幅净卖出，宏观产品做空驱动。通信服务、公用事业（连续3周净买入，权重近5年高点）和非必需消费品获净买入最多；工业（过去9周有8周净卖出）、信息技术和医疗保健遭净卖出最多。ETF成交占比创YTD新高但盘口流动性疲弱。E-mini SPX展期成本从9月高点FF+101bps降至周三+46bps，周五反弹至+57bps。波动率恐慌指数升至8.4/10，VIX期货曲线倒挂至UX4",
+          "important": false
+        },
+        {
+          "actor": "JPM Cross-Asset",
+          "actor_type": "Analyst",
+          "text": "维持2027年1、3月各加25bp；SPX目标8200",
+          "details": "JPM：12月加息25bps至4.00-4.25%，点阵图意外偏鹰（9人预期2027再加50bps、8人75bps）；SEP 2027核心PCE上修至2.7%、增长2.5%。11月核心CPI mom 0.245%（JPM预测0.26%），核心PCE yoy约3.3%，JPM维持2027年1月、3月各加25bps。2Yx1Y与1Y OIS倒挂约20bps，但2Yx1Y仍高于估算中性3.43%约90bps，2018-19倒挂20-30bps时政策上限仅2.5%（现4.25%）。配置：2s/5s趋平和2s/5s/10s腹部蝶式，战略看多美元；SPX当前7047、2027底目标8200；Gold当前$3721、4Q27目标$4500；超配EM信用，EMBIGD/CEMBI回报预测10.2%/9%",
+          "important": false
+        },
+        {
+          "actor": "MS UST Forecast",
+          "actor_type": "Analyst",
+          "text": "MS预计2027年1/3/4月各加一次至4.75-5.00%",
+          "details": "MS经济学家预计2027年1月、3月、4月各加息一次至4.75%-5.00%，比点阵图多一次，但2027年UST预测较11月仅变动不超过10bps：2027年底2Y/10Y/30Y为4.80%/5.10%/5.35%（12/10收盘4.78%/4.93%/5.30%），因\"生产率上行\"情景1Q27概率37%（基线28%、AD上行21%、AI下行8%、滞胀6%）。2028预测上调10-40bps，2Y 4.40%、10Y 4.95%。牛市情景2027底10Y 3.90%，熊市5.85%，维持中性久期",
+          "important": false
+        },
+        {
+          "actor": "DB Equity Positioning",
+          "actor_type": "Analyst",
+          "text": "判断为波动率事件；2027 SPX目标9000、EPS $430不变",
+          "details": "DB：SPX两周缓解性反弹后重新触及抛售底部且抛售扩散至科技以外，判断为波动率事件，平均需6-8wk让波动率回落、股市见底，4-6mo收复跌幅。非衰退修正通常6-7wk跌至-10%，峰值至底部中位-13%对应SPX约6800；更大抛售中位接近-20%，衰退则-24%持续约1y。2027 SPX目标9000、EPS $430不变。股票总仓位-0.90 std（11分位），自由裁量-0.98（4分位）；波动率控制基金股票配置降至23分位；CTA整体加仓但美国大盘空头加深至4分位。股票基金流入$9.9B 11wk最低，美国$4.7B 2mo低点，科技$6.7B，金融连续4wk流出$2.1B；货基流入$19.3B放缓",
+          "important": false
+        },
+        {
+          "actor": "Citi PULSE",
+          "actor_type": "Analyst",
+          "text": "类比2018Q4 AAPL，SPX仍有约-10%回撤风险",
+          "details": "Citi：把当前NVDA类比2018年Q4的AAPL：基本面失望引发更广回调、Fed行动加剧下跌、Fed转向推动2019年反弹。据此SPX仍有约-10%回撤风险，可能迫使Warsh承认股市对经济影响；若重演2027底目标8300仍可达成，基于低于共识的2027/2028 EPS $415/$450（共识2027 $429）",
+          "important": false
+        },
+        {
+          "actor": "BofA Equity Strategy",
+          "actor_type": "Analyst",
+          "text": "2027基准仍是金发女孩；消费内部换仓最反共识",
+          "details": "BofA：2027基准仍是金发女孩而非硬着陆，通胀降温、AI capex放缓但仍支撑实际GDP、利率在较低水平企稳。最反共识的是消费内部换仓，必需消费由超配降为低配、可选消费由低配升为超配，理由是住房周转率处于数据史上最长的5%以下时期；房主平均年龄54岁，可负担性改善可能带动耐用品复苏。争议股抄底要等：2013年以来争议股一年后中位数仍跑输SPX超10ppt。2028被视为AI摇摆年，半导体营收预测已超过超大规模云厂商capex预测",
+          "important": false
+        },
+        {
+          "actor": "JPM UST Technicals",
+          "actor_type": "Analyst",
+          "text": "10Y逼近4.73-4.81%阻力，预计上行至更高收益率",
+          "details": "JPM UST Technicals：美债仍在4Q宽幅区间内，30Y逼近5.15-5.20%、10Y逼近4.73-4.81%阻力，预计维持到2027初并触发向更高收益率均值回归，10Y支撑5.15-5.185%，30Y支撑5.50%。2Y在4.855-4.96%支撑与4.35-4.43%阻力间盘整，1Q或上行至5.045-5.095%乃至5.275%。5s30s在72-81bps阻力下维持趋平倾向。10Y BEI在约208bps建50%扩宽仓，收盘低于200bps止损",
+          "important": false
+        },
+        {
+          "actor": "DB Metals",
+          "actor_type": "Analyst",
+          "text": "鹰派FOMC后Gold非利率驱动抛售，V型反弹空间",
+          "details": "DB Metals：对Fed过度紧缩担忧引发\"现金抢购\"，HY利差逼近高点、美元创解放日以来最高，但Gold未回到低点。Fed模型显示需求侧通胀占核心PCE不足40%。鹰派FOMC后Gold走弱而实际利率下降，说明抛售非利率驱动集中在杠杆头寸，YTD跌幅已超历史熊市初期，剩余杠杆有限。铜：中国阴极升水约LME的3%，上海3个月价差$850/t，CTA本场预计再加-4%最大仓位，跌破$11700/t触发卖出，买入安全边际$12300/t。12/8公布的FY2027 NDAA或保留AI OVERWATCH/BLADE/MATCH芯片限制，釜山休战承压",
+          "important": false
+        },
+        {
+          "actor": "老虎证券",
+          "actor_type": "Analyst",
+          "text": "AI交易脆弱性暴露，Neocloud最脆弱大模型最稳",
+          "details": "老虎证券：前一日美股大跌不是CPI或Fed造成：当天UST 10Y下行、加息预期降至1.7次，低于点阵图2次，美债有避险性质。对AI交易的紧张是全面的，Broadcom季报暴露的担保与杠杆安排被视为行业问题。Neocloud最脆弱、未上市比上市更脆弱：Nscale手握Nvidia $2B投资和Anthropic $45B算力合同仍因Nvidia不再背书而融资受阻，或成为本轮周期第一家破产公司。大模型公司反而最稳：Anthropic与SpaceX协议在2027年初锁定期后可提前90d解约",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "AVGO",
+        "COST",
+        "WMT"
+      ],
+      "image_indexes": [
+        0,
+        6,
+        7,
+        8
+      ],
+      "importance": 3,
+      "sources": [
+        "GS",
+        "BofA",
+        "JPM",
+        "MS",
+        "DB",
+        "Citi",
+        "Nomura"
+      ],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/d3d1f56325b9.jpg",
+        "/uploads/2026-12-14/a5c5b1d5d78a.png",
+        "/uploads/2026-12-14/2d52013f5987.jpg",
+        "/uploads/2026-12-14/005842ec8105.jpg"
+      ]
+    },
+    {
+      "id": "boj-ecb-preview-dec13",
+      "topic": "BoJ/ECB 12月前瞻",
+      "topic_tag": "fed",
+      "title": "BoJ 12/18或加25bp至1.50%、ECB 12/17或加25bp至2.75%",
+      "summary": "三家卖方一致预计BoJ 12月加25bp至1.50%、2027年3月再加至1.75%终端2%；JPM/DB/GS一致预计ECB 12月加25bp至2.75%，很可能是本轮最后一次。",
+      "bullets": [
+        {
+          "actor": "BofA/DB/HSBC",
+          "actor_type": "Analyst",
+          "text": "BoJ 12/18加25bp至1.50%，终端2%",
+          "details": "BoJ 12月（2026-12-18）：BofA预计加25bps至1.50%，基准7-2，风险偏鹰；DB预计加25bp至1.50%投票很可能一致；HSBC预计12/18加25bp至1.50%基准7-2通过，9-0加鹰派指引更强硬信号。政策路径：2027年3月、7月再加息，终端2%比市场更鹰；DB看2027年3月到1.75%后暂停有上行风险；HSBC看2027年3月再加至1.75%后长时间暂停。市场：BofA买入9m5y payer ladders、USD/JPY 162以上建空；DB看12月定价94%、3月少定价9.2bps、4-10月多定价23.8bps",
+          "important": true
+        },
+        {
+          "actor": "JPM/DB/GS",
+          "actor_type": "Analyst",
+          "text": "ECB 12/17加25bp至2.75%，很可能本轮最后一次",
+          "details": "ECB 12月（2026-12-17）：DB预计12/17加25bp至2.75%很可能是本轮最后一次；GS预计下周加25bp存款利率至2.75%市场已充分定价，所有公开表态官员支持或暗示12月加息多称\"谨慎\"。声明：DB看拉加德或称\"前进方向不那么清晰\"、加息\"审慎\"\"相称\"，强调\"及时\"纠正为鹰派信号；GS重申数据依赖逐次决策不给路径指引员工预测下调增长上调通胀。政策路径：JPM员工预测或下调增长上调通胀但2027增长仍近趋势，支持12月加息及进一步紧缩；DB风险是2027年再加到3.00%但门槛上升高于3%将过度；GS 12月为本轮最后一次加息3月仍可能再加2027年12月起降息",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        5
+      ],
+      "importance": 2,
+      "sources": [
+        "BofA",
+        "DB",
+        "HSBC",
+        "JPM",
+        "GS"
+      ],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/c400b2cc525a.png"
+      ]
+    },
+    {
+      "id": "us-econ-weekly-dec13",
+      "topic": "美国经济",
+      "topic_tag": "rates",
+      "title": "美国经济周报：核心通胀顽固、就业降温、GDP放缓",
+      "summary": "7家机构共识：核心通胀仍在3%附近且服务黏性，Fed至少还要加两次，劳动力市场因供给收缩失业率偏低；11月核心PCE预测0.17-0.25%；2027年GDP放缓至1.9-2.5%。",
+      "bullets": [
+        {
+          "actor": "卖方共识",
+          "actor_type": "Analyst",
+          "text": "核心通胀仍附近3%且服务黏性，Fed至少还加两次",
+          "details": "共同判断：核心通胀仍在3%附近且服务黏性，Fed至少还要加两次，劳动力市场因劳动供给收缩而失业率偏低。核心分歧在三处：11月核心PCE折算（DB/MS约0.17-0.18%、JPM/Nomura约0.24-0.25%）、2027年回落到多少（2.4-2.7%）、加息止于3月还是4月、2027年增长是放缓到2%左右（JPM/DB）还是维持2.5%（MS）",
+          "important": true
+        },
+        {
+          "actor": "各家通胀预测",
+          "actor_type": "Analyst",
+          "text": "11月核心CPI预测0.16-0.245%，核心PCE约0.17-0.28%",
+          "details": "Citi预期11月核心CPI 0.16%、核心PCE 0.19%；BofA通胀黏性core PCE 4Q27同比2.6%；JPM 11月核心CPI 0.245%、推算核心PCE 0.24%、核心服务0.34%剔除房租和OER达0.44%；DB做多2y CPI入场203bp目标223bp、11月核心PCE跟踪0.17%同比3.28%、11月核心CPI 0.24%与DB预期接近；MS核心PCE跟踪下调至0.18% 2027年2.6%、核心商品-0.11%能源传导证据有限；Nomura核心PCE跟踪0.248%同比3.4%",
+          "important": false
+        },
+        {
+          "actor": "各家就业预测",
+          "actor_type": "Analyst",
+          "text": "失业率源于劳动供给收缩，初请210k失业率2026Q4 4.1%",
+          "details": "Citi失业率源于劳动力收缩工资才是检验；BofA失业率2027预测4.1%；JPM初请>240k是结束紧金融条件最佳路径，11月时薪同比3.0%处疫情前常态偏软端；JPM 11月非农-6K低于共识盈亏平衡仅约20K偶发负值属正常；DB初请预测210K失业率2026Q4 4.1%多州失业保险系统遭网络攻击或加大波动；MS低招聘裁员2027-2028 NFP月均35K、移民管控使就业盈亏平衡降至约50K/月；Nomura劳动力市场企稳失业率2027中降至3.9%",
+          "important": false
+        },
+        {
+          "actor": "各家增长预测",
+          "actor_type": "Analyst",
+          "text": "2027 GDP预测1.9-2.5%，分化明显",
+          "details": "GDP 2027预测：JPM 1.9%未变；DB 2.0% ▼0.2；Nomura 2.3%；MS 2.5%；GS 2.3%；BofA 2.4% ▲0.1。BofA硬着陆风险被低估等金融条件放松再买；JPM NFIB前景创2020年来最大单月降幅；GS 2027 GDP放缓至1.9%低于SEP 2.5%住房再下台阶成屋销售两个月降12%；DB 2027 GDP放缓至2.0% 2026年2.9% SLOOS仍与略高于潜在增长一致；Nomura增长稳健2026年3.0% 2027年2.3%企业投资由AI向外扩散capex驱动延续；MS 2027 GDP 2.5% 4Q跟踪降至1.9% AI投资2026-2027年各贡献90bp；GS实际GDP 2026年2.4% 2027年2.3%两年均与consensus持平",
+          "important": false
+        },
+        {
+          "actor": "其他话题",
+          "actor_type": "Analyst",
+          "text": "301关税令有效税率升3.5pp至约10%",
+          "details": "Citi 301关税令有效税率升3.5pp至约10%，对通胀影响有限约25bp；DB赤字/GDP 2027年6.7%风险偏向更大，民主党或借债务上限推动Medicaid或ACA；MS金融条件较10月收紧约合加息62bp主要来自股价下跌和美元升值；MS住房陷利率僵局2027年成屋销售3.98M按揭利率仍高于7% 2027年可负担性更差；Nomura赤字/GDP 2027年6.5%、2028年6.6% 2026年5.7%经常账户逆差同步扩大",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Citi",
+        "BofA",
+        "JPM",
+        "DB",
+        "GS",
+        "MS",
+        "Nomura"
+      ],
+      "date": "2026-12-14",
+      "image_urls": []
+    },
+    {
+      "id": "labor-market-indeed-dec13",
+      "topic": "就业市场数据",
+      "topic_tag": "macro-other",
+      "title": "Indeed新职位发布同比跌至-42%",
+      "summary": "Indeed职位发布指数继续下滑，新职位同比大跌，与密歇根通胀预期上行和就业偏软组合，强化卖方对劳动力市场供需同时收缩的判断。",
+      "bullets": [
+        {
+          "actor": "Indeed/@econberger",
+          "actor_type": "KOL",
+          "text": "Indeed新职位同比跌至约-42%",
+          "details": "Indeed职位发布数据：Postings Level跌至约100指数、New Postings Level跌至约90（2/1/20=100），New Postings Y/Y同比跌至约-42%，Postings Y/Y略转正。整体趋势自2022/12起持续下行",
+          "important": true
+        },
+        {
+          "actor": "密歇根调查/SF Fed",
+          "actor_type": "Central-Bank",
+          "text": "家庭通胀预期上行：1年3.5%、5-10年3.2%",
+          "details": "SF Fed图表：实际PCE YoY 3.8%，密歇根调查1年通胀预期中位3.5%、5-10年中位3.2%，均高于FOMC 2%目标",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        1,
+        2
+      ],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/3a4855c7d46b.png",
+        "/uploads/2026-12-14/4db95ac7bc30.png"
+      ]
+    },
+    {
+      "id": "commodity-positioning-dec13",
+      "topic": "商品持仓与指数",
+      "topic_tag": "oil",
+      "title": "Bloomberg商品指数创Feb'26以来新低，WTI/NatGas投机净多位于5年低位",
+      "summary": "Bloomberg商品现货指数跌至约625，为Feb 18, 2026以来最低；Saxo投机持仓分位显示WTI原油、天然气、钯金、瘦肉猪均处5年低分位；COMEX白银降至约10分位。",
+      "bullets": [
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "商品现货指数创Feb'26以来新低",
+          "details": "Bloomberg Commodity Spot Index跌至约625点，为Feb 18, 2026以来最低（2026年4-5月与10月峰值约745）",
+          "important": true
+        },
+        {
+          "actor": "Saxo",
+          "actor_type": "Analyst",
+          "text": "WTI/NatGas/Palladium/Lean Hogs投机净多位于5年低分位",
+          "details": "Saxo 5年净投机分位：WTI原油跌至约10分位；COMEX白银降至约10分位；Soy Meal约90+分位；Natural Gas约5分位；Palladium约5分位；Lean Hogs约5-10分位",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        4,
+        5
+      ],
+      "importance": 1,
+      "sources": [
+        "Bloomberg",
+        "Saxo"
+      ],
+      "date": "2026-12-14",
+      "image_urls": [
+        "/uploads/2026-12-14/c3f6e394dbd5.png",
+        "/uploads/2026-12-14/c400b2cc525a.png"
+      ]
+    }
+  ]
+}
