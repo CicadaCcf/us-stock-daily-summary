@@ -1,0 +1,656 @@
+{
+  "topics": [
+    {
+      "id": "trump-remarks-dec14",
+      "topic": "Trump发言",
+      "topic_tag": "policy",
+      "title": "Trump：芯片出口管制如毒品禁令 先灭伊朗",
+      "summary": "Trump就对华芯片出口政策表态，自称自由市场派，把出口管制比作毒品禁令；重申希望与习近平达成协议，把美国原油运到中国炼化；地缘上称“有时必须打一场战争来结束战争”，暗示古巴会有事发生但“先灭伊朗”。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "称芯片出口管制如毒品禁令，自认自由市场派",
+          "details": "被问「大家都来」是否包括黄仁勋，答要查一下；被问是否倾向多卖给中国，答自己是自由市场派，把芯片出口管制比作毒品禁令。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "“先灭伊朗”，古巴任内会有事发生",
+          "details": "称“有时必须打一场战争来结束战争”；任内古巴“会有事发生”，“But first we’ll finish off Iran”。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "希望与习近平达成协议，把美原油运到中国炼化",
+          "details": "称希望与习近平达成协议，把美国原油运到中国炼化。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "white-house-cook-hearing",
+      "topic": "白宫vs Fed Cook",
+      "topic_tag": "fed",
+      "title": "白宫12月14日就解雇Fed理事Cook召开听证",
+      "summary": "白宫委员会定于12月14日举行是否解雇美联储理事Cook的听证；委员会声明其“没有正在进行的DOJ刑事调查”。",
+      "bullets": [
+        {
+          "actor": "白宫委员会",
+          "actor_type": "US-Executive",
+          "text": "12月14日就解雇Cook召开听证",
+          "details": "白宫委员会12月14日就是否解雇 Fed 理事 Cook 举行听证；委员会称对其“没有正在进行的 DOJ 刑事调查”。",
+          "important": true
+        },
+        {
+          "actor": "Fed",
+          "actor_type": "Central-Bank",
+          "text": "Cook面临潜在罢免压力",
+          "details": "白宫听证针对Fed理事Cook是否应被解雇，涉及Fed独立性议题。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "china-nov-data",
+      "topic": "中国宏观",
+      "topic_tag": "macro-other",
+      "title": "中国11月数据再度不及预期",
+      "summary": "中国11月工业增加值同比+4.6%、前11个月+5.2%；零售、工业和投资增速进一步放缓，地产销售、投资和房价持续下滑。",
+      "bullets": [
+        {
+          "actor": "中国统计局",
+          "actor_type": "Foreign-Gov",
+          "text": "11月工业增加值+4.6%、前11月+5.2%",
+          "details": "中国 11月数据再度不及预期：工业增加值 11月同比 4.6%，前十一个月 5.2%，零售、工业和投资增速进一步放缓。",
+          "important": true
+        },
+        {
+          "actor": "中国统计局",
+          "actor_type": "Foreign-Gov",
+          "text": "地产销售、投资、房价持续下滑",
+          "details": "地产销售、投资和房价持续下滑。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "hormuz-tanker-attacks",
+      "topic": "霍尔木兹海峡",
+      "topic_tag": "geo",
+      "title": "霍尔木兹船只遇袭再度增多 24h内第三起",
+      "summary": "土耳其油轮Acers、科威特VLCC Al Siddeeq相继被击中，为24小时内第三起袭击事件，霍尔木兹海峡风险再度升温。",
+      "bullets": [
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "土耳其油轮、科威特VLCC相继被袭 24h内三起",
+          "details": "霍尔木兹船只遇袭再度增多：土耳其油轮 Acers、科威特 VLCC Al Siddeeq 被击中，24h 内第三起。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump：先灭伊朗",
+          "details": "Trump称“But first we’ll finish off Iran”，与海峡局势相呼应。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "g20-politico-dec14",
+      "topic": "G20峰会",
+      "topic_tag": "geo",
+      "title": "G20：Trump喊友谊 习近平批保护主义 普京视频亮相",
+      "summary": "POLITICO报道G20峰会：Trump开幕称“加深友谊”，习近平批评经济保护主义，美中料难在峰会上达成AI协议；普京视频讲话愿与美欧合作结束战争但否认入侵；英相Burnham称普京是唯一能立刻停止杀戮的人；芬兰总统警告6个月内会有“AI catastrophe”；中等国家欲绕开美中推进AI协议。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "开幕致辞称“加深友谊”",
+          "details": "POLITICO：Trump 开幕致辞称是“chance to deepen our friendships”。",
+          "important": false
+        },
+        {
+          "actor": "习近平",
+          "actor_type": "Foreign-Gov",
+          "text": "习近平批评经济“protectionism”",
+          "details": "习近平批评经济“protectionism”；美中料难在峰会上达成 AI 协议。",
+          "important": true
+        },
+        {
+          "actor": "普京",
+          "actor_type": "Foreign-Gov",
+          "text": "视频讲话愿合作结束战争但否认入侵",
+          "details": "普京视频讲话称愿与美欧合作结束战争但否认入侵。",
+          "important": false
+        },
+        {
+          "actor": "Burnham",
+          "actor_type": "Foreign-Gov",
+          "text": "英首相称普京是唯一能立刻停火者",
+          "details": "英国首相 Burnham 称普京是唯一能立刻停止杀戮的人。",
+          "important": false
+        },
+        {
+          "actor": "Stubb",
+          "actor_type": "Foreign-Gov",
+          "text": "芬兰总统警告6个月内将有“AI catastrophe”",
+          "details": "芬兰总统 Stubb 警告六个月内会有某种“AI catastrophe”。",
+          "important": false
+        },
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "中等国家欲绕开美中推进AI协议",
+          "details": "中等国家想在没有华盛顿和北京的情况下推进 AI 协议。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "POLITICO"
+      ],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "rubio-huang-memo",
+      "topic": "Rubio/黄仁勋备忘录",
+      "topic_tag": "policy",
+      "title": "Rubio拟离任 黄仁勋涉华间谍备忘录风波",
+      "summary": "ABC称Rubio计划离开政府，Tucker Carlson公开反对其2028参选；Himes将索要/传唤Rubio关于黄仁勋的备忘录，NYT披露该备忘录3月警告黄与一名涉嫌中国间谍者有关系；黄原定出席G20峰会最后一刻退出；NYT另称Clayton牵线、Vance国安顾问向董事会律师保证黄无国安威胁。",
+      "bullets": [
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "3月备忘录警告黄仁勋涉与中国间谍有关联",
+          "details": "NYT 称该备忘录 3月 警告黄仁勋与一名涉嫌中国间谍者有关系；Himes 称将索要、可能传唤 Rubio 关于黄仁勋的备忘录。",
+          "important": true
+        },
+        {
+          "actor": "ABC",
+          "actor_type": "新闻",
+          "text": "Rubio计划离开政府 Carlson反对其2028参选",
+          "details": "ABC：Rubio 计划离开政府；Tucker Carlson 公开反对其 2028 参选，质疑其在两场热战中离任参选“凭什么政绩”。",
+          "important": false
+        },
+        {
+          "actor": "Politico",
+          "actor_type": "新闻",
+          "text": "黄仁勋最后一刻退出G20峰会及晚宴",
+          "details": "Politico：黄原定出席G20峰会，最后一刻退出，当晚晚宴也不去。",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "Clayton牵线 Vance国安顾问保证黄无威胁",
+          "details": "NYT：Clayton牵线，Vance国安顾问向董事会律师保证黄无国安威胁。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "ABC",
+        "NYT",
+        "Politico"
+      ],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "ai-sector-news",
+      "topic": "AI行业动态",
+      "topic_tag": "ai",
+      "title": "OpenAI提议新AI联邦机构 NVDA延账期 ORCL订单受限",
+      "summary": "OpenAI向国会和白宫提议设立专注AI的新联邦机构及配套国际机构；Nvidia给大客户延长账期：亚马逊364天、Meta 90天；Oracle新签订单可观，但RPO减少$26bn，部分因美国限制对华海外数据中心供应先进AI芯片后合同被移除。",
+      "bullets": [
+        {
+          "actor": "Nvidia",
+          "actor_type": "Corporate",
+          "text": "给亚马逊364天/Meta 90天的大客户账期",
+          "details": "Nvidia 给大客户延长账期：亚马逊 364 天、Meta 90 天。",
+          "important": true
+        },
+        {
+          "actor": "Oracle",
+          "actor_type": "Corporate",
+          "text": "RPO减少$26bn 部分因对华芯片限制移除合同",
+          "details": "Oracle 新签订单可观，但 remaining performance obligations 减少 $26 billion，部分原因是美国限制向服务中国客户的海外数据中心供应先进 AI 芯片后合同被移除。",
+          "important": false
+        },
+        {
+          "actor": "OpenAI",
+          "actor_type": "Corporate",
+          "text": "提议设立专注AI的新联邦机构+国际机构",
+          "details": "OpenAI向国会和特朗普政府提议考虑设立一个新的、专注于人工智能的联邦机构，并配套设立一个国际机构。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ORCL",
+        "AMZN",
+        "META"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "chicago-fed-k-shape",
+      "topic": "K形经济研究",
+      "topic_tag": "macro-other",
+      "title": "Chicago Fed：K形更像顺周期 衰退敏感度上升",
+      "summary": "Chicago Fed研究认为收入和支出不平等都顺周期，扩张期上升、衰退期收窄，近期K形更像股市繁荣下的“X形”，宏观脆弱性担忧被夸大；但高收入家庭跨期替代弹性高，游艇飞机支出方差约为耐用品整体5x、私人家庭雇员就业方差为整体就业12x，使K形经济对衰退更敏感。",
+      "bullets": [
+        {
+          "actor": "Chicago Fed",
+          "actor_type": "Central-Bank",
+          "text": "K形实为顺周期 近期更像“X形”",
+          "details": "收入和支出不平等都顺周期，扩张期上升、衰退期收窄，近期 K 形更像股市繁荣下的正常现象（“X 形”），宏观脆弱性担忧被夸大。CEX 显示 2022-23 年顶端/底端 20% 支出比上升主要是回到疫前水平，2010 年以来大体稳定，但 CEX 仅覆盖 PCE 约 70%、低估顶端；修正后的 PSID 更顺周期，暗示本轮扩张消费分化可能在上升。",
+          "important": true
+        },
+        {
+          "actor": "Chicago Fed",
+          "actor_type": "Central-Bank",
+          "text": "股市每升1σ 顶底支出比差距扩大1.3pp",
+          "details": "高收入家庭跨期替代弹性高的效应占主导：游艇飞机支出方差约为耐用品整体 5x、珠宝手表约 2x，私人家庭雇员就业方差为整体就业 12x，衰退中会大幅削减，因此 K 形经济对衰退更敏感。股市年涨幅每高一个标准差（+13.1pp），顶端与底端 20% 家庭支出/收入比差距扩大 1.3pp，指向股权财富效应。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "Chicago Fed"
+      ],
+      "date": "2026-12-15",
+      "image_urls": []
+    },
+    {
+      "id": "kol-fed-views",
+      "topic": "KOL：Fed/利率",
+      "topic_tag": "fed",
+      "title": "KOL热议Fed加息与美元效应",
+      "summary": "多位KOL讨论Fed加息路径及美元走强对股市/流动性的影响：Alessio指出3M收益率与美元强相关；Andy Constan称真正影响流动性的是TGA是否被花掉；Duality认为Fed不会像2018年那样很快退让；Ed Bradford指强美元是大盘股双重打击；Derivatives Don指出SOFR 2s10s已倒挂。",
+      "bullets": [
+        {
+          "actor": "Duality Research",
+          "actor_type": "KOL",
+          "text": "Fed未必像2018那样快速退让 仓位已基本出清",
+          "details": "市场挑战 Fed 也许是对的，但 Fed 未必会像 2018 年那样很快退让；“空头有叙事，多头可能有机制”，当前定价的是更高联邦基金利率的宣示效应；Fed 措辞可能在 projected hikes 落地前就改变，现在就计入全部后果未必合理；去风险大部分已经完成，再跌一段需要金融条件进一步收紧；仓位已基本出清，reasons to buy 可能引发比 reasons to sell 更强的反应。",
+          "important": true
+        },
+        {
+          "actor": "Alessio",
+          "actor_type": "KOL",
+          "text": "“It’s the FED stupid”—3M收益率驱动美元",
+          "details": "贴出 3M 收益率与美元指数对比图，配文 “It’s the FED stupid”（Credit_Junk 转发）。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "周五10BN RMP只是例行 关键在TGA",
+          "details": "论点：周五盘后公布的 10BN RMP 只是例行操作，真正影响“流动性”的是债务上限前后 TGA 会不会被花掉。",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "强美元对大盘股双重打击：盈利+金融条件",
+          "details": "Fed hikes 带来的强美元对大盘股是双重打击：海外盈利变弱，金融条件收紧（附图）。",
+          "important": false
+        },
+        {
+          "actor": "Derivatives Don",
+          "actor_type": "KOL",
+          "text": "SOFR 2s10s已倒挂 国债只是快要倒挂",
+          "details": "真正重要的是互换曲线，SOFR 互换 2s10s 已经倒挂，国债 2s10s 只是“快要倒挂”。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": [
+        "/uploads/2026-12-15/2d780b9baa61.jpg"
+      ]
+    },
+    {
+      "id": "kol-ai-equities",
+      "topic": "KOL：AI/美股",
+      "topic_tag": "ai",
+      "title": "KOL：AI用量未爆发 Oracle按垃圾债交易 NDX无支撑",
+      "summary": "多位KOL谨慎看待AI和美股：Brandon Carl称付费API未见爆发式增长；Stahel将芯片抵押融资规模比作页岩油繁荣；Timmer指走势同时像2025关税风波与2018 Powell转向；Pies认为估值扩张需半导体扩张不现实；Bob Elliott称Oracle债券已按垃圾债交易；Breitstein认为AI/半导体/BTC波动率可能见顶；Don看空纳指；Master WU盯SPX 7000与月线20MA 6977。",
+      "bullets": [
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "Oracle债券已按垃圾债交易 降级只是时间问题",
+          "details": "论点：Oracle 债券已经按垃圾债交易，被降到垃圾级只是时间问题（附图）。",
+          "important": true
+        },
+        {
+          "actor": "Alexander Stahel",
+          "actor_type": "KOL",
+          "text": "芯片抵押融资规模堪比页岩油繁荣",
+          "details": "芯片抵押融资的扩张堪比页岩油时期，Hamid 称“页岩繁荣总共耗费 $300bn，这个第一年就有其三分之二”；芯片是 AI 基建中折旧最快的资产，若算力需求落空，贷款人有风险。",
+          "important": false
+        },
+        {
+          "actor": "Brandon Carl",
+          "actor_type": "KOL",
+          "text": "付费API未见早前爆发式增长 本周靠免费模型",
+          "details": "从付费 API 看，没有看到今年早些时候那种爆发式增长；本周是“免费”模型拉动使用量。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "走势像2025关税+2018 Powell转向 非互联网泡沫基准",
+          "details": "短期走势同时像 2025 年关税风波和 2018 年那轮最终引出 Powell 转向的下跌，不排除更像互联网泡沫的结果，但那不是基准情景。",
+          "important": false
+        },
+        {
+          "actor": "Warren Pies",
+          "actor_type": "KOL",
+          "text": "共识要求估值扩张 但靠半导体不现实",
+          "details": "市场共识要求估值扩张，而这实际要靠半导体估值扩张，不太可能。",
+          "important": false
+        },
+        {
+          "actor": "Dow",
+          "actor_type": "KOL",
+          "text": "等信用利差爆开再看空就晚了",
+          "details": "等信用利差爆开再看空就晚了，那更接近股市底部而不是顶部的信号。",
+          "important": false
+        },
+        {
+          "actor": "Lance Breitstein",
+          "actor_type": "KOL",
+          "text": "AI/半导体/BTC波动率可能见顶 进入区间",
+          "details": "AI、半导体和 BTC 的波动率可能已见顶，今年余下时间需要挑选和谨慎，很多股票可能进入区间、波动收敛。",
+          "important": false
+        },
+        {
+          "actor": "Derivatives Don",
+          "actor_type": "KOL",
+          "text": "纳指下滑几乎没有支撑 下跌远未结束",
+          "details": "下跌远未结束，纳指一旦下滑几乎没有支撑，周四/周五的量价背离说明下跌没有结束；本周 Lutnick 作证前后都是风险。",
+          "important": false
+        },
+        {
+          "actor": "Master WU",
+          "actor_type": "KOL",
+          "text": "SPX 7000关键 月线20MA在6977",
+          "details": "SPX 月线 20 期均线在 6977；SPX 守住 7000 很重要，当天已测试；其认为会失守，失守即中期看空。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "image_indexes": [
+        3,
+        4
+      ],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-15",
+      "image_urls": [
+        "/uploads/2026-12-15/b7a15e1ce7bf.jpg",
+        "/uploads/2026-12-15/6d3e3f545a50.jpg"
+      ]
+    },
+    {
+      "id": "jefferies-2027-outlook",
+      "topic": "卖方观点",
+      "topic_tag": "earnings",
+      "title": "Jefferies/GS/BofA 2027展望：谨慎亲风险",
+      "summary": "Jefferies将2027年底SPX目标从9000下调至8200（EPS $415、PE 19.8x），上调可选消费至超配；GS GOAL维持12mo SPX目标8700；BofA FMS显示情绪偏多、现金3.5%极低，软着陆预期59%，long US$首次成为最拥挤交易；BofA经济学家预计1月、3月各加息一次；GS下调2027美国GDP至2%、衰退概率升至20%。",
+      "bullets": [
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "2027底SPX目标9000→8200 上行16% EPS $415",
+          "details": "2027 年底 SPX 目标由 9000 下调至 8200，较上周五收盘上行 16%；EPS $415、增长 13.1%，低于共识 16.5%，隐含 PE 19.8x。熊市情景 6000（EPS $375），牛市 9500（EPS $460）；下调反映对上半年波动、Fed 路径和地缘风险更审慎，而非基本面恶化。",
+          "important": true
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "SPX估值从99%分位降至76% 45%成分股暴露AI",
+          "details": "SPX 估值从 2025年7月 99 百分位降至 76 百分位，为 2022年12月以来最便宜，SPW 83 百分位反而更贵；UST 10Y 年初至今上行超 70bps，大盘股估值已压缩 3-4x，仍可能小幅下移。约 45% 成分股暴露于 AI/数据中心投资，AI 支出下修会放大指数盈利冲击，对 2028 年共识 16% 持怀疑，FY2 盈利修正比率 12月跌破 1.0，为 2025年5月以来首次。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "上调可选消费超配 必需/材料降至低配",
+          "details": "上调可选消费至超配（剔除 AMZN、TSLA 后 2027 盈利 +9.2%），必需消费、材料降至低配，金融降至中性，维持超配科技和医疗、低配通信和地产；成长股估值 28 百分位、2027 盈利增速 23% 对价值 8%，Mag 7 相对估值为 2016年6月以来最低，但更看好下半年。11月 VIX 触及 40 后 SPX 未来 6mo 平均回报 16%、85% 为正，滚动 6mo 有 61% 成分股跑赢指数（均值 48%）。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "SPX 12mo目标8700 世界组合市值蒸发$18.1T",
+          "details": "上周 Fed 加息 25bps 至 4%-4.25%、2027 点阵图偏鹰，预计 ECB、BoE、BoJ 本周各加 25bps。SPX 10/6 见顶以来 GS 世界投资组合市值蒸发 $18.1T（-6.2%），其中科技股约 $12T；SPX 剔除 AI 自峰值仍涨 3%，股息贵族、低波、等权、回购跑赢，轮动反映 AI 担忧而非全面增长恐慌。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "HY CCC利差走阔 传染风险有限",
+          "details": "信用利差走阔集中在 HY CCC、数据中心和 HY TMT，CCC 仅占美国 HY 9.5%、利息覆盖 0.8x（BB 3.5x），传染风险有限。估值上 SPX 前瞻 PE 16.7x（10 年 13% 分位），UST 10Y 4.9%（97% 分位），美国 HY 利差 372bps；SPX 3m ATM 隐波 19.1%，1m 实际波动 27.6%。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "2027超配股债/低配信用 SPX 3/6/12mo 8300/8500/8700",
+          "details": "2027 维持适度亲风险：超配股票和债券、低配信用、中性现金和商品；SPX 3/6/12mo 目标 8300/8500/8700（当前 7066，12mo 总回报 24.4%），UST 10Y 12mo 4.62%，Brent $78/bbl，Gold $4650/oz。美国 2s10s 实际利率曲线倒挂显示政策风险集中在前端；对冲偏好信用 payer 价差（iTraxx Xover、CDX HY）和日元。",
+          "important": false
+        },
+        {
+          "actor": "BofA FMS",
+          "actor_type": "Analyst",
+          "text": "12月软着陆预期升至59% long US$成最拥挤交易",
+          "details": "12月FMS情绪仍偏多、远未到熊市水平：软着陆预期升至 59%（上月 50%），no landing 34%、hard landing 仅 4%，现金 3.5% 极低，股票配置上升；多空净股票敞口虽跌至2009年2月以来最低，BofA仍维持risk-off。59% 认为Fed加息周期在1Q27结束、85% 认为7月前结束，通胀预期降至2024年9月以来最低。",
+          "important": false
+        },
+        {
+          "actor": "BofA FMS",
+          "actor_type": "Analyst",
+          "text": "最拥挤交易首次变为long US$ AI债+私募信贷为信用风险源",
+          "details": "最拥挤交易自2023年1月以来首次变为long US$，其次是long semis和long defensives；AI债券和私募信贷被视为最可能的信用事件来源，56% 预计未来 6mo 有超大规模云厂削减capex，希望企业增加capex的仅 14%（2020年4月以来最低）。",
+          "important": false
+        },
+        {
+          "actor": "BofA FMS",
+          "actor_type": "Analyst",
+          "text": "全球股票配置+1σ 净33%认为黄金低估创纪录",
+          "details": "全球股票配置升至高于常态 1 SD，UST 10Y 需到 5.7% 才会引发股转债；12月转向医疗、电信、科技，减配能源、银行、公用事业（公用事业为2025年1月以来最低配），净 33% 认为黄金低估创纪录。逆向交易：多黄金空美元、多现金空美股、多低质量空高质量、多能源空医疗。",
+          "important": false
+        },
+        {
+          "actor": "BofA Trading",
+          "actor_type": "Analyst",
+          "text": "预计Fed 1月、3月再各加息一次 近期风险偏上",
+          "details": "BofA经济学家认为消费需求太强，Fed不能只靠“无痛通胀回落”达标，需把名义支出增速压低超过 1pp，预计1月、3月再各加息一次且近期风险偏上；利率团队仍看Fed路径上行风险，维持付2Y和曲线平坦化。",
+          "important": false
+        },
+        {
+          "actor": "BofA Trading",
+          "actor_type": "Analyst",
+          "text": "2027大件消费可能加速 偏好IYC、RTH",
+          "details": "美股策略认为2027年大件消费可能加速：住房周转率处于有数据以来最长的低于 5% 时期，换房积压需求会带动家具家电等耐用品，而不一定推高房价；年度展望已将可选消费上调至超配、必需消费下调至低配，ETF团队偏好IYC、RTH（XLY里AMZN和TSLA占 40%）。另指争议股恢复慢：2013年以来中位数争议股一年后仍跑输SPX超 10ppt。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS下调2027美国GDP至2% 衰退概率升至20%",
+          "details": "2027 美国 GDP（Q4/Q4）下调 0.3pp 至 2%，12mo 衰退概率由 15% 升至 20%：AI 融资成本上升、项目延迟和变现存疑，GS FCI 自夏季收紧约 100bps，未来几个季度拖累增长约 0.5pp，能源价格下跌经实际收入部分抵消。11月失业率 4.0%、非农 -6K，工资追踪 3.4% 低于与 2% 通胀相容的 4%，趋势生产率 2.3%，判断自然失业率低于 FOMC 的 4.2%。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS预计3月末次加息 2027末-2028初开始降息",
+          "details": "估 11月核心 PCE +0.18%、整体持平，未来一年能源、内存/AI 价格和关税尾声等临时因素退出后显著去通胀。12月 FOMC 19 人中 17 人预计 2027 年加息 2-3 次，1月加息隐含概率超 80%；若 11、12月核心 PCE 都走软，预计等到 3月做最后一次加息，2027 年底至 2028 年初开始降息。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "海外：ECB/BoE/BoJ本周各加25bps 中国GDP 4.5%",
+          "details": "策略上利率团队预计收益率进一步下行、偏好曲线腹部，SPX 2027 回报强劲，暂不做空美元但预计 2027 温和贬值，油中性、欧洲天然气下跌、Gold 反弹。海外预计 ECB 加 25bps 至 2.75%、BoJ 加至 1.5%（终端 2%）、BoE 加 25bps（信心仅略高于 50%），中国 2027 GDP 4.5%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "IYC",
+        "RTH",
+        "XLY",
+        "AMZN",
+        "TSLA"
+      ],
+      "image_indexes": [
+        2,
+        5
+      ],
+      "importance": 3,
+      "sources": [
+        "Jefferies",
+        "Goldman Sachs",
+        "BofA"
+      ],
+      "date": "2026-12-15",
+      "image_urls": [
+        "/uploads/2026-12-15/81799a365990.jpg",
+        "/uploads/2026-12-15/6ae8d241f21c.png"
+      ]
+    },
+    {
+      "id": "other-charts-dec14",
+      "topic": "其他图表",
+      "topic_tag": "macro-other",
+      "title": "DXY通道/金融52w低/CapEx/NVDA vs CSCO/裂解价差",
+      "summary": "图表集合：DXY周线仍在上行通道，当前105.9；金融股52周高位占比0%、52周低位14.3%；大科技CapEx/GDP 2027E达3.3%远超1990年代电信；NVDA本轮下跌斜率快于2000年CSCO；汽油/柴油裂解价差自夏季高点明显回落。",
+      "bullets": [
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "DXY周线仍在上行通道 当前105.9",
+          "details": "US-Dollar Währungsindex 周线：仍位于自2008以来上行通道内，近期测试通道上轨后回落，当前报105.917（+0.40%）。",
+          "important": false
+        },
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "金融股52周高位占比0% 低位占比14.3%",
+          "details": "Financials板块52周新高占比0%，52周新低占比14.3%，12月以来明显恶化。",
+          "important": true
+        },
+        {
+          "actor": "TKL",
+          "actor_type": "KOL",
+          "text": "AMZN/META/ORCL/MSFT/GOOG CapEx/GDP 2027E 3.3%",
+          "details": "Technology CapEx as a % of GDP：Amazon/Meta/Oracle/Microsoft/Google 2027E 3.3%、2028E/2029E 3.5%，远超1990年代末电信广播同期0.8-1.2%水平。",
+          "important": false
+        },
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "NVDA本轮下跌斜率快于2000年CSCO",
+          "details": "“Worse Than Cisco”：Nvidia’s descent has been more rapid than Cisco’s in spring 2000，叠加对齐历史高点后，NVDA回撤近-0.5。",
+          "important": false
+        },
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "汽油/柴油裂解价差自夏季高点明显回落",
+          "details": "NYMEX汽油(RBOB)/超低硫柴油(HO)裂解价差及ICE NWE汽油/柴油裂解价差均自2026年夏季高点大幅回落。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "AMZN",
+        "META",
+        "ORCL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "image_indexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "importance": 2,
+      "sources": [
+        "Bloomberg",
+        "TKL"
+      ],
+      "date": "2026-12-15",
+      "image_urls": [
+        "/uploads/2026-12-15/2d780b9baa61.jpg",
+        "/uploads/2026-12-15/dbb7df0a5ad3.png",
+        "/uploads/2026-12-15/81799a365990.jpg",
+        "/uploads/2026-12-15/b7a15e1ce7bf.jpg",
+        "/uploads/2026-12-15/6d3e3f545a50.jpg",
+        "/uploads/2026-12-15/1285fa086ef6.png"
+      ]
+    }
+  ]
+}

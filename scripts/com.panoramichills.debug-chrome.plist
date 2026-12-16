@@ -58,5 +58,12 @@
 
     <key>KeepAlive</key>
     <false/>
+
+    <!-- REQUIRED: the script backgrounds Chrome and exits. Without this,
+         launchd kills the whole process group (Chrome included) the moment
+         the script exits, so :9222 died every run and a window popped up
+         every 2 minutes (seen 2026-12-15). -->
+    <key>AbandonProcessGroup</key>
+    <true/>
 </dict>
 </plist>
