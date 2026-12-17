@@ -337,13 +337,18 @@ id 用英文 kebab-case；date 用 ingest 日期 (YYYY-MM-DD)。
 const TRANSCRIBE_TOOL = {
   name: 'submit_transcriptions',
   description: 'Transcribe each input image into rich plain-text content for downstream classification.',
+  // strict + additionalProperties:false — Sonnet 5.5 rejects forced
+  // tool_choice {type:'tool'}, so we rely on auto + strict schema instead.
+  strict: true,
   input_schema: {
     type: 'object',
+    additionalProperties: false,
     properties: {
       transcriptions: {
         type: 'array',
         items: {
           type: 'object',
+          additionalProperties: false,
           properties: {
             idx: { type: 'integer', description: '0-based index matching the input image position.' },
             content: {
@@ -371,7 +376,7 @@ const SYS_TRANSCRIBE = `你是一个图片转写工具。输入是 N 张图片�
 - 命名实体：人名、机构、地名全部保留
 - 排版：保持上下文先后顺序
 
-不要解释、不要分类、不要去重 —— 那是下游分类器的事。直接 call submit_transcriptions 工具。`;
+不要解释、不要分类、不要去重 —— 那是下游分类器的事。必须调用 submit_transcriptions 工具提交结果，不要用普通文本回复。`;
 
 // --- Helpers -------------------------------------------------------------
 
@@ -534,13 +539,15 @@ async function transcribeImages(client, model, images) {
     model,
     // Bumped from 16000 to 32000 — N images at ~2-4K tokens each can blow
     // the 16K ceiling, leading to truncated tool_use blocks and empty
-    // `transcriptions` arrays. 32K is well within Sonnet 4.5's 64K output cap.
+    // `transcriptions` arrays. 32K is well within the model's output cap.
     max_tokens: 32000,
     system: [
       { type: 'text', text: SYS_TRANSCRIBE, cache_control: { type: 'ephemeral' } },
     ],
     tools: [TRANSCRIBE_TOOL],
-    tool_choice: { type: 'tool', name: TRANSCRIBE_TOOL.name },
+    // Sonnet 5.5 returns 400 on forced tool_choice {type:'tool'} — use auto;
+    // strict:true on the tool + system prompt keep the output on-schema.
+    tool_choice: { type: 'auto' },
     messages: [{ role: 'user', content: userContent }],
   });
   const resp = await stream.finalMessage();
@@ -579,8 +586,8 @@ async function transcribeImages(client, model, images) {
 async function callClaude({ env, kind, text, images, imageUrls, date, modelOverride }) {
   const client = await getAnthropicClient(env);
 
-  const model = modelOverride || env.ANTHROPIC_MODEL || 'claude-opus-4-5';
-  const visionModel = env.ANTHROPIC_VISION_MODEL || 'claude-sonnet-4-5';
+  const model = modelOverride || env.ANTHROPIC_MODEL || 'claude-opus-4-8';
+  const visionModel = env.ANTHROPIC_VISION_MODEL || 'claude-sonnet-5-5';
   const isEvents = kind === 'events';
   const isMacro = kind === 'macro';
   const tool = toolFor(kind);
@@ -1136,7 +1143,7 @@ export function ingestApiPlugin(env) {
             return sendJson(res, 200, {
               ok: true,
               hasApiKey: !!env.ANTHROPIC_API_KEY,
-              model: env.ANTHROPIC_MODEL || 'claude-opus-4-7',
+              model: env.ANTHROPIC_MODEL || 'claude-opus-4-8',
               proxy: env.HTTPS_PROXY || env.HTTP_PROXY || null,
             });
           }

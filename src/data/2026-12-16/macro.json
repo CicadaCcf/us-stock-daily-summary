@@ -1,0 +1,545 @@
+{
+  "topics": [
+    {
+      "id": "fed-williams-rates-2026-12-15",
+      "topic": "美联储/Williams",
+      "topic_tag": "fed",
+      "title": "Williams鹰派重磅：通胀过高、AI成持续定价压力，暗示明年或继续收紧",
+      "summary": "纽约联储主席Williams讲话偏鹰：预计2027年GDP 2.5%高于潜在增速0.25pp，通胀回到2%时间从2028推到2029，且称通胀\"持续过高、风险偏上行\"；关税和AI供应链再平衡是持续定价压力。但同时放弃\"隔次加息\"措辞。GS据此下调Fed领导层坚持隔次加息的概率，把最后一次加息从3月提前到1月。",
+      "bullets": [
+        {
+          "actor": "Williams (NY Fed)",
+          "actor_type": "Central-Bank",
+          "text": "Williams：通胀持续过高、风险偏上行，AI成持续定价压力",
+          "details": "Williams预测2027年GDP 2.5%，高于其潜在增速估计 0.25pp，预计失业率未来两年降到 3.75%，通胀回到 2% 的时间从 2028 年推到 2029 年；通胀\"持续过高、风险偏上行\"，近期数据确认潜在趋势未朝目标方向移动。称新宣布的关税会在未来一年左右推高商品通胀，关税和能源影响最终会消退，但AI热潮已成为持续的定价压力，AI供应链供需再平衡可能需要相当长时间。",
+          "important": true
+        },
+        {
+          "actor": "Williams (NY Fed)",
+          "actor_type": "Central-Bank",
+          "text": "措辞转变：删\"随着时间推移\"、不再暗示隔次加息",
+          "details": "称明年可能适合进一步收紧，但不再提\"随着时间推移\"、不再暗示隔次会议加息，也未提及近期金融状况收紧。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：把第三次也是最后一次加息从3月提前到1月",
+          "details": "GS据Williams讲话下调Fed领导层坚持隔次加息的概率，把第三次也是最后一次加息从3月提前到1月。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Fed",
+        "Goldman Sachs"
+      ],
+      "date": "2026-12-16",
+      "image_urls": []
+    },
+    {
+      "id": "nvda-huang-china-chips-2026-12-15",
+      "topic": "英伟达/黄仁勋事件",
+      "topic_tag": "ai",
+      "title": "Trump力挺黄复职、警告\"亏待就去中国\"；多条丑闻与融资细节曝光",
+      "summary": "Trump G20记者会公开坚持让黄仁勋复职，暗示若亏待他有权去为中国工作并\"带走脑中一切\"；同时称愿向中国出口更多芯片，美中同意芯片合作。多条配套披露：Lutnick回应BIS出口管制执法创纪录；众院情报委闭门听证中黄承认与多名外国女性有性关系；阿里合伙人蒋江伟控股公司是Megaspeed关联方算力大客户；英伟达为甲骨文15.7B供应商融资出资、给亚马逊最长364天账期。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump G20记者会：坚持让黄复职，\"亏待他就去中国\"",
+          "details": "Trump在G20闭幕记者会上坚持让黄复职；称若被亏待黄有权去为中国工作。称黄在芯片上比任何人都领先，但承认黄在别的方面不是最好，未具体说；称若对黄足够糟，他也有权去中国工作，并带走脑中的一切。同时称愿向中国出口更多芯片，美中同意在芯片领域合作。",
+          "important": true
+        },
+        {
+          "actor": "Lutnick (商务部)",
+          "actor_type": "US-Executive",
+          "text": "Lutnick：BIS 2025出口管制罚款是2024年20倍，起诉162起",
+          "details": "Lutnick称2025年 BIS 出口管制罚款是2024年20x，起诉162起(2024年112)，终端用户核查比历史任何一年多40%；BIS 2024年下半年起调查Megaspeed，2025年6月英伟达将其列入禁售；称媒体指控\"fake news and false\"。",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT：黄在众院情报委闭门作证承认与多名外国女性有性关系",
+          "details": "NYT报道，上周众院情报委涉密听证中，黄承认与台湾一名女性及至少另一名外国女性有性关系。",
+          "important": false
+        },
+        {
+          "actor": "Bloomberg",
+          "actor_type": "新闻",
+          "text": "彭博：阿里高管控股的上海公司是Megaspeed关联方算力大客户",
+          "details": "彭博报道，上海一家由阿里高管控股的公司，是Alice Huang、邵书伟关联公司的大额算力客户，该公司一半股权属于阿里合伙人之一蒋江伟（18名合伙人之一，决定董事会人选）。",
+          "important": false
+        },
+        {
+          "actor": "Semafor/FT",
+          "actor_type": "新闻",
+          "text": "英伟达给亚马逊最长364天账期、应收账款$81B；也是甲骨文$15.7B供应商融资出资方",
+          "details": "Semafor：甲骨文15.7B供应商融资来自英伟达，黄复职后敲定。FT/Semafor：英伟达给亚马逊最长364天账期，应收账款堆到$81B；英伟达是甲骨文$15.7B供应商融资的出资方。",
+          "important": false
+        },
+        {
+          "actor": "Barron's",
+          "actor_type": "新闻",
+          "text": "Barron's认错、关闭英伟达推荐，股价到$100再评估",
+          "details": "Barron's认错，关闭英伟达推荐，称股价到$100时再评估；Barron's：\"It's time to admit defeat—and our mistakes\"。",
+          "important": false
+        },
+        {
+          "actor": "Punchbowl/Reese Gorman",
+          "actor_type": "新闻",
+          "text": "Lutnick商务部公务反对派材料周一流向参议员",
+          "details": "Punchbowl此前报道Lutnick在英伟达芯片丑闻上指向Bessent；Reese Gorman报道周一有参议员收到涉及Lutnick商务部公务的反对派材料。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ORCL",
+        "AMZN",
+        "BABA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Trump记者会",
+        "NYT",
+        "Bloomberg",
+        "Semafor",
+        "FT",
+        "Barron's",
+        "Punchbowl"
+      ],
+      "date": "2026-12-16",
+      "image_urls": []
+    },
+    {
+      "id": "ndaa-fail-iran-2026-12-15",
+      "topic": "NDAA国防授权/伊朗",
+      "topic_tag": "policy",
+      "title": "众院NDAA程序规则再败，$1.5万亿国防授权本届或难过；伊朗条款卡壳",
+      "summary": "众院NDAA程序规则以212-216失败，$1.5万亿国防授权本届国会恐难通过，芯片法案包含其中。Thune称限制伊朗战争拨款措辞未达成协议，没有伊朗协议NDAA可能过不了。霍尔木兹船只遇袭持续，UKMTO 24小时内第4起袭击。",
+      "bullets": [
+        {
+          "actor": "众议院",
+          "actor_type": "US-Congress",
+          "text": "NDAA程序规则212-216失败，$1.5T国防授权本届恐难通过",
+          "details": "众院NDAA程序规则以212-216失败，$1.5 trillion 国防授权本届国会恐难通过，最后的GOP反对票为Davidson、Burchett、Massie、Spartz、Luna；这是本届第8次规则失败、Johnson任内第12次。候任HASC主席Adam Smith：若今年过不了，民主党可能在新国会推一个精简版NDAA；芯片法案在NDAA里。",
+          "important": true
+        },
+        {
+          "actor": "Thune",
+          "actor_type": "US-Congress",
+          "text": "Thune：伊朗战争拨款限制条款未达成协议",
+          "details": "Thune称限制伊朗战争拨款的措辞尚未达成协议，没有伊朗协议NDAA \"likelihood\"过不了。",
+          "important": false
+        },
+        {
+          "actor": "UKMTO/IMO",
+          "actor_type": "新闻",
+          "text": "霍尔木兹24小时内第4起袭击，战争以来累计160起",
+          "details": "霍尔木兹船只遇袭持续：UKMTO 24小时内第4起确认袭击，IMO统计战争以来160起。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "US Congress",
+        "UKMTO",
+        "IMO"
+      ],
+      "date": "2026-12-16",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-rates-fed-2026-12-15",
+      "topic": "卖方观点/利率",
+      "topic_tag": "rates",
+      "title": "DB/JPM/Citi：12月加息4%+、曲线扭转陡峭、债务上限重启收敛",
+      "summary": "DB预计12月FOMC把联邦基金利率上调至4%以上，SEP鹰派意外：2027年核心PCE上调至2.7%、GDP高于潜在，长期利率中位数区间较2022年累计上移约100bps至3.00%-4.00%。JPM：曲线扭转陡峭化，10月TIC外国投资者净卖出长期美债$22.8B为2025年10月以来最大。Citi：债务上限$41.1T，X-date约11月初预计10月解决；Fed RMP预计每月购买$40B T-bill。DB Repo资本规则2028年初实施。",
+      "bullets": [
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB US Outlook：12月加息至4%+，SEP鹰派、维持1月与3月各加25bps",
+          "details": "DB：12月FOMC把联邦基金利率上调至4.00%以上，鹰派意外在点阵图：中位数显示2027年再加2次，加2次与3次的人数持平，且无人只预期1次；SEP同时把2027年核心PCE上调至2.7%、GDP上调至高于潜在、失业率4.2%，长期利率中位数区间较2022年累计上移约100bps至3.00%-4.00%，DB判断实际中性利率1.50%-1.75%。Warsh称金融状况\"正在收紧，但尚未紧\"，收紧集中在AI相关领域；Fed工作人员FCI-G一年窗口显示对来年GDP拖累约0.2pp。DB维持2027年1月、3月各加25bps，市场定价2027年累计约50bps。基线：Q4/Q4实际GDP由2026年2.9%降至2.0%，核心PCE 2.5%，失业率约4.2%；超大规模AI capex由约$1.0T增至约$1.4T。UST 10Y预计升至5.00%以上。",
+          "important": true
+        },
+        {
+          "actor": "JPM UST",
+          "actor_type": "Analyst",
+          "text": "JPM：曲线扭转陡峭化，10月外国净卖长债$22.8B创年内最大",
+          "details": "JPM：曲线扭转陡峭化，前端下行约3bps、长端小幅上行，股市持续疲弱；UST 2Y 4.69%（-4.4bps）、10Y 4.84%（-2.1bps）、30Y 5.24%（持平），2s10s 14.7bps。PPI后JPM把11月核心PCE mom预测由0.236%下调至0.213%；客户调查净多头降至17%、两个多月最低，中性占比升至8月以来最高，去风险幅度接近过去十年年末季节性均值的3倍，归因于AI capex放缓和财富效应减弱。10月TIC显示外国投资者净卖出长期美债$22.8B，为2025年10月以来最大，其中私人$20.9B、官方$2.5B；加拿大卖$50.8B、英国$24.5B。外国官方T-bill持有占比降至3.8%纪录低点、年内减持$110.8B，JPM预计2027年全年外国需求$550B。技术面：30Y正第三次测试5.15%-5.20%阻力区，上方看5.44%/5.52%/5.53%，下方看4.98%-4.99%。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB US Curve：2s10s近倒挂但不必报警，近端远期利差更有参考",
+          "details": "DB：2s10s已接近两年来最接近倒挂的位置，但倒挂本身不必报警：过去10次衰退前都有倒挂，可2020年、1990-91年、1973-75年触发因素都是外生冲击；2022年3月倒挂后已超4y未衰退，1965年12月倒挂后4y才衰退，1948年、1953年衰退前则没有倒挂，英国、法国信号更弱。更好的指标是近端远期利差（18mo远期3mo收益率减即期3mo），目前为37bps、比2s10s陡；且这轮抛售中市场仍在定价主要央行继续加息，不同于2018年末和2023年3月加息预期被迅速剔除。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：债务上限X-date约11月初预计10月解决，Fed RMP每月买$40B T-bill",
+          "details": "Citi：债务上限$41.1T，受限债务约$40.6T，剩约$500B发行空间，预计2月下半月生效，非常措施约$540B（G基金约$290B、CSRDF 6月约$150B），X-date约11月初、预计10月解决，风险偏向拖到2028年初。TGA从6月$910B降至8月$210B，准备金升至约$3.675T，Q3 T-bill净供给为负，SOFR/FF在Q3-27可能为零甚至转正；SERFFQ7、SERFFU7有价值，SERFFG7、SERFFH7接近公允。Fed RMP预计1月中至4月中每月购买$40B T-bill，债务上限解决后10月中至2028年1月中再临时购买$180B（每月$60B）平滑TGA重建；2027年净附息债供给比2026年少约$400B。资产负债表工作组可能推LCR改革、清算SRP，估计可降低国内银行准备金需求$200B-$600B。6月30日回购强制清算截止，多数参与者1-3月过渡，额外$1T清算量对SOFR定价影响约2-3bps。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB：回购-衍生品资本新规2028初实施，缓和期限错配惩罚",
+          "details": "Fed、FDIC、OCC敲定风险加权资本规则，2028年初实施，回购-衍生品净额的资本计量由两者敞口之和，改为回购、衍生品、扩展SA-CCR三者最大值与净敞口按期限比率MR加权；期限错配惩罚有所缓和但未取消，按ISDA样本假设回购对期货期限比80%，回购将成主要敞口。交叉保证金下资本成本仍高于无交叉保证金，但两腿成本更接近，降低了2027年6月30日回购强制清算的障碍，DB认为有利于美债市场韧性和基差交易流动性。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "DB",
+        "JPM",
+        "Citi"
+      ],
+      "date": "2026-12-16",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-flows-positioning-2026-12-15",
+      "topic": "卖方资金流/仓位",
+      "topic_tag": "earnings",
+      "title": "BofA：客户净流出$9.5B创10月以来最大；DB：网络攻击成2027头号风险",
+      "summary": "BofA客户流：SPX上周-3.2%，客户股票+ETF净流出约$9.5B，为10月以来最大；科技个股流出$5.31B为历史第三大。DB 2027全球市场调查：网络攻击以55%成为2027年市场稳定头号风险，与科技估值暴跌/AI热情消退并列。BofA全球仓位：YTD加仓电信+$62B、减半导体-$136.7B；11月继续卖AI Compute、转入AI Platforms。",
+      "bullets": [
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA客户流：上周净流出$9.5B创10月以来最大，科技个股流出$5.31B历史第三大",
+          "details": "上周SPX -3.2%，BofA客户股票+ETF净流出约$9.5B（个股-$9.1B、ETF-$0.5B），为10月以来最大；零售连续第9周卖出、绝对额创纪录，但按市值归一化仅历史第58位，未像以往逢低买入。机构6wk来首次净卖出，对冲基金连续第2周净卖出；卖大/中盘、买小/微盘（9月以来最大流入）。12月通常是零售税损卖出最多的月份，1月过去6y有5年流入；YTD个股-$122.7B、ETF+$78.9B。11个行业中8个被卖出，科技个股流出$5.31B为历史第三大绝对流出，可选消费-$1.57B、通信-$941M；房地产流入$764M居首，能源6wk来首次流入，公用事业连续第7周流入。ETF端科技ETF流入$319M最大、金融ETF流出$223M，股息ETF流入$434M创纪录；企业回购上周加速（科技主导），但52wk回购占SPX市值降至0.18%（2025年2月峰值0.42%）为2021年以来最低，4wk均值yoy -24%。",
+          "important": true
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB 2027调查：网络攻击55%成头号风险，与AI估值暴跌并列",
+          "details": "DB 2027全球市场调查中，网络攻击以55%得票率成为2027年市场稳定头号风险（去年对2026年仅7%、对2025年9%），与科技估值暴跌/AI热情消退（55%，进入2026年时57%）并列，另有10%担心AI冲击就业。传统宏观风险退居其后：债券收益率意外上升19%、粘性通胀迫使央行意外加息15%、美国硬着陆11%。DB提醒去年调查严重低估地缘：进入2026年时法国政治仅5%、能源基础设施遇袭约2%、中东显著升级约1%，后来都成为重大市场事件，2027年真正关键的风险可能不在当前前十。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA全球仓位：YTD加仓电信+$62B、减半导体-$136.7B，继续卖AI Compute转AI Platforms",
+          "details": "YTD全球长线基金加仓最多的是电信（+$62.0B）、减仓半导体（-$136.7B），11月延续：买电信+$12.4B、卖半导体-$9.6B，同时买软件+$14.8B、卖工业-$12.6B。区域上YTD加仓日本最多（+$57.5B），11月加欧洲+$10.2B、减EM-$2.1B。低配且三重动量为正的Under-owned Positives 11月跑赢Under-owned Negatives 1.7%、12mo跑赢10.8%，当前包括RCL、CNQ、EOG、CVE，负面组含RKLB、小米、VST、Rheinmetall。主题上继续卖AI Compute（-$9.2B）、转入AI Platforms（+$5.7B），12mo加仓最多为精准医疗$34.2B、储能$19.0B、网络安全$14.5B。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "RCL",
+        "CNQ",
+        "EOG",
+        "CVE",
+        "RKLB",
+        "VST"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "BofA",
+        "DB"
+      ],
+      "date": "2026-12-16",
+      "image_urls": []
+    },
+    {
+      "id": "kol-macro-market-2026-12-15",
+      "topic": "KOL观点",
+      "topic_tag": "macro-other",
+      "title": "KOL：美股反弹停滞50%回撤下方；Fed要\"故意弄坏\"；2027恐技术性衰退",
+      "summary": "多位KOL对宏观与美股分歧明显。Wallerstein：明年pain trade是Fed一直加到下半年。Derivatives Don：Fed会故意弄坏点什么，没有软着陆。Anna Wong：彭博经济2027 GDP预测1.7%处于华尔街低端。Warren Pies：SPX反弹在50%回撤位下方停滞，这是第8次回撤过半后又创新低。Yardeni：估值已低于2022，三重担忧过度悲观。Mark Minervini：本轮牛市已是1900年以来第五长，但中期选举后一年中位涨幅13.6%。",
+      "bullets": [
+        {
+          "actor": "Warren Pies",
+          "actor_type": "KOL",
+          "text": "SPX反弹卡在50%回撤位下方，1950以来仅7次回撤后跌到15%+",
+          "details": "标普反弹在50%回撤位下方停滞，这是第8次回撤过半后又创新低。1950年以来29次回调后反弹到50%回撤，22次后来创新高，7次跌到significant lows（超15%）。回调后Fed hiking又是关键因素。另：2027年可能是超大规模企业自由现金流的谷底，但它们已经筹到明年所需的大部分现金。",
+          "important": true
+        },
+        {
+          "actor": "Eric Wallerstein",
+          "actor_type": "KOL",
+          "text": "Wallerstein：明年pain trade是Fed加息到下半年",
+          "details": "明年的pain trade是名义GDP撑住、通胀粘性、Fed hiking一直到下半年（其他央行已暂停）；不确定股票、利率、信用或EM能否承受。",
+          "important": false
+        },
+        {
+          "actor": "Derivatives Don",
+          "actor_type": "KOL",
+          "text": "Derivatives Don：Fed会故意弄坏点什么，没有软着陆",
+          "details": "Fed会故意弄坏点什么，没有软着陆，软着陆意味着工作没完成；倒挂的（互换）曲线说明Fed愿意把工作做完，Fed不是想放慢增长，而是要打破制造过多货币的信用条件。NVDA尾盘两小时像是一个大卖家对很多买家；之后卖家似乎在低位全部抛出，卖完再回到该价位可能大涨。",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "Ed Bradford：原油暴跌和科技不稳，1月hike概率略降",
+          "details": "原油暴跌和科技股不稳，让1月hike概率略降。另：市场上信念太强；AI、利率、资本开支有很多种演变方式。",
+          "important": false
+        },
+        {
+          "actor": "Anna Wong",
+          "actor_type": "KOL",
+          "text": "Anna Wong：彭博经济2027 GDP预测1.7%，技术性衰退并不难",
+          "details": "2027年增长放缓、新冲击、Fed掉头，彭博经济2027年GDP预测1.7%，处于华尔街预测低端；和GS一样认为明年进入技术性衰退（连续两季负增长）并不难，但不是基准情景。",
+          "important": false
+        },
+        {
+          "actor": "Peter Berezin",
+          "actor_type": "KOL",
+          "text": "Berezin：央行开始加息约九个月后增长放缓",
+          "details": "历史上央行开始raising rates约九个月后增长放缓。",
+          "important": false
+        },
+        {
+          "actor": "全球宏观投研交易",
+          "actor_type": "KOL",
+          "text": "美债利差趋平倒挂+银行跑输示意放缓，Fed put消失是股市最差组合",
+          "details": "美债利差趋平下一步倒挂、银行股跑输，说明经济放缓；若通胀粘性超预期、Fed put消失，是对股市最差的组合。",
+          "important": false
+        },
+        {
+          "actor": "Yardeni QuickTakes",
+          "actor_type": "KOL",
+          "text": "Yardeni：三重担忧过度悲观，估值已低于2022，比NVDA到Enron是无知",
+          "details": "市场对三重担忧过度悲观（AI投资热潮骤停拖累经济；AI失控或被用来攻击金融体系；Fed过鹰引发金融危机和衰退），还有时间迎来圣诞行情，但图形显示可能还有下跌。估值已低于2022年，远没到互联网时代的投机程度，把英伟达比作Enron、Cisco是无知。2022年初金铜比在risk-on区间、DXY低于95、利率近0、通胀接近两位数、纳指距GFC已涨1440%；除了价格走势相似，和今天没有共同点。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "Constan：广义风险溢价约平均水平，未到超配",
+          "details": "按广义风险溢价衡量，资产现在大约处于平均水平；还没理由超配，可以在风险目标上，但增长和反增长资产要平衡。",
+          "important": false
+        },
+        {
+          "actor": "Julie Hyman",
+          "actor_type": "KOL",
+          "text": "美银FMS：情绪太好不像已见底，过去十年大底对应2-3%",
+          "details": "美银基金经理调查：情绪太好，不像已经见底；过去十年的大底都对应该指标降到2-3%。",
+          "important": false
+        },
+        {
+          "actor": "Ariel Hernandez",
+          "actor_type": "KOL",
+          "text": "Hernandez：不是激进short的位置，大家口头悲观但仓位在抄底",
+          "details": "论点：不是激进short的位置，都说情况很糟、大家很悲观，但仓位上人们在buying the dip。",
+          "important": false
+        },
+        {
+          "actor": "Mark Minervini",
+          "actor_type": "KOL",
+          "text": "Minervini：本轮牛市1900以来第五长；中期选举后一年中位涨13.6%",
+          "details": "两股历史力量信号相反，风险偏高，继续下跌是市场目前走的路径。本轮周期牛市已是1900年以来第五长；更长的四次里只有1923–1929、1990–1998年再多走了一年以上。进入总统周期最有利阶段：1950年以来中期选举后一年标普从未更低，中位涨幅13.6%。情绪足够悲观可支撑圣诞行情，但牛市年龄、警示信号和道指挑战11月低点意味着不能松懈。",
+          "important": false
+        },
+        {
+          "actor": "Lucas",
+          "actor_type": "KOL",
+          "text": "Lucas：价格与基本面脱节，预计明年创历史新高",
+          "details": "当前价格与基本面脱节，预计明年创历史新高。嘲笑抄底者的声音比以往回调更激烈；2018类比也只是再跌10%、之后反弹70%。数据中心唱空者只盯5-10%未获供电批准或无租户的项目，无租户通常发生在并网阶段之后。",
+          "important": false
+        },
+        {
+          "actor": "Master WU",
+          "actor_type": "KOL",
+          "text": "Master WU：SPX月线SMA20 6977已跌破，大底预计2026年底6520-50",
+          "details": "SPX月线SMA20 6977已有效跌破，下一个目标是前低6883；本轮回调大底预计在2026年底6520-50附近。",
+          "important": false
+        },
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "2030FY：OpenAI与Anthropic分叉；大模型会吃掉中间层",
+          "details": "从OpenAI的Skydive看，两家前沿实验室开始分叉：OpenAI偏多模态和computer use、走向To C，企业收入难做；Anthropic在企业端优势明显；机器人从业者评论称大模型会吃掉中间层小模型，但如果大模型越来越快、中间层可能被吞噬，运控仍是本质问题。To B与To C谁更快：API编码加按量收费的收入曲线像抛物线，To C用户是陡峭S曲线、卡点在ARPU；如果能蒸馏到小模型、部署在本地，更容易大规模采用。",
+          "important": false
+        },
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "JH：铜仓位拥挤会两头割，等需求怀疑见顶时全仓",
+          "details": "铜仓位拥挤可以理解，但最终会两头割；等需求怀疑见顶时全仓。",
+          "important": false
+        },
+        {
+          "actor": "Michael Pettis",
+          "actor_type": "KOL",
+          "text": "Pettis：中国房价跌4年仍贵，泡沫峰值或仅次于80年代日本",
+          "details": "中国房价跌了四年，城市住房相对本地收入仍比几乎所有国家贵，泡沫峰值可能仅次于1980年代日本，底部可能还要跌很多（Pettis，引Birdyword\"一线城市房价收入比只比西方最贵城市高50%\"）。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "SPX"
+      ],
+      "image_indexes": [
+        2,
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "KOL/Twitter"
+      ],
+      "date": "2026-12-16",
+      "image_urls": [
+        "/uploads/2026-12-16/0fd2ff72c9b0.jpg",
+        "/uploads/2026-12-16/514b309768cb.jpg"
+      ]
+    },
+    {
+      "id": "pce-nov-forecast-2026-12-15",
+      "topic": "11月PCE预测",
+      "topic_tag": "rates",
+      "title": "11月PCE卖方中位数：核心0.24%/3.4%，整体0.06%/3.7%",
+      "summary": "WSJ Nick Timiraos汇总20家卖方11月PCE预测：核心PCE中位数mom 0.24%、yoy 3.4%（上月0.29%/3.3%）；整体PCE中位数mom 0.06%、yoy 3.7%（上月0.32%/3.8%）。核心yoy小幅上行，整体yoy回落。",
+      "bullets": [
+        {
+          "actor": "Nick Timiraos / WSJ",
+          "actor_type": "新闻",
+          "text": "11月PCE中位数：核心0.24%/3.4%，整体0.06%/3.7%",
+          "details": "WSJ Nick Timiraos汇总20家卖方11月PCE预测：核心PCE中位数mom 0.24%、yoy 3.4%（上月0.29%/3.3%）；整体PCE中位数mom 0.06%、yoy 3.7%（上月0.32%/3.8%）。参与机构包括Barclays、BNP Paribas、Citi、Econvitals、Employ America、Goldman Sachs、Inflation Insights、Jefferies、JP Morgan、Moody's、Morgan Stanley、Oxford Economics、Nomura、Pantheon、Pinebrook、Renaissance Macro、Santander、SocGen、TD、Underlying Inflation；GS核心mom最低0.21%、Pinebrook最高0.28%。",
+          "important": true
+        },
+        {
+          "actor": "JPM UST",
+          "actor_type": "Analyst",
+          "text": "JPM PPI后下调11月核心PCE预测至0.213%",
+          "details": "PPI后JPM把11月核心PCE mom预测由0.236%下调至0.213%。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        4
+      ],
+      "importance": 2,
+      "sources": [
+        "WSJ",
+        "JPM"
+      ],
+      "date": "2026-12-16",
+      "image_urls": [
+        "/uploads/2026-12-16/505ec196565d.png"
+      ]
+    },
+    {
+      "id": "jpm-gtm-global-themes-2026-12-15",
+      "topic": "JPM GTM全球主题",
+      "topic_tag": "macro-other",
+      "title": "JPM GTM：欧防务+亚半导体领涨；欧日前十指数权重分散化",
+      "summary": "JPM Guide to the Markets：自2022/10/12市场底以来，欧洲航空航天与国防、亚洲半导体领涨全球主要主题，欧洲奢侈品落后。前十公司区域指数权重显示：美国前十占SPX 39%（市值$24.4T），EM 37%（$4.0T），欧元区29%（$2.0T），日本30%（$1.5T）；美国EM以科技为主，欧洲日本更分散于金融、工业、医疗等。",
+      "bullets": [
+        {
+          "actor": "JP Morgan Asset Management",
+          "actor_type": "Analyst",
+          "text": "GTM主题：欧防务与亚半导体领涨，欧奢侈品跌回起点",
+          "details": "JPM GTM主要全球投资主题（2022/10/12=100，total return, USD）：欧洲航空航天与国防（MSCI Europe Aerospace & Defense）与亚洲半导体（FactSet Market Indices Asia Semiconductors）领涨，欧洲奢侈品（MSCI Europe Textiles & Apparel & Luxury Goods）表现最弱、回到100附近。International DM Banks（MSCI EAFE Banks）约400+，Japan Value、U.S. Growth（Russell 1000 Growth）约200-250。10/12/2022为美股市场底，数据截至2026/12/14。",
+          "important": true
+        },
+        {
+          "actor": "JP Morgan Asset Management",
+          "actor_type": "Analyst",
+          "text": "GTM前十权重：欧日比美/EM分散，可对冲AI/科技集中",
+          "details": "JPM GTM区域指数前十公司权重：美国前十占SPX 39%（$24.4T），含Apple/NVDA/MSFT/Broadcom/Alphabet/Meta/Amazon/Tesla/Eli Lilly/Berkshire；EM 37%（$4.0T），含TSMC/Samsung/SK Hynix/MediaTek/Tencent/Alibaba/中建/HDFC/ICICI/Reliance；欧元区29%（$2.0T），含ASML/SAP/Allianz/Santander/BBVA/Siemens/Schneider/TotalEnergies/Iberdrola/Air Liquide；日本30%（$1.5T），含Advantest/Tokyo Electron/Toyota/Sony/三菱UFJ/三井住友/瑞穗/日立/Recruit/三菱商事。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0,
+        1
+      ],
+      "importance": 1,
+      "sources": [
+        "JPM Asset Management"
+      ],
+      "date": "2026-12-16",
+      "image_urls": [
+        "/uploads/2026-12-16/2b8db5167463.jpg",
+        "/uploads/2026-12-16/a144aa43eb03.jpg"
+      ]
+    },
+    {
+      "id": "carson-putcall-2026-12-15",
+      "topic": "情绪/Put-Call",
+      "topic_tag": "macro-other",
+      "title": "Carson：Put/Call 5日均值升至0.96，2024以来83分位",
+      "summary": "Carson Investment Research：CBOE总Put/Call 5日均值升至0.96，位于2024以来第83百分位，上周仅0.87（46分位）；12/15收盘1.05。SPX同期从高点下滑。",
+      "bullets": [
+        {
+          "actor": "Ryan Detrick / Carson",
+          "actor_type": "KOL",
+          "text": "Put/Call 5日均值升至0.96，2024以来83分位",
+          "details": "Carson Investment Research：S&P 500与CBOE Total Put/Call Ratio，5日均值0.96位于2024以来第83百分位，上周0.87（46百分位）；12/15/2026收盘1.05，5日均值0.96。SPX同期从约7500+高点回落至6800附近。",
+          "important": true
+        },
+        {
+          "actor": "Fidelity (Jurrien Timmer)",
+          "actor_type": "Analyst",
+          "text": "Fidelity 1998-2002类比：LTCM 1998 = tariff tantrum 2025",
+          "details": "Fidelity图表显示real SPX 1994-2002与当前real SPX（从1998 LTCM低点起指数化）走势类比，\"LTCM 1998 = tariff tantrum 2025\"；同图叠加CWRV implied yield 1434、ORCL 401、SOFTB 585、BBG high yield Telecom OAS 2202，暗示当前AI企业信用利差与世纪末电信利差的分叉。数据截至2026/12/13。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SPY",
+        "ORCL"
+      ],
+      "image_indexes": [
+        2,
+        3
+      ],
+      "importance": 1,
+      "sources": [
+        "Carson",
+        "Fidelity"
+      ],
+      "date": "2026-12-16",
+      "image_urls": [
+        "/uploads/2026-12-16/0fd2ff72c9b0.jpg",
+        "/uploads/2026-12-16/514b309768cb.jpg"
+      ]
+    },
+    {
+      "id": "other-2026-12-16",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "其他零散信息",
+      "bullets": [
+        {
+          "actor": "BofA Global Research",
+          "actor_type": "Analyst",
+          "text": "[BofA FMS黄金估值] BofA FMS：认为黄金高估的净占比急跌，金价仍在高位",
+          "details": "BofA Chart 35: Gold Valuation and Gold Price。FMS投资者认为黄金高估的净占比从近期高点（约+40%）急速回落到低位（红圈），而伦敦金价仍在$4000+/oz；历史上该指标从高位回落通常对应金价继续走强。",
+          "important": true
+        }
+      ],
+      "tickers": [
+        "GLD"
+      ],
+      "importance": 1,
+      "sources": [
+        "BofA Global Research"
+      ],
+      "date": "2026-12-16",
+      "image_urls": [
+        "/uploads/2026-12-16/51a75b66cf71.png"
+      ]
+    }
+  ]
+}
