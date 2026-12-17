@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  launchd job: daily Slack #summary → macro/theme ingest (READ-ONLY on Slack).
+
+  Runs scripts/daily_slack_summary.sh, which drives the :9222 debug Chrome to
+  read the company Slack #summary channel, routes posts by sender
+  (Shichong Cai→macro, Yijie He→theme), downloads their images, and replays the
+  Admin /api/upload → /api/ingest → /api/save requests. Images land in
+  public/uploads/{date}/; nothing is pushed to Notion. See memory slack-read-only.
+
+  Schedule: SAME fires as com.panoramichills.alphapai-to-notion (user 2026-12-17:
+  "和alphapai抓取同时做") — Tue–Sat at 08:05 / 08:25 / 08:45 / 09:15 BJT. The posts
+  lag one day; the python is idempotent via per-kind/-date markers, so the extra
+  fires are harmless retries and an already-published kind no-ops. Sun/Mon the
+  wrapper exits early. launchd Weekday: 1=Mon .. 6=Sat (0/7=Sun).
+
+  Install:
+    cp scripts/com.panoramichills.slack-summary.plist ~/Library/LaunchAgents/
+    launchctl load -w ~/Library/LaunchAgents/com.panoramichills.slack-summary.plist
+
+  Disable / remove:
+    launchctl unload -w ~/Library/LaunchAgents/com.panoramichills.slack-summary.plist
+    rm ~/Library/LaunchAgents/com.panoramichills.slack-summary.plist
+
+  Logs: ~/Library/Logs/slack-summary.{out,err}.log
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.panoramichills.slack-summary</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/future/us-stock-daily-summary/.claude/worktrees/awesome-hertz-8e0ae2/scripts/daily_slack_summary.sh</string>
+    </array>
+
+    <!-- Tue–Sat at 08:05, 08:25, 08:45, 09:15 Asia/Shanghai (mirrors alphapai). -->
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+        <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>25</integer></dict>
+        <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+        <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+        <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+        <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>25</integer></dict>
+        <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+        <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+        <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+        <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>25</integer></dict>
+        <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+        <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+        <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+        <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>25</integer></dict>
+        <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+        <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+        <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+        <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>25</integer></dict>
+        <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+        <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+    </array>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/future/Library/Logs/slack-summary.out.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/future/Library/Logs/slack-summary.err.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>KeepAlive</key>
+    <false/>
+</dict>
+</plist>

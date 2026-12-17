@@ -35,7 +35,7 @@ const MODEL_OPTIONS = [
   { value: 'claude-sonnet-4-6',  label: 'Sonnet 4.6 · 快 (~20-40s)' },
   { value: 'claude-haiku-4-5-20251001', label: 'Haiku 4.5 · 最快便宜' },
   { value: 'claude-opus-4-5',    label: 'Opus 4.5 (旧)' },
-  { value: 'claude-sonnet-4-5',  label: 'Sonnet 4.5 (旧)' },
+  // claude-sonnet-4-5 removed 2026-12-17: retired 2026-11-30 (404 not_found).
 ];
 
 const MODEL_LS_KEY = '__ingest_model_override';
