@@ -1147,20 +1147,19 @@ function AppBody() {
       </div>
 
       {/* ========== SECTION 6: THEME TRACKING ========== */}
-      <div className="section">
-        <div className="section-title">主题追踪 Theme Tracking</div>
-        {THEMES.length === 0 ? (
-          <div className="macro-empty">
-            暂无主题追踪 — 到 <code style={{ color: 'var(--gold)' }}>/admin</code> 添加
-          </div>
-        ) : (
+      {/* Theme is a Mon–Wed-only weekly section (user 2026-12-18); on days with
+          no theme the whole section is hidden rather than shown as an empty
+          placeholder. Add themes any day via /admin. */}
+      {THEMES.length > 0 && (
+        <div className="section">
+          <div className="section-title">主题追踪 Theme Tracking</div>
           <div className="theme-list">
             {THEMES.map((t, i) => (
               <ThemeCard theme={t} key={t.id || t.title || i} />
             ))}
           </div>
-        )}
-      </div>
+        </div>
+      )}
 
       {/* ========== SECTION 6.5: MACRO BRIEF — moved here (before Recap) ========== */}
       <div className="section">

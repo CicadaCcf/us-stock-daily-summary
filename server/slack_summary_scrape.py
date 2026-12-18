@@ -76,42 +76,38 @@ def log(*a):
     print(f"[{datetime.datetime.now():%Y-%m-%d %H:%M:%S}]", *a, flush=True)
 
 
-# The posts lag the report by one day (user 2026-12-17: "我们是滞后一天发的"):
-# a post tagged <Macro发言 12/15> is filed under folder 2026-12-16. So the
-# folder date is the tag's covered date + LAG_DAYS.
-LAG_DAYS = 1
+def latest_market_folder() -> str:
+    """The folder macro/theme must land in: the most recent src/data/{date}
+    that has market.json.
+
+    This is the authoritative anchor — NOT the post's <...> tag. The frontend
+    derives its date list from market.json (src/data/index.js), so the day the
+    dashboard shows as "current" is exactly the newest market-bearing folder,
+    and that is where the manual process always filed macro (macro has always
+    coexisted with market in the same folder). A tag-derived date does NOT work:
+    Shichong Cai's tag lag is inconsistent (seen both tag == folder and
+    tag == folder − 1), so a `tag + 1` rule put 2026-12-18's macro on a folder
+    with no market, where the dashboard couldn't show it (the bug the user hit
+    2026-12-18). daily_update runs ~05:30 BJT, before this job, so the newest
+    market folder is fresh each morning. Falls back to the newest data folder,
+    then today."""
+    data = ROOT / "src" / "data"
+    folders = [p.name for p in data.glob("20*-*-*")
+               if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)]
+    with_market = sorted(f for f in folders if (data / f / "market.json").exists())
+    if with_market:
+        return with_market[-1]
+    return sorted(folders)[-1] if folders else datetime.date.today().isoformat()
 
 
-def latest_data_folder() -> str:
-    """Most recent existing src/data/{date} folder — what daily_update last
-    produced. Used only as a fallback when a post has no <... MM/DD> tag."""
-    dates = sorted(p.name for p in (ROOT / "src" / "data").glob("20*-*-*")
-                   if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name))
-    return dates[-1] if dates else datetime.date.today().isoformat()
-
-
-def parse_folder_date(text: str, fallback: str) -> str:
-    """Folder NY date for a post = its tag's covered date + LAG_DAYS.
-    Reads a `<... 12/15>` or `<... 12/13-12/15>` tag (LAST M/D wins — a Monday
-    post covering a weekend range lands on the trading day it's published for).
-    Year inferred from `fallback` with a Dec→Jan wrap guard. No tag → fallback
-    (already a real folder date), returned as-is (no lag applied)."""
+def covered_tag(text: str):
+    """The post's `<... MM/DD>` tag (the session it discusses), for a sanity log
+    only — never to choose the folder (see latest_market_folder)."""
     m = re.search(r"<([^>]*)>", text or "")
     if not m:
-        return fallback
+        return None
     md = re.findall(r"(\d{1,2})\s*/\s*(\d{1,2})", m.group(1))
-    if not md:
-        return fallback
-    mm, dd = md[-1]
-    fb_year = int(fallback[:4])
-    try:
-        cand = datetime.date(fb_year, int(mm), int(dd))
-    except ValueError:
-        return fallback
-    fb = datetime.date.fromisoformat(fallback)
-    if (cand - fb).days > 180:  # tag is last year's (e.g. fb Jan, tag Dec)
-        cand = cand.replace(year=fb_year - 1)
-    return (cand + datetime.timedelta(days=LAG_DAYS)).isoformat()
+    return "/".join(md[-1]) if md else None
 
 
 # --------------------------------------------------------------------------
@@ -325,7 +321,7 @@ async def main_async(args):
         return 2
 
     want = {"macro", "themes"} if args.kind == "both" else {args.kind}
-    fallback_date = args.date or latest_data_folder()
+    target_date = args.date or latest_market_folder()
 
     # One playwright scope owns the whole flow so `page` stays alive for the
     # image downloads that follow the read.
@@ -350,8 +346,20 @@ async def main_async(args):
 
         MARKER_DIR.mkdir(parents=True, exist_ok=True)
         rc = 0
+        mirrored: list[tuple[str, str]] = []  # (kind, date) saved → mirror to Notion
         for kind, row in chosen.items():
-            date = args.date or parse_folder_date(row["text"], fallback_date)
+            date = target_date  # anchored to the latest market folder, not the tag
+            # Theme (主题追踪) only belongs in the Mon–Wed report (user 2026-12-18:
+            # "sync 只在周一到周三的周报体现，其他的不用"). The report's weekday is
+            # the market/NY date shown in the title, so gate on target_date's
+            # weekday: Mon=0, Tue=1, Wed=2; Thu/Fri/weekend → skip theme entirely.
+            if kind == "themes" and datetime.date.fromisoformat(date).weekday() > 2:
+                wd = datetime.date.fromisoformat(date).strftime("%A")
+                log(f"  themes {date} ({wd}): theme is Mon–Wed only — skip")
+                continue
+            tag = covered_tag(row["text"])
+            if tag:
+                log(f"  ({kind} tag says {tag}; filing to market folder {date})")
             marker = MARKER_DIR / f".published_{kind}_{date}"
             if marker.exists() and not args.force and not args.dry_run:
                 log(f"  {kind} {date}: marker exists, skip (use --force)")
@@ -367,9 +375,26 @@ async def main_async(args):
                 if saved:
                     marker.touch()
                     log(f"  wrote {saved} (marker written)")
+                    mirrored.append((kind, date))
             except Exception as e:
                 log(f"  ERROR ({kind} {date}): {e}")
                 rc = 1
+
+        # Mirror the classified macro/theme into the "Daily Summary" Notion page
+        # (宏观日览 / Theme sub-toggles, text only). Done AFTER the loop so the
+        # proxy env it sets for api.notion.com never routes the localhost ingest
+        # calls above. A Notion failure is logged but never fails the dashboard
+        # write (the archive is secondary). --no-notion skips it.
+        if mirrored and not args.dry_run and not args.no_notion:
+            try:
+                from dashboard_to_notion import push as notion_push
+                for kind, date in mirrored:
+                    try:
+                        notion_push(date, {kind})
+                    except Exception as ne:
+                        log(f"  [warn] Notion mirror failed ({kind} {date}): {ne}")
+            except Exception as ie:
+                log(f"  [warn] Notion mirror unavailable: {ie}")
         return rc
 
 
@@ -381,6 +406,8 @@ def main():
     ap.add_argument("--base", default=DEFAULT_BASE, help="vite dev server (ingest API)")
     ap.add_argument("--scrolls", type=int, default=6, help="viewport scroll-ups to load history")
     ap.add_argument("--force", action="store_true", help="ignore today's marker")
+    ap.add_argument("--no-notion", action="store_true",
+                    help="skip mirroring macro/theme into the Daily Summary Notion page")
     ap.add_argument("--dry-run", action="store_true", help="read + print, write nothing")
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
