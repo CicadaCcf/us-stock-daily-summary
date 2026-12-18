@@ -1,0 +1,412 @@
+{
+  "topics": [
+    {
+      "id": "fed-speakers-dec17",
+      "topic": "美联储官员发言",
+      "topic_tag": "fed",
+      "title": "12月FOMC后官员沟通整体偏鹰，Bowman唯一鸽派",
+      "summary": "12月FOMC后多数美联储官员态度偏鹰，不为金融条件收紧与AI资产重估所动，市场定价1月加息概率超80%。Bowman是唯一明显偏鸽声音，认为金融条件已显著收紧、不再支持增长。Williams、Waller、Musalem等主张明年仍需多次加息。",
+      "bullets": [
+        {
+          "actor": "Bowman",
+          "actor_type": "Central-Bank",
+          "text": "Bowman：金融条件显著收紧、不再是增长顺风",
+          "details": "Bowman：核心PCE同比3.4%、整体3.7%，能源与SI建设推高，金融条件显著收紧，不再是增长顺风，数据中心融资与SI估值是金融稳定风险，紧缩或加剧；更关注通胀上行风险，但能源价格回落、通胀或快速消退，再次加息前要观察条件，要给能源市场时间调整。Bowman是唯一明显偏鸽声音，追踪11月核心PCE yoy 3.4%。",
+          "important": true
+        },
+        {
+          "actor": "Williams",
+          "actor_type": "Central-Bank",
+          "text": "Williams：明年还有一些紧缩，称回调是健康重估",
+          "details": "Williams预计明年\"还有一些\"紧缩，通胀推迟一年到2029年才回2%，2027年GDP和通胀均2.5%，失业率2028年降至3.75%；称市场回调是健康重估。El-Erian称Williams表态强化判断：像2018年末到2019年初那样因市场脆弱而转向看起来不太可能。",
+          "important": false
+        },
+        {
+          "actor": "Waller / Musalem",
+          "actor_type": "Central-Bank",
+          "text": "Waller、Musalem主张明年几次加息",
+          "details": "Waller称回调是资本主义本质，主张明年\"几次\"加息，称12月只加25bps是因SEP已足够鹰；Musalem认为收紧尚不充分、核心通胀近3.5%、政策仍偏宽松。Cook和Musalem认为收紧尚不充分，与Warsh\"难以称金融条件紧缩\"一致。",
+          "important": false
+        },
+        {
+          "actor": "Goolsbee",
+          "actor_type": "Central-Bank",
+          "text": "Goolsbee警告可能落后于曲线",
+          "details": "Goolsbee警告可能落后于曲线。",
+          "important": false
+        },
+        {
+          "actor": "Deutsche Bank",
+          "actor_type": "Analyst",
+          "text": "DB维持1月、3月各加25bps，市场定价1月加息超80%",
+          "details": "DB维持1月、3月各加25bps，市场定价1月加息概率超80%、明年夏天终端利率4.6%；DB预测2027年GDP 2.0%（Q4/Q4）、核心PCE 2.5%，联邦基金利率2027年4.63%、2028Q4 3.88%。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Deutsche Bank"
+      ],
+      "date": "2026-12-17",
+      "image_urls": []
+    },
+    {
+      "id": "trump-china-chips-taiwan-dec17",
+      "topic": "特朗普对华政策/芯片出口",
+      "topic_tag": "policy",
+      "title": "特朗普称愿向中国出口更多芯片，重申对台政策不变",
+      "summary": "特朗普接受路透专访称美国对台政策不变、不支持台湾地区领导人主张，愿向中国出口更多非顶级芯片，双方同意半导体领域互利合作。中方亦通报特朗普称美方愿向中国出口更多芯片。参院情报委与众院民主党人分别就技术流华情报和AI监管发力。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "特朗普：对台政策不变，愿向中国出口更多芯片",
+          "details": "特朗普接受路透专访：美国对台政策不变，不支持台湾地区领导人的主张和行为；愿向中国出口更多芯片，双方同意在半导体领域互利合作；双方就日本和朝鲜半岛交换意见。与习谈到黄（黄仁勋）的事，对方觉得可惜，习很尊重黄；愿合作非顶级芯片；称习对AI护栏有意，两国再定是一起做、分开做还是不做。",
+          "important": true
+        },
+        {
+          "actor": "中方",
+          "actor_type": "Foreign-Gov",
+          "text": "中方通报：特朗普称美方愿向中国出口更多芯片",
+          "details": "中方通报：特朗普称美方愿向中国出口更多芯片，双方同意芯片合作。",
+          "important": false
+        },
+        {
+          "actor": "参议院情报委员会",
+          "actor_type": "US-Congress",
+          "text": "参院情报委向国家情报总监索要技术流华情报",
+          "details": "参院情报委向国家情报总监索要2020年以来技术流华情报。",
+          "important": false
+        },
+        {
+          "actor": "众议院民主党人",
+          "actor_type": "US-Congress",
+          "text": "66名众院民主党人要求设两院AI联合委员会",
+          "details": "66名众院民主党人要求设两院AI联合委员会；Pallone宣布召开前沿AI CEO听证。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "路透"
+      ],
+      "date": "2026-12-17",
+      "image_urls": []
+    },
+    {
+      "id": "nvidia-lutnick-chips-dec17",
+      "topic": "英伟达/美国芯片监管",
+      "topic_tag": "policy",
+      "title": "英伟达遭多方调查，Lutnick被曝对芯片流华监管不力",
+      "summary": "传美国政府将宣布持有英伟达9.9%股份（未证实）。WSJ曝Lutnick多次被本部门官员警告英伟达先进芯片非法流入中国，纽约州总检察长James办公室向英伟达发出传票。FT曝Lutnick曾致电韩国总统李在明索要三星15%股份引发大怒。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "WSJ：Lutnick多次被警告英伟达芯片非法流入中国",
+          "details": "WSJ：Lutnick及其亲信自去年起多次被本部门官员警告英伟达先进芯片非法流入中国，多人称Lutnick作为有限，负责监控的数十人被裁；Lutnick团队否认。",
+          "important": true
+        },
+        {
+          "actor": "美国政府",
+          "actor_type": "US-Executive",
+          "text": "传美国政府将宣布持有英伟达9.9%股份（未证实）",
+          "details": "传美国政府将宣布持有英伟达9.9%股份（未证实）。",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT：纽约州总检察长向英伟达发出传票",
+          "details": "NYT：三名知情人士称纽约州总检察长James的办公室11月向英伟达发出传票，索要高管与白宫等部门的通信，英伟达尚未答复。",
+          "important": false
+        },
+        {
+          "actor": "FT",
+          "actor_type": "新闻",
+          "text": "FT：Lutnick曾致电李在明索要三星15%股份",
+          "details": "FT：Lutnick去年峰会前致电韩国总统李在明，称美国政府想要三星15%股份；据FT李在明大怒，一度考虑取消访美。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "WSJ",
+        "FT",
+        "NYT"
+      ],
+      "date": "2026-12-17",
+      "image_urls": []
+    },
+    {
+      "id": "iran-strait-tankers-dec17",
+      "topic": "伊朗/霍尔木兹地缘",
+      "topic_tag": "geo",
+      "title": "伊拉克领海油轮遇袭，以美讨论共同应对伊朗",
+      "summary": "伊拉克政府称多艘船在伊拉克领海遭伊朗无人机袭击，巴士拉装油泊位附近油轮起火。以色列防长Liberman与Hegseth通话讨论共同应对伊朗威胁。霍尔木兹附近第二艘卡塔尔LNG船遇袭，支撑油气风险溢价。",
+      "bullets": [
+        {
+          "actor": "伊拉克政府",
+          "actor_type": "Foreign-Gov",
+          "text": "伊拉克领海多艘船遭伊朗无人机袭击，油轮起火",
+          "details": "伊拉克政府称多艘船在伊拉克领海遭伊朗无人机袭击，画面显示巴士拉装油泊位附近一艘油轮起火。霍尔木兹附近第二艘卡塔尔LNG船遇袭支撑风险溢价。",
+          "important": true
+        },
+        {
+          "actor": "以色列防长Liberman",
+          "actor_type": "Foreign-Gov",
+          "text": "以色列防长与Hegseth通话讨论共同应对伊朗",
+          "details": "以色列防长Liberman与Hegseth通话，讨论共同应对伊朗威胁；Liberman称双方讨论\"deny the Iranian regime nuclear and other strategic capabilities\"。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-17",
+      "image_urls": []
+    },
+    {
+      "id": "ai-infra-capex-dec17",
+      "topic": "AI基建/超大厂",
+      "topic_tag": "ai",
+      "title": "AWS重申40%增长，数据中心供应链瓶颈凸显",
+      "summary": "Amazon CEO重申AWS 2027、2028年收入各增40%，认为未来十到二十年年收入将超万亿美元。Apollo数据显示数据中心建设面临严重供应链瓶颈，发电机、变压器交期长达14-26个月。Google Workspace AI新条款将于2027年2月生效。",
+      "bullets": [
+        {
+          "actor": "Amazon CEO",
+          "actor_type": "Corporate",
+          "text": "AWS 2027、2028年各增40%，未来年收入将超万亿",
+          "details": "Amazon CEO重申AWS 2027、2028年收入各增40%；按现在约$185 billion的年化收入，2027、2028年各增40%；认为AWS未来十到二十年年收入会\"over a trillion dollars\"。",
+          "important": true
+        },
+        {
+          "actor": "Apollo",
+          "actor_type": "Analyst",
+          "text": "数据中心建设面临严重供应链瓶颈",
+          "details": "Apollo数据：数据中心建设面临显著供应链瓶颈，关键设备与材料交期（月）：铜线1-2、铝1-2、配电盘2-3、开关柜LV 8-14、开关柜MV 9-15、UPS 8-10、发电机14-23、垫装变压器16-26。来源：Cushman & Wakefield（Data Center Construction Cost Guide 2026）。",
+          "important": false
+        },
+        {
+          "actor": "Google",
+          "actor_type": "Corporate",
+          "text": "Google Workspace AI新条款2027年2月生效",
+          "details": "Google Workspace AI新条款：2027年2月1日起外部agent须走Google的MCP/CLI，数据衍生物30天删除。",
+          "important": false
+        },
+        {
+          "actor": "Charles Schwab",
+          "actor_type": "Corporate",
+          "text": "Schwab thinkorswim平台宕机",
+          "details": "Schwab交易平台thinkorswim周三宕机；交易员称Charles Schwab全天故障、TOS平台中断，有人建议分散券商风险。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "AMZN",
+        "GOOGL",
+        "SCHW"
+      ],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "Apollo",
+        "Cushman & Wakefield"
+      ],
+      "date": "2026-12-17",
+      "image_urls": [
+        "/uploads/2026-12-17/dd2b62d14308.jpg"
+      ]
+    },
+    {
+      "id": "kol-views-dec17",
+      "topic": "KOL观点",
+      "topic_tag": "macro-other",
+      "title": "KOL：加息路径、通胀扩散、挤空反弹与MSTR争议",
+      "summary": "多位KOL讨论Fed加息路径、通胀扩散、半导体挤空反弹的可持续性。Jurrien Timmer与Danny Dayan认为再加息合理、通胀在扩散。JH指出反弹靠少数半导体挤空、信用在恶化。Constan与Nick G.看空MSTR。",
+      "bullets": [
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "JH：反弹靠少数半导体挤空，信用在恶化",
+          "details": "JH：反弹靠少数半导体挤空，信用在恶化，降低了总敞口；截至12/8，对冲基金基本回补约$9B NQ净空头，非交易商仍净多约$48B；3m NQ融资利率8-mo low，9月以来首次低于SPX，科技杠杆需求减弱，挤空燃料少、多头供给多；NQ反弹时金属跌、收益率升、美元升，套息货币重挫，BTC/ETH不反弹；IG到HY利差都在走阔，含超大厂篮子。",
+          "important": true
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "Timmer：Fed再加两次合理，目前只在偏低中性水平",
+          "details": "Jurrien Timmer：Fed再加两次合理，目前只在偏低的中性水平，通胀在3字头、r-star约1.5%，中性利率约4.5%；市场预期未来几个月再加两次。",
+          "important": false
+        },
+        {
+          "actor": "Danny Dayan",
+          "actor_type": "KOL",
+          "text": "Dayan：油价下跌不给Fed减压，通胀在扩散",
+          "details": "Danny Dayan：油价下跌不会给Fed减压，通胀在扩散，核心PCE一年前2.7%、开战前3.1%、现在3.3%；失业率4%时油价下跌等于给消费者减税，钱会花在别处，和2023年一样。",
+          "important": false
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "Elliott：短端利率市场与跨市场现实脱节",
+          "details": "Bob Elliott：短端利率市场与跨市场现实脱节，短端计入鹰派的新年，但几乎所有其他市场走弱、美元上涨，说明这个定价与宏观条件越来越不一致。",
+          "important": false
+        },
+        {
+          "actor": "Diane Swonk",
+          "actor_type": "KOL",
+          "text": "Swonk：消费者bending not breaking，通胀扩散是红旗",
+          "details": "Diane Swonk：消费者\"bending, not breaking\"，需求有韧性但通胀在扩散，对Fed是红旗。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "Constan：超大厂已募足明年资金不足以构成利好",
+          "details": "Andy Constan：论超大厂\"已募足明年资金\"不足以构成利好，Warren Pies称2027年可能是超大厂FCF低谷，但已募集明年所需大部分现金，含义：1）半导体2027预期基本没问题 2）对Fed通胀缓解有限；Constan反问：看FCF预测，谁在付这些现金流、开支怎么融资；不理解这个问题只想买股票就随意。",
+          "important": false
+        },
+        {
+          "actor": "Lance Breitstein",
+          "actor_type": "KOL",
+          "text": "Breitstein：NVDA情绪正常化本身可能推高NVDA",
+          "details": "Lance Breitstein：半导体和大盘像要反弹，拖后腿的是NVDA，情绪正常化本身就可能推高NVDA；做多ANT、做空其他可能也进入最后阶段。",
+          "important": false
+        },
+        {
+          "actor": "Andy Constan",
+          "actor_type": "KOL",
+          "text": "Constan：MSTR应进历史垃圾箱、卖BTC回购",
+          "details": "Andy Constan：MSTR的债务、股权和优先股合计只值其BTC加现金的92%，应卖BTC回购右侧资本；IBIT不稀释、不付昂贵借贷成本，MSTR应进\"历史垃圾箱\"。",
+          "important": false
+        },
+        {
+          "actor": "Nick G.",
+          "actor_type": "KOL",
+          "text": "Nick G.：目标MSTR $46.76，MSTR/IBIT回到2.07",
+          "details": "Nick G.：加密社群是最大的\"斯德哥尔摩综合征\"；目标MSTR $46.76、MSTR/IBIT回到2.07，\"Getting close\"。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "THE SHORT BEAR：超大厂借钱成本接近美国政府",
+          "details": "THE SHORT BEAR新文\"The Cheapest Money in AI\"：超大厂借钱成本接近美国政府，新云厂商约为三倍，且越来越多借用Meta、微软的信用；信用市场比股市提前数周定价。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "MSTR",
+        "IBIT"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-17",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-views-dec17",
+      "topic": "卖方观点",
+      "topic_tag": "macro-other",
+      "title": "卖方：后周期压力、金融条件收紧与加息路径分歧",
+      "summary": "GS、JPM、BofA、MS、Citi、DB等多家卖方研判后周期压力、金融条件收紧与Fed加息路径。GS称后周期压力显现、偏好债券对冲，JPM称衰退概率隐含40-45%，BofA Global Wave已见顶，MS与Citi对加息路径看法分歧。",
+      "bullets": [
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：后周期压力显现，偏好债券对冲与尾部对冲",
+          "details": "GS Cross-Asset：后周期压力已显现、市场定价大幅转向悲观，组合需更平衡、更多对冲，债券应提供大部分平衡。AI capex 2027年仍正增长但增速见顶，SPX盈利占GDP创纪录；自9月以来美国金融条件收紧约100bps+（Fed已加息两次、市场再定价约两次），鹰派定价在2027年春季前仍将压制市场，\"Fed看跌期权\"更加价外；TIPS全期限实际收益率超2.5%，偏好美国利率腹部及更长端；股票内部平衡来自印度、英国及电信公用事业，外汇做空AUD/JPY、ILS/INR作增长对冲，预计Fed到1月结束加息。",
+          "important": true
+        },
+        {
+          "actor": "JPMorgan",
+          "actor_type": "Analyst",
+          "text": "JPM：股票与基本金属隐含美国衰退概率40-45%",
+          "details": "JPM Flows & Liquidity：周期股大幅回撤后，股票和基本金属隐含美国衰退概率约40%-45%，高于Blue Chip共识26%；XLF流通份额降至2024年中以来最低，EUFN回吐全部2025年买入；价格型金融条件明显收紧（美国+1.1降至-1.7、欧元区+0.4降至-1.3，类似2018年），但数量型指标仍有韧性：美国银行贷款yoy 7.9%，HG 11月净发行$127B创纪录、YTD约$1T（同比多约60%），美国M2代理2026年约$1.61T；季末再平衡潜在净买入由约$100B上调至$140B，为1Q25以来最强；加密仓位极端看空，现货BTC ETF 11月创最大月度流出，CTA动量信号跌破-2为历史最低。",
+          "important": false
+        },
+        {
+          "actor": "BofA Global Quant",
+          "actor_type": "Analyst",
+          "text": "BofA：Global Wave已见顶，指向全球周期下行",
+          "details": "BofA Global Quant：Global Wave已见顶、指向全球周期下行，主要因盈利修正走弱和信用利差走阔；历史上下行期平均持续13mo。但替代指标仍稳健：2026/2027年全球EPS预测增速36.2%/17.4%，Global News Pulse 41%；网络安全主题过去6mo涨65%、YTD表现最佳，盈利修正比率2.75为22个主题最高；全球Long Only今年转向防御，加仓电信+$62B、减持半导体-$136.7B，区域上加仓日本、减持美国。",
+          "important": false
+        },
+        {
+          "actor": "BofA Sector Specialists",
+          "actor_type": "Analyst",
+          "text": "BofA销售：客户录得10月以来最大美股流出",
+          "details": "BofA Sector Specialists销售评论：最新一周BofA客户录得10月以来最大美股流出，零售创纪录抛售且连续第9周卖出，机构和对冲基金同步减仓；科技、可选消费、通信卖出最重，房地产、能源、公用事业流入，股息ETF创纪录流入；本周零售日均净卖较上周再大20%；Short Analytics称Fed会议后空头悄然加码；货币市场定价1月FOMC加息20bps、至2027年6月累计50bps，经济学家上调11月核心PCE至mom 0.25%，DXY升至2025年4月以来最高；能源台：Brent $83.75、WTI $76.50企稳四个月低点附近，周跌约6.7%，API原油去库1.4M桶，TTF跌破€70/MWh，欧洲库存57%远低于五年均值77%。",
+          "important": false
+        },
+        {
+          "actor": "Morgan Stanley US Consumer",
+          "actor_type": "Analyst",
+          "text": "MS：实际消费增速2027年放缓至2.0%，预计1/3/4月各加25bps",
+          "details": "MS US Consumer：实际消费增速从2026年2.5%放缓至2027年2.0%、集中在上半年，2028年回升至2.3%；财富效应过去四季度贡献约0.4pp；劳动力市场低招聘低裁员，月均新增约35K、低于盈亏平衡约50K，年底失业率4.3%，名义工资从3.9%放缓至约3.0%；高AI暴露职业失业率较周期条件高约50bps；整体PCE从2026年3.8%降至2027年2.3%、核心从3.2%降至2.6%，但预计Fed 1月、3月、4月各加25bps至4.75%-5.00%；SNAP/Medicaid削减拖累明年消费20bps；2027年房价+1.7%、按揭7.0%-7.25%。",
+          "important": false
+        },
+        {
+          "actor": "Citi US Daily",
+          "actor_type": "Analyst",
+          "text": "Citi：Fed正在过度收紧，最终需降息",
+          "details": "Citi US Daily：据PPI把核心PCE mom预测上调至0.24%，但当天UST收益率随股市下跌走低，市场越来越接受Citi观点：Fed正在过度收紧、最终需降息；官员点阵图指向明年加息2-3次，但2027H2已定价约15bps降息；利率敏感部门已疲弱，AI投资是2026年增长关键支撑，金融条件收紧后下行风险上升；基准为1月加25bps，6月、9月、11月各降25bps。",
+          "important": false
+        },
+        {
+          "actor": "MS Metals",
+          "actor_type": "Analyst",
+          "text": "MS金属：投资者等待美元见顶与Fed鹰派见顶",
+          "details": "MS Metals：投资者对金属普遍缺乏强观点，等待美元见顶和Fed鹰派见顶；DXY从1月98升至近106，净多仓处五年区间97百分位，外汇团队认为可能升至107-108；MS经济学家预计2028年Q2降息前还有三次加息；AI关联最强的铜、锡、银自10月中以来表现最差；Gold已吸收较多利空：COMEX净多从8月末243K手降至160K手，澳洲央行9月底以来卖出36t、哈萨克斯坦14t、波兰达700t目标后或暂停；约400t ETF黄金买入价高于现价存清算风险；铜三季度净现金成本qoq +11%；铝2027年过剩为共识，印尼供应增950kt、全球盈余约850kt；铁矿Simandou 2027年出货65Mt、中国钢材产量-2.8%。",
+          "important": false
+        },
+        {
+          "actor": "老虎证券",
+          "actor_type": "Analyst",
+          "text": "老虎证券：DXY突破106，美元走强主要反映避险",
+          "details": "老虎证券US Morning销售点评：DXY大涨突破106（106.32），期货对2027年加息预期降至仅1.5次、比点阵图少0.5次，长端利率走低；用AI量化认为当前美元走强主要反映风险偏好下降和避险而非利率联动，未来3mo美元方向五五开；风险资产进入避险状态但悲观情绪未达历史极端，短期反弹可期、中期反转仍需确认，即可加仓但不追；SpaceX与Anthropic上市后分析师目标价溢价分别为40%、23%。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [
+        0,
+        1,
+        2
+      ],
+      "importance": 3,
+      "sources": [
+        "Goldman Sachs",
+        "JPMorgan",
+        "BofA",
+        "Morgan Stanley",
+        "Citi",
+        "老虎证券"
+      ],
+      "date": "2026-12-17",
+      "image_urls": [
+        "/uploads/2026-12-17/a2bb39ba8c15.jpg",
+        "/uploads/2026-12-17/6d31f0fbecc6.png",
+        "/uploads/2026-12-17/3db107a8d963.png"
+      ]
+    }
+  ]
+}
