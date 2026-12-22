@@ -1,0 +1,400 @@
+{
+  "topics": [
+    {
+      "id": "nvidia-megaspeed-export-probe-dec18",
+      "topic": "英伟达/Megaspeed 出口管制调查",
+      "topic_tag": "policy",
+      "title": "Lutnick 作证指英伟达案，参院银行委传董事长作证",
+      "summary": "商务部长 Lutnick 在参院银行委作证，将 Megaspeed 列名拖延归咎于 Bessent 和 Greer，预计 Alice Huang 及其同伙 Kang Wei 很快被起诉。参院银行委将要求英伟达董事长及三名董事公开作证，DOJ 不排除刑事指控。",
+      "bullets": [
+        {
+          "actor": "Lutnick",
+          "actor_type": "US-Executive",
+          "text": "Lutnick 作证归咎 Bessent、Greer 拖延列名 Megaspeed",
+          "details": "商务部长 Lutnick 在参院银行委公开作证：Megaspeed 拖延归咎 Bessent、Greer，称预计 Alice Huang 及其同伙 Kang Wei 将很快被起诉；被问是否经司法部同意时称只清过自己那句「我预计」；称国务院 9 月提议列 Megaspeed，Bessent、Greer 到 11 月中才同意；称 Bessent 在电视上说商务部负责「是错的」；称英伟达私下禁售名单与公开实体清单法律效果相同，不认为黄知道走私；黄的事「可疑、值得调查」但不认为应起诉。",
+          "important": true
+        },
+        {
+          "actor": "参院银行委",
+          "actor_type": "US-Congress",
+          "text": "参院银行委将传英伟达董事长及三名董事作证",
+          "details": "参院银行委将要求英伟达董事长、三名董事及 Kessler 公开作证，委员会主席 Scott 和首席民主党人 Warren 拟于周四联名提出，对象为董事长 Harvey Jones 和三名负责出口管制监督的董事。",
+          "important": false
+        },
+        {
+          "actor": "DOJ Blanche",
+          "actor_type": "US-Executive",
+          "text": "DOJ 不排除英伟达案刑事指控",
+          "details": "DOJ 的 Blanche 不排除英伟达案出现刑事指控：\"I haven't said there is no national security problem here\"；仍称英伟达是\"a good corporate citizen\"，但承认 CEO 的行为可能损害了国家安全。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "fed-warsh-trump-dec18",
+      "topic": "美联储/Warsh 新制度",
+      "topic_tag": "fed",
+      "title": "Trump 不满 Fed，Warsh 或取消点阵图，施压 Williams 退休",
+      "summary": "Trump 重申不满 Fed 不帮降低偿债成本、对 Warsh「so far 失望」。Bowman 称点阵图是干扰、不反对取消利率预测，Bessent 批 Fed 过度看后视镜。WSJ 称华尔街资深人士曾敦促 Warsh 推动纽约联储主席 Williams 提前退休。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump 重申不满 Fed，对 Warsh 任主席后「so far 失望」",
+          "details": "Trump 接受 Bartiromo 采访重申不满 Fed 不帮忙降低偿债成本；对 Warsh 任主席后\"so far 失望\"。",
+          "important": true
+        },
+        {
+          "actor": "Bowman",
+          "actor_type": "Central-Bank",
+          "text": "Bowman 称点阵图是干扰，不反对取消利率预测",
+          "details": "Bowman 称点阵图是\"干扰\"，不反对取消利率预测。",
+          "important": false
+        },
+        {
+          "actor": "Bessent",
+          "actor_type": "US-Executive",
+          "text": "Bessent 称 Fed 过多看后视镜，望勿过度紧缩",
+          "details": "Bessent 称 Fed \"过多看后视镜\"，希望不要过度紧缩。",
+          "important": false
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "华尔街敦促 Warsh 推动 Williams 提前退休",
+          "details": "WSJ 报道，在 Warsh 出任美联储主席之前，华尔街资深人士曾敦促他推动纽约联储主席 Williams 提前退休。他们担心 Williams 可能阻碍美联储资产负债表的调整，认为他过于依赖学术模型，而不是以市场为导向的框架。",
+          "important": false
+        },
+        {
+          "actor": "Steno Research",
+          "actor_type": "Analyst",
+          "text": "历任 Fed 主席上任一年内均首次暂停/宽松，Warsh 已 7 个月",
+          "details": "图表：历任 Fed 主席从上任到首次暂停或宽松的月数——Greenspan(1987) 约 10 周（9 月加息、10 月黑色星期一后宽松）、Bernanke(2006) 6 个月、Volcker(1979) 9 个月、Powell(2018) 11 个月（四次加息、标普 -20%、2019 年 1 月转向）、Warsh(2026) 红色标注\"7 个月并持续\"（两次加息、2027 另有两次已铅笔预留）。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0
+      ],
+      "importance": 3,
+      "sources": [
+        "WSJ",
+        "Steno Research"
+      ],
+      "date": "2026-12-21",
+      "image_urls": [
+        "/uploads/2026-12-21/1925f6abcf59.jpg"
+      ]
+    },
+    {
+      "id": "congress-bills-epstein-export-dec18",
+      "topic": "国会立法动态",
+      "topic_tag": "policy",
+      "title": "国会推翻 Epstein 文件否决，参院民主党打包出口管制",
+      "summary": "国会推翻 Trump 对《Epstein 文件透明法案 II》的否决，法案将不经签署成为法律。参院民主党把多项出口管制法案打包推进赶在年底前，NDAA 受阻促使 hawks 寻找替代载体。",
+      "bullets": [
+        {
+          "actor": "国会",
+          "actor_type": "US-Congress",
+          "text": "国会推翻 Trump 对 Epstein 文件透明法案 II 的否决",
+          "details": "国会推翻 Trump 对《Epstein 文件透明法案 II》的否决，法案将不经签署成为法律。",
+          "important": true
+        },
+        {
+          "actor": "参院民主党",
+          "actor_type": "US-Congress",
+          "text": "参院民主党年底前打包推进多项出口管制法案",
+          "details": "参院民主党把多项出口管制法案打包推进，赶在年底前；NDAA 受阻，hawks 在找替代载体。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "iran-gulf-shipping-dec18",
+      "topic": "伊朗/波斯湾局势",
+      "topic_tag": "geo",
+      "title": "伊朗袭船强度创新高，经济面临明年石油付款枯竭考验",
+      "summary": "伊朗近几日至少 9 艘船被击中，袭击扩散到巴士拉、富查伊拉过驳区和红海，强度创新高。路透指伊朗经济顶住史上最严厉制裁与海上封锁，但明年初过去石油装运付款枯竭将是真正考验。",
+      "bullets": [
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "伊朗袭船强度创新高，至少 9 艘船被击中",
+          "details": "伊朗袭船强度创新高：近几日至少 9 艘船被击中，袭击扩散到巴士拉、富查伊拉过驳区和红海。",
+          "important": true
+        },
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "伊朗经济明年初面临石油付款枯竭考验",
+          "details": "伊朗经济经受住了其历史上最严厉的一些制裁、近 10 个月的战争，以及几乎切断石油出口的美国海上封锁。但真正的考验可能出现在明年初，届时过去石油装运的付款将枯竭。（RTRS）",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Reuters"
+      ],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "us-gov-misc-dec18",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "古巴特种部队、失业系统网攻、涉台政策等",
+      "summary": "CNN 称美国考虑向古巴派遣特种作战部队，古巴拒绝将领导人迁往第三国方案。网络攻击影响近 40 州失业救济系统。国务院称北京对 Trump 涉台言论转述不准确，白宫称对台和芯片出口政策不变。另有 Trump 对 Lutnick、Goolsbee 言论及微软 AI 攻击警告、财新城投融资等。",
+      "bullets": [
+        {
+          "actor": "CNN",
+          "actor_type": "新闻",
+          "text": "美国考虑向古巴派遣特种作战部队",
+          "details": "CNN 报道，美国高级官员正在考虑向古巴派遣特种作战部队。官员们尚未确定任务目标和时间。一名消息人士告诉 CNN，古巴官员拒绝了美国提出的将该国领导人迁往土耳其等第三国的方案。",
+          "important": true
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "网攻影响近 40 州失业救济系统",
+          "details": "一名联邦官员告诉 WSJ，网络攻击已影响美国近 40 个州的失业救济系统，并扰乱了数万人的福利金发放。",
+          "important": false
+        },
+        {
+          "actor": "国务院",
+          "actor_type": "US-Executive",
+          "text": "国务院称北京对 Trump 涉台言论转述不准确",
+          "details": "国务院称北京对 Trump 涉台言论的转述\"不准确\"；白宫称对台和芯片出口政策不变。",
+          "important": false
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump 称 Lutnick 为自己辩护得很好",
+          "details": "Trump 称 Lutnick 为自己辩护得很好，想不到他会需要赦免。",
+          "important": false
+        },
+        {
+          "actor": "Microsoft Brad Smith",
+          "actor_type": "Corporate",
+          "text": "微软总裁警告 AI 攻击 60 天内或冲击美基建",
+          "details": "Microsoft 总裁 Brad Smith 称 AI 驱动的攻击可能在 60 天内冲击美国水、食品或电网。",
+          "important": false
+        },
+        {
+          "actor": "财新",
+          "actor_type": "新闻",
+          "text": "部分缺钱城投以最高 10% 年利率向居民直接融资",
+          "details": "财新：部分缺钱的城投仍以最高 10% 的年利率向居民直接融资。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "CNN",
+        "WSJ",
+        "财新"
+      ],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "ai-finance-risk-anthropic-dec18",
+      "topic": "AI 行业宏观",
+      "topic_tag": "ai",
+      "title": "监管难测 AI 风险，Anthropic 讨论 Claude 福利假设",
+      "summary": "彭博指银行会计做法与复杂结构使 AI 风险测算困难，两家欧洲银行把数据中心和科技贷款排除在合并敞口限额外。FT 称 Anthropic 员工讨论过把 Claude 当人类同事对待（领工资/银行账户）的假设情景，公司称仅为推测性。",
+      "bullets": [
+        {
+          "actor": "彭博",
+          "actor_type": "新闻",
+          "text": "监管机构难以把握 AI 相关金融风险",
+          "details": "彭博文章《AI's Tangled Web Has Finance Watchdogs Struggling to Grasp Risks》指出，银行会计做法和复杂结构使风险测算变得困难，大西洋两岸的监管机构都面临对企业风险管理可能过于自满的问题。报道称，两家欧洲银行把部分数据中心和科技贷款排除在合并敞口限额之外，使其更难评估人工智能风险。另一家贷款机构因估值担忧暂停了人工智能相关贷款。（BBG）",
+          "important": true
+        },
+        {
+          "actor": "FT",
+          "actor_type": "新闻",
+          "text": "Anthropic 讨论 Claude 当同事领工资的假设情景",
+          "details": "接近该公司的人士告诉 FT，Anthropic 员工讨论过一些假设情景，即 Claude 可能被当作人类同事对待，包括领取工资或拥有银行账户。Anthropic 表示这些对话是推测性的，并不认为 Claude 应享有平等地位或作为同事获得报酬。公司表示，考虑潜在的人工智能福利可能与安全和对齐有关。（FT）",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Bloomberg",
+        "FT"
+      ],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "kol-views-dec18",
+      "topic": "KOL 观点",
+      "topic_tag": "macro-other",
+      "title": "KOL：通胀上半年偏热、美元拐点待紧缩结束、技术面超跌反弹",
+      "summary": "多位 KOL 观点：EconstratPB 称上半年通胀偏热，押注 2027 下半年降息者会很意外，问题在 PPI 第四阶段投入。El-Erian 称英行维持利率是同步紧缩第一道裂缝，ECB 或下一个脱离。Timmer 称美元走弱须待紧缩结束。多位看美股超跌反弹但中期仍熊市反抽。",
+      "bullets": [
+        {
+          "actor": "@EconstratPB",
+          "actor_type": "KOL",
+          "text": "上半年通胀偏热，押注 2027 下半年降息者将很意外",
+          "details": "@EconstratPB：上半年通胀会很热且大体已定价；押注 2027 年下半年 cuts 的人会很意外。1. 问题在通胀最后一环的 PPI 第四阶段投入，与油价无关，反映需求强、定价权和利润率。",
+          "important": true
+        },
+        {
+          "actor": "Mohamed A. El-Erian",
+          "actor_type": "KOL",
+          "text": "英行维持利率是同步紧缩第一道裂缝，ECB 或下一个",
+          "details": "Mohamed A. El-Erian：Bank of England 维持利率是主要发达经济体同步紧缩周期的第一道裂缝；他猜 ECB 会是下一个（明年）脱离同步 hiking 的系统重要性央行。",
+          "important": false
+        },
+        {
+          "actor": "Brian LeBlanc",
+          "actor_type": "KOL",
+          "text": "引 Waller：当前加息对就业风险与 2022 不同",
+          "details": "Brian LeBlanc：Waller 去年 7 月指出，现在 hiking 对就业的风险与 2022 年很不同，那时职位空缺远高于失业人数，可以压需求而不太推高失业率；LeBlanc 在权衡这一点与仍在加速的劳动力市场。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "KOL",
+          "text": "美元走弱须待本轮紧缩结束",
+          "details": "Jurrien Timmer：要等这轮紧缩结束，weaker dollar 才会有动力；dollar index 拐点与流动性增速拐点反向对应，流动性充裕利空 dollar，反之亦然。",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "KOL",
+          "text": "年底流动性薄，资金从债券流向股票提前再平衡",
+          "details": "Ed Bradford：年底流动性偏薄，昨天开始的走势很可能是提前的再平衡资金，从债券流向股票。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "UNH 与 NVDA 走法相似，止损出清后强力轧空",
+          "details": "THE SHORT BEAR：UNH 和 NVDA 走法相似，初跌、止损盘出清一天，然后强力轧空；NVDA 多了周期属性。",
+          "important": false
+        },
+        {
+          "actor": "Lucas",
+          "actor_type": "KOL",
+          "text": "技术面重演关税/伊朗回调式教科书修正，QQQ 盘前 +1.95%",
+          "details": "Lucas：技术上重演 2025 年关税暴跌和 2026 年伊朗战争回调的教科书式修正，双顶、高点略高、中间小幅去杠杆，最后放量投降、RSI 超卖，然后缩量涨到新高；当时的转折点是情绪偏空时一个未回补的 +2% 跳空；QQQ 盘前跳空 +1.95%。",
+          "important": false
+        },
+        {
+          "actor": "全球宏观投研交易",
+          "actor_type": "KOL",
+          "text": "美股短线超跌反弹，中期仍熊市反抽",
+          "details": "全球宏观投研交易：美股短线具备超跌反弹条件，中期仍不乐观，更像熊市反抽（sell the rips）。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "UNH",
+        "QQQ"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-21",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-views-dec18",
+      "topic": "卖方观点",
+      "topic_tag": "earnings",
+      "title": "GS/DB：2026 三大主题、通胀上行风险、金属资源安全",
+      "summary": "GS Top of Mind 2026 称市场由地缘、Warsh 新 Fed 制度和 AI 主导，五大 hyperscaler 2026 capex 约 $800B、2027 约 $1.2T 已超经营现金流，私人信贷 AUM 约 $3.6T。DB 预计核心 PCE 12 个月降至 2.5%、Fed 1/3 月各加 25bps，但指出三项通胀上行风险；DB Metals 重申资源安全被严重低估。",
+      "bullets": [
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "GS：2026 由地缘/Warsh/AI 主导，hyperscaler capex 超现金流",
+          "details": "GS Top of Mind 2026 年度图表特辑：2026 年市场由地缘政治、Warsh 新 Fed 制度和 AI 三大主题主导，年末焦点是 AI 投资周期的持久性。五大 hyperscaler 2026 年 capex 约 $800B、2027 年约 $1.2T，已超过经营现金流、债务融资占比上升，AI 相关 HY 和 IG 利差走阔，CRWV 债券收益率和 CDS 上升；全球私人信贷 AUM 约 $3.6T，科技占直接贷款近 1/4，软件担忧引发零售赎回、BDC 大幅折价。",
+          "important": true
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "GS：IPO 供给担忧被夸大，回购仍超股票供给",
+          "details": "GS 认为 IPO 供给担忧被夸大：IPO 估值接近历史均值，美国家庭近 3y 转为股票净买家，近期 IPO 盈利比例高于以往泡沫期，回购仍将超过股票供给；IGV YTD 约 -5%，NTM 市盈率约 25x（COVID 峰值 51x）。AI 暴露行业近 3mo 月均就业增长大致持平，11 月 AI 归因裁员回升。",
+          "important": false
+        },
+        {
+          "actor": "GS",
+          "actor_type": "Analyst",
+          "text": "GS：波斯湾出口中断为最大石油供应冲击，但油价涨幅温和",
+          "details": "GS：伊朗战争下波斯湾出口中断为有记录以来最大石油供应冲击，但油价涨幅小于 2003 年和 1980 年，美国汽油从近 $5/gal 降至 $4/gal 以下；每 100bps 利率上升使 DM GDP 下降约 0.6%（住房投资 -6%、企业投资 -1.8%、消费 -0.2%，原文两处不一致：一处为 1-2y 内、一处为未来 1y）。Warsh 减少前瞻指引，设五个任务小组，可能不再公布 SEP 中位数、重新设计或替换点阵图。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB：核心 PCE 12mo 降至 2.5%，但本周数据添三项上行风险",
+          "details": "DB US Inflation Charts：基准仍是核心 PCE 未来 12mo 降至 2.5%（能源回落、AI 和关税效应消退、单位劳动力成本受控），Fed 1 月、3 月各加 25bps 后暂停至 2028 年；但本周数据给通胀和政策利率添了三项上行风险，11 月 PCE 跟踪 23bps。一是杜克/里士满和亚特兰大联储 CFO 调查 2027 年通胀预期中位数升至 4.0%、2023 年初以来最高，过去 6y 领先核心 PCE 一个季度、相关性 88%；二是 PPI 阶段 4 商品生产投入核心类别价格压力重新抬头，领先核心商品（除二手车）数月；三是 Zillow 私人租金通胀过去 6mo 已正常化至疫情前水平，虽 2025 年末停摆基数效应使 CPI 租金同比在 2027 年 4 月前被抬高约 0.2pp、明年将机械回落，但租金粘性强，是 Fed 关注的鹰派风险。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB CPI：核心商品面临上行风险，强美元只能部分抵消",
+          "details": "DB US CPI Chart：上游价格动能仍强，未来数月 CPI 核心商品通胀面临上行风险。截至 11 月的 3mo 核心消费品 PPI 年化 3.5%，核心中间品趋势未见缓和；11 月消费品进口价格不含汽车 2.9% yoy、汽车 2.4% yoy。强美元只能部分抵消：贸易加权美元同比涨近 5%，按传导系数约 0.2，可使消费品进口通胀降约 1%，且升值效应弱于贬值；CPI 核心商品直接进口含量约 18%，完全传导后核心商品通胀降近 0.2pp、整体核心约 4bps，不足以抵消当前上行压力，但若能源和 IT 商品压力消退，有助于明年下半年通胀正常化。",
+          "important": false
+        },
+        {
+          "actor": "DB",
+          "actor_type": "Analyst",
+          "text": "DB Metals：高实际利率与衰退式仓位并存，资源安全被严重低估",
+          "details": "DB Metals：银、铂、钯租赁利率收紧，铜铝多地挤仓，但稀缺只在扩张性条件下才重要；当前高实际利率（美国 2Y 实际收益率 2.8%、2023 年以来最高）与衰退式仓位（地区银行股指数跌至少 20%、黄金杠杆参与度 2008 年以来最低）并存，Fed 在 VIX 上升后鹰派加息类似 2000、2015、2018 年最后一次加息，市场必须解决这一矛盾。两种解法：政策错误情景下收益率下行，Gold 跑赢风险资产；杠杆清洗情景下增长预期重校，铜在算法和资金经理清算后跑赢。铜 CTA 卖出衰竭标志局部低点，中国注册仓单再降 10kt，美国持有 LME 铜库存 96%，叠加精炼铜分阶段关税建议 2027 年 1 月启动和出口管制风险，DB 重申资源安全被严重低估。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "CRWV",
+        "MU"
+      ],
+      "image_indexes": [
+        1,
+        2,
+        3
+      ],
+      "importance": 3,
+      "sources": [
+        "Goldman Sachs",
+        "Deutsche Bank"
+      ],
+      "date": "2026-12-21",
+      "image_urls": [
+        "/uploads/2026-12-21/d4acfc9b906b.jpg",
+        "/uploads/2026-12-21/d7a1873ebe54.png",
+        "/uploads/2026-12-21/623d3406edc2.jpg"
+      ]
+    }
+  ]
+}
