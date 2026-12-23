@@ -100,6 +100,18 @@ def latest_market_folder() -> str:
     return sorted(folders)[-1] if folders else datetime.date.today().isoformat()
 
 
+def latest_themes_on_or_before(date: str) -> Path | None:
+    """The most recent src/data/{d}/themes.json with d <= `date`. Used to carry
+    the weekly theme forward to a Mon–Wed day Slack didn't surface it on."""
+    data = ROOT / "src" / "data"
+    cands = sorted(
+        p for p in data.glob("20*-*-*")
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)
+        and p.name <= date and (p / "themes.json").exists()
+    )
+    return (cands[-1] / "themes.json") if cands else None
+
+
 def covered_tag(text: str):
     """The post's `<... MM/DD>` tag (the session it discusses), for a sanity log
     only — never to choose the folder (see latest_market_folder)."""
@@ -379,6 +391,34 @@ async def main_async(args):
             except Exception as e:
                 log(f"  ERROR ({kind} {date}): {e}")
                 rc = 1
+
+        # Theme carry-forward (user 2026-12-23: "周一到周三都需要theme…直接用存的").
+        # The theme is a weekly/sticky section (same content all week) and
+        # Yijie He's post routinely scrolls out of the Slack load window, so it
+        # often isn't in `chosen`. On a Mon–Wed market day, if target_date still
+        # has no themes.json (not found in Slack this run), carry the most recent
+        # existing theme forward — the same content already archived in Notion —
+        # so every Mon–Wed report shows the current theme. A fresh Slack theme,
+        # when found, wins (its file already exists, so this is skipped).
+        if ("themes" in want and not args.dry_run
+                and datetime.date.fromisoformat(target_date).weekday() <= 2):
+            tgt = ROOT / "src" / "data" / target_date / "themes.json"
+            if tgt.exists():
+                pass  # a theme was written this run (or already present)
+            else:
+                prev = latest_themes_on_or_before(target_date)
+                if prev:
+                    data = json.loads(prev.read_text())
+                    for t in data.get("themes", []):
+                        t["date"] = target_date
+                    tgt.parent.mkdir(parents=True, exist_ok=True)
+                    tgt.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+                    (MARKER_DIR / f".published_themes_{target_date}").touch()
+                    log(f"  theme {target_date}: carried forward from "
+                        f"{prev.parent.name} ({len(data.get('themes', []))} theme(s))")
+                    mirrored.append(("themes", target_date))
+                else:
+                    log(f"  theme {target_date}: no prior themes.json to carry forward")
 
         # Mirror the classified macro/theme into the "Daily Summary" Notion page
         # (宏观日览 / Theme sub-toggles, text only). Done AFTER the loop so the
