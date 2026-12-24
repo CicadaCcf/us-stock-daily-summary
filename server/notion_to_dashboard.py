@@ -26,6 +26,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -34,7 +35,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 try:
@@ -426,6 +427,90 @@ date 用 ingest 日期 (YYYY-MM-DD)。
 不要输出解释性文字，直接调用工具。"""
 
 
+# Theme tracking — hierarchical "info-flow" briefing about ONE subject.
+# Copied byte-for-byte from vite-plugins/ingestApi.js THEME_TOOL / SYS_THEME.
+THEME_TOOL = {
+    "name": "submit_themes",
+    "description": "Submit theme-tracking briefings extracted from a hierarchical info-flow summary.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "themes": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "string", "description": "Stable kebab-case slug, e.g. \"ai-infoflow-0622\"."},
+                        "theme": {"type": "string", "description": "Short subject tag, 2-8 chars, e.g. \"AI\" / \"TSLA\" / \"机器人\". This is the chip label."},
+                        "title": {"type": "string", "description": "Full briefing title, e.g. \"AI信息流总结 6/22-6/29\". Strip any surrounding <>. If the input has no explicit title, synthesize a short one from the subject + date range."},
+                        "date_range": {"type": "string", "description": "Date range the briefing covers, e.g. \"6/22-6/29\". Empty string if the input has none."},
+                        "summary": {"type": "string", "description": "1-2 sentence Chinese overview of the most important takeaways across the whole theme."},
+                        "groups": {
+                            "type": "array",
+                            "description": "Top-level categories in the input (e.g. AI lab / KOL / Podcast). Preserve the labels and order exactly as in the input.",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "label": {"type": "string", "description": "Category label verbatim, e.g. \"AI lab\" / \"KOL\" / \"Podcast\"."},
+                                    "entries": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object",
+                                            "properties": {
+                                                "source": {"type": "string", "description": "Primary label — the person / account / venue, e.g. \"Sam Altman\" / \"Brian Armstrong\" / \"Latent space: Matei Zaharia / Reynold Xin\". Keep the name as written."},
+                                                "source_type": {"type": "string", "description": "Affiliation or role if present, e.g. \"OpenAI\" / \"Coinbase CEO\" / \"Databricks\". Empty string if unknown. Move parenthetical roles here (e.g. \"(Coinbase CEO)\" → source_type \"Coinbase CEO\")."},
+                                                "points": {"type": "array", "items": {"type": "string"}, "description": "Each ▪ sub-bullet under this source, verbatim. Do NOT summarize, merge, paraphrase, or drop any point — this is the ground-truth cache. Keep every number, name, and qualifier."},
+                                                "important": {"type": "boolean", "description": "True for the single most significant entry in this group (UI highlights it). At most one per group."},
+                                            },
+                                            "required": ["source", "source_type", "points", "important"],
+                                        },
+                                    },
+                                },
+                                "required": ["label", "entries"],
+                            },
+                        },
+                        "tickers": {"type": "array", "items": {"type": "string"}, "description": "Relevant US stock tickers mentioned (e.g. [\"NVDA\",\"GOOGL\"]). Empty array if none."},
+                        "date": {"type": "string", "description": "YYYY-MM-DD, the ingest date (server overrides)."},
+                    },
+                    "required": ["id", "theme", "title", "date_range", "summary", "groups", "tickers", "date"],
+                },
+            },
+        },
+        "required": ["themes"],
+    },
+}
+
+SYS_THEME = """你是一个"主题信息流"结构化器。输入是一份围绕**单一主题**（如 AI / TSLA / 机器人 / 某公司）的中文信息流摘要，通常是多层缩进的提纲：
+主题 → 分类（如 AI lab / KOL / Podcast）→ 信息源（人名/账号/播客嘉宾）→ 若干要点（▪ 小圆点）。
+你的任务：**忠实保留这个三层结构**，然后调用 submit_themes 工具返回。
+
+**结构映射（严格对应输入的缩进层级）**：
+- 顶层 = theme。**按主题（subject）拆分**：一份输入若覆盖多个相互独立的主题（如 AI / TSLA / 机器人），就拆成多个 theme，每个主题一张卡。
+  - 若整段输入只围绕一个主题（如 <AI信息流总结 6/22-6/29>），则只产出 1 个 theme。
+  - 判断标准是「主题/标的是否不同」，而不是分类（AI lab / KOL / Podcast 只是同一主题下的 groups，绝不因此拆成多个 theme）。
+  - theme = 主题短标签（2-8 字，如 "AI" / "TSLA"）
+  - title = 完整标题（去掉外层 <>），date_range = 时间范围（如 "6/22-6/29"，没有则空字符串）
+- 第一层缩进（•）= groups，每个 group 的 label 照抄（"AI lab" / "KOL" / "Podcast" ...），顺序保持。
+- 第二层缩进（◦）= 该 group 下的 entries，每个 entry 是一个信息源：
+  - source = 人名/账号/嘉宾（如 "Sam Altman" / "Brian Armstrong" / "Latent space: Matei Zaharia / Reynold Xin"）
+  - source_type = 括号里的身份/机构（如 "Coinbase CEO" / "OpenAI" / "Databricks"），没有则空字符串
+- 第三层缩进（▪）= 该 source 的 points 数组，**每条 ▪ 一个字符串，逐条照抄**。
+
+**完整性规则（最重要，不容违反）**：
+- 输入里出现的每一条 ▪ 要点都**必须**作为一个 point 出现，**不得**总结、合并、改写或丢弃。保留全部数字、人名、机构名、对比、限定条件。
+- 带 * 或被强调的句子同样保留为 point。
+- 不确定某行属于哪个 source 时，就近归入上一个 source。
+
+summary = 用 1-2 句中文概括该主题本周最关键的看点（这是你唯一可以自己组织语言的字段）。
+important = 每个 group 里最关键的那个 entry 标 true（至多一个）；其余 false。
+tickers = 文中提到的相关美股代号（如 NVDA / GOOGL），没有则空数组。
+id 用英文 kebab-case；date 用 ingest 日期 (YYYY-MM-DD)。
+
+**关键：themes / groups / entries / points 必须是真实 JSON 数组，绝对不要序列化成字符串。**
+
+不要输出解释性文字，直接调用工具。"""
+
+
 # ---------- claude call ----------
 
 def build_macro_dedup_context(date: str) -> str:
@@ -529,9 +614,9 @@ def call_claude(env: dict, kind: str, text: str, date: str, opener) -> dict:
         raise RuntimeError("ANTHROPIC_API_KEY missing in .env.local")
     model = env.get("ANTHROPIC_MODEL") or "claude-opus-4-5"
 
+    tool = {"events": EVENT_TOOL, "themes": THEME_TOOL}.get(kind, MACRO_TOOL)
+    sys_text = {"events": SYS_EVENTS, "themes": SYS_THEME}.get(kind, SYS_MACRO)
     is_events = kind == "events"
-    tool = EVENT_TOOL if is_events else MACRO_TOOL
-    sys_text = SYS_EVENTS if is_events else SYS_MACRO
 
     user_text = text
     if is_events:
@@ -641,8 +726,7 @@ def _coerce_list(val, kind: str) -> list:
 def extract_tool_payload(api_resp: dict, kind: str) -> dict:
     """Pull the forced tool_use block out of Claude's response. Defensive
     re-parse if the LLM stringified the inner array (mirrors ingestApi.js)."""
-    is_events = kind == "events"
-    key = "events" if is_events else "topics"
+    key = {"events": "events", "themes": "themes"}.get(kind, "topics")
     for blk in api_resp.get("content", []):
         if blk.get("type") != "tool_use":
             continue
@@ -655,9 +739,143 @@ def extract_tool_payload(api_resp: dict, kind: str) -> dict:
     raise RuntimeError("no tool_use block in Claude response")
 
 
+# ---------- theme pipeline (Notion → themes.json, Mon–Wed) ----------
+
+def _theme_hash(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def _read_theme_source(mon_date: str, token: str) -> str:
+    """Rendered text of the 'Theme' sub-toggle under `mon_date`'s date toggle,
+    or '' if that date toggle / Theme sub-toggle is missing or empty."""
+    dt = find_date_toggle(NOTION_PAGE_ID, mon_date, token)
+    if dt is None:
+        return ""
+    theme_toggle = find_subtoggle(dt["id"], "Theme", token)
+    if theme_toggle is None:
+        return ""
+    return "\n".join(
+        block_to_text(b, token, 0) for b in list_children(theme_toggle["id"], token)
+    ).strip()
+
+
+def _carry_theme(src_json: Path, dst: Path, ny_date: str, src_hash: str) -> int:
+    """Copy an already-built themes.json forward to `ny_date` losslessly (patch
+    the date, stamp the source hash). Returns the theme count."""
+    data = json.loads(src_json.read_text())
+    themes = data.get("themes") or []
+    for t in themes:
+        if isinstance(t, dict):
+            t["date"] = ny_date
+    data["themes"] = themes
+    arch = data.get("_archive") or {}
+    arch["source_hash"] = src_hash
+    arch["carried_from"] = src_json.parent.name
+    data["_archive"] = arch
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    return len(themes)
+
+
+def run_theme_pipeline(args, env):
+    """Theme is a weekly/sticky section (user 2026-12-24): scraped from Slack on
+    Monday (seeds the Notion 'Theme' toggle), then on Tue/Wed read back from
+    THIS WEEK's Monday Notion Theme — so a hand-edit in Notion wins. Mon–Wed
+    only; Thu–Sun it's a no-op. Hash-gated: rebuild only when the Notion text
+    changes; carry a sibling day's build forward losslessly when it doesn't
+    (one classify per distinct Notion version per week, no day-to-day drift)."""
+    token = env.get("NOTION_TOKEN")
+    if not token:
+        raise RuntimeError("NOTION_TOKEN missing in .env.local")
+
+    ny_date = args.date or ny_trading_date_iso()
+    d = datetime.strptime(ny_date, "%Y-%m-%d").date()
+    if d.weekday() > 2:  # Thu–Sun: theme only lives in the Mon–Wed report
+        print(f"  themes {ny_date} ({d.strftime('%A')}): Mon–Wed only — skip")
+        return
+    monday = (d - timedelta(days=d.weekday())).isoformat()
+    print(f"  themes: NY date {ny_date} ({d.strftime('%A')}); "
+          f"source = Monday {monday} Notion 'Theme'")
+
+    src_text = _read_theme_source(monday, token)
+    if not src_text:
+        # Monday not seeded yet (Slack scrape hasn't run / found it) and no
+        # manual paste. Not an error — the dashboard just hides the section.
+        print(f"  Monday {monday} 'Theme' toggle empty/missing — no theme to "
+              f"publish for {ny_date} (dashboard hides the section). Skipping.")
+        return
+    src_hash = _theme_hash(src_text)
+    print(f"  Monday Theme text: {len(src_text):,} chars  hash={src_hash[:12]}")
+
+    out_dir = DATA_DIR / ny_date
+    out_path = out_dir / "themes.json"
+
+    # Already current for this exact Notion text?
+    if out_path.exists() and not args.force:
+        try:
+            cur = json.loads(out_path.read_text())
+            if (cur.get("_archive") or {}).get("source_hash") == src_hash:
+                print(f"  {out_path.relative_to(REPO)} already current "
+                      f"(hash match) — nothing to do")
+                return
+        except Exception:
+            pass
+
+    if args.dry_run:
+        print("\n=== DRY RUN — Monday Theme text preview (first 500) ===")
+        print(src_text[:500])
+        return
+
+    # A sibling day this week already built from this exact Notion text → carry
+    # it forward losslessly (no reclassify, no drift).
+    for off in range(d.weekday() + 1):  # monday .. ny_date
+        sib = (d - timedelta(days=off)).isoformat()
+        if sib == ny_date:
+            continue
+        sib_json = DATA_DIR / sib / "themes.json"
+        if sib_json.exists():
+            try:
+                sj = json.loads(sib_json.read_text())
+            except Exception:
+                continue
+            if (sj.get("_archive") or {}).get("source_hash") == src_hash:
+                n = _carry_theme(sib_json, out_path, ny_date, src_hash)
+                print(f"  carried theme {sib} → {ny_date} losslessly "
+                      f"({n} theme(s), hash match)")
+                return
+
+    # Otherwise (re)classify the current Notion text.
+    opener = make_opener(env)
+    print("\n  >>> calling Claude (themes)")
+    api = call_claude(env, "themes", src_text, ny_date, opener)
+    payload = extract_tool_payload(api, "themes")
+    themes = payload.get("themes") or []
+    for t in themes:
+        if isinstance(t, dict):
+            t["date"] = ny_date
+    output = {
+        "themes": themes,
+        "_archive": {
+            "source": "notion",
+            "notion_theme_date": monday,
+            "source_hash": src_hash,
+            "fetched_at": datetime.now(ZoneInfo("UTC")).isoformat(),
+            "raw_text": src_text,
+            "model": payload.get("_model"),
+            "usage": payload.get("_usage"),
+        },
+    }
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
+    print(f"  wrote {out_path.relative_to(REPO)} ({len(themes)} theme(s))")
+
+
 # ---------- main pipeline ----------
 
 def run_pipeline(args, env):
+    if args.kind == "themes":
+        return run_theme_pipeline(args, env)
+
     token = env.get("NOTION_TOKEN")
     if not token:
         raise RuntimeError("NOTION_TOKEN missing in .env.local")
@@ -782,10 +1000,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true",
                         help="fetch + render text but don't call Claude or write files")
-    parser.add_argument("--kind", choices=["both", "macro", "events"], default="both",
-                        help="which side to ingest (default: both)")
+    parser.add_argument("--kind", choices=["both", "macro", "events", "themes"],
+                        default="both",
+                        help="which side to ingest (default: both = macro+events; "
+                             "'themes' reads this week's Monday Notion 'Theme')")
     parser.add_argument("--date", default=None,
                         help="override NY trading date (YYYY-MM-DD); default = today NY")
+    parser.add_argument("--force", action="store_true",
+                        help="themes: rebuild even if the Notion text is unchanged")
     args = parser.parse_args()
 
     env = load_env()
