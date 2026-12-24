@@ -793,6 +793,12 @@ def run_theme_pipeline(args, env):
     if d.weekday() > 2:  # Thu–Sun: theme only lives in the Mon–Wed report
         print(f"  themes {ny_date} ({d.strftime('%A')}): Mon–Wed only — skip")
         return
+    if d.weekday() == 0 and not args.force:
+        # Monday's theme is scraped from Slack (seeds the Notion toggle); only
+        # Tue/Wed read it back from Notion. --force overrides for manual backfill.
+        print(f"  themes {ny_date} (Monday): Slack-sourced, not pulled from "
+              f"Notion (use --force to override) — skip")
+        return
     monday = (d - timedelta(days=d.weekday())).isoformat()
     print(f"  themes: NY date {ny_date} ({d.strftime('%A')}); "
           f"source = Monday {monday} Notion 'Theme'")

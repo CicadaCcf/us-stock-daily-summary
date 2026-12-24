@@ -47,6 +47,20 @@ if [ "$BJT_DOW" -eq 7 ] || [ "$BJT_DOW" -eq 1 ]; then
   exit 0
 fi
 
+# THEME (Tue/Wed NY report): read this week's Monday Notion 'Theme' toggle ->
+# src/data/{NY-date}/themes.json. Monday's theme is scraped from Slack; Tue/Wed
+# reference what Monday left in Notion, so a hand-edit in Notion wins (user
+# 2026-12-24). The tool self-gates by NY weekday (no-op on Mon/Thu–Sun) and is
+# hash-cached (cheap no-op when the Notion text is unchanged), so running it on
+# every fire is safe and needs no marker. Best-effort: a theme failure must
+# never block the events pull below.
+log "running notion_to_dashboard.py --kind themes (self-gates to Tue/Wed NY)"
+if /usr/bin/python3 -u server/notion_to_dashboard.py --kind themes; then
+  log "theme step done"
+else
+  log "theme step failed (exit $?) — continuing to events (best-effort)"
+fi
+
 # Idempotent: once a pull succeeds today, the other scheduled fire no-ops.
 if [ "$FORCE" -eq 0 ] && [ -f "$MARKER" ]; then
   log "marker ${MARKER} exists — events already pulled today, skipping"
