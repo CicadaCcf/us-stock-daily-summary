@@ -1,0 +1,264 @@
+{
+  "themes": [
+    {
+      "id": "ai-infoflow-1207",
+      "theme": "AI应用",
+      "title": "AI应用信息流总结 12/7-12/13",
+      "date_range": "12/7-12/13",
+      "summary": "本周OAI发布GPT 6.3 Astra扭转悲观情绪，3D/多模态和长任务能力提升明显但幻觉率偏高；网安成为产业新主线，ANT份额继续上升而OAI停滞；Neocloud融资环境进一步恶化，Softbank CDS创2009年以来新高。",
+      "groups": [
+        {
+          "label": "产业主线",
+          "entries": [
+            {
+              "source": "ARR-官方",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "ANT无新增，市场12月ARR预期～$92B",
+                "OAI：ARR无新增数据，WSJ披露细分业务增长平平",
+                "WSJ报道OAI企业收入11月环比+1%，消费者业务+6%，整体+3%"
+              ]
+            },
+            {
+              "source": "ARR-第三方",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "ANT 份额继续上升、OAI 停滞，GOOGL 抢的主要是 OAI 和长尾的份额",
+                "Yipit/Tickertrends/FundaAI无新增ARR数据"
+              ]
+            },
+            {
+              "source": "Ramp",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "Ramp企业样本中，11月token花费环比：OAI −6.2%，ANT +5.5%",
+                "用 AI 满一年的企业占 token 花费约 90%，放缓主要来自这批老客户"
+              ]
+            },
+            {
+              "source": "需求",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "企业需求：市场倾向于认为2028 Capex不增长，重点看1月hyperscaler tone"
+              ]
+            },
+            {
+              "source": "SA",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "META 2028 年净新增 GW 比 2027 年的 7GW 低约 35%"
+              ]
+            },
+            {
+              "source": "网安-Dell",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "OAI 用 GPT-6.2 Cyber 做硬件设备二进制扫描，Dell 已用于出货前扫描"
+              ]
+            },
+            {
+              "source": "网安-Funda AI",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "预计2027年 ANT 网安收入～ $23.5B、OAI ～ $6B",
+                "前 10 大银行签为期2-3年的$10M-500M的 AI 网安协议已普遍，部分银行单月支出$10M+美元",
+                "当前网安预算约 10–15% 流向 AI labs、约 40% 流向独立安全厂商",
+                "2027 年网安 token 支出从 2026 年约 $2.5B 到 $42B",
+                "网安首次全量扫描后用量会回落到峰值的 50–70%，FUNDA 认为更像 S 曲线而不是 coding 的 J 曲线，也可能挤占其他IT预算",
+                "*Funda对网安估计过于乐观，另外Funda认为ANT占网安更多份额和Kenny说法相反，整体网安收入没人真的清楚，更多作为量级参考"
+              ]
+            },
+            {
+              "source": "金融/法律/医药",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "本周暂无新增"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "供给",
+          "entries": [
+            {
+              "source": "模型-OAI",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "OAI发布GPT 6.3 Astra，扭转OAI悲观情绪",
+                "能力跑分接近Fable 5.2, 单任务成本约为 1/4。本次能力提升主要在3D/多模态和长任务，但较Claude较高的幻觉率可能阻碍其企业份额增长",
+                "初步用户反馈认为3D视觉创作偏好astra，代码仍然更信任claude，文字更偏好Neon",
+                "3D/多模态：只拍手和笔就读出写的内容、看打字视频还原输入",
+                "Blender 复原建筑、浏览器里的全局光照场景",
+                "听音转谱、物理模拟吉他 solo",
+                "*部分多头认为多模态能大幅提高token用量，但没有考虑这部分专业用户人数太少，拉不动总量"
+              ]
+            },
+            {
+              "source": "模型-ANT",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "发布风险报告称ANT内部Model 7能力进步明显，相同结果所需token更少，市场解读为利空半导体",
+                "网安：ANT 禁止用 Claude 研究破解常用密码学，称影响不到 0.006% 的 Opus 会话",
+                "AI4S：AI目前加速需物理验证的项目时可通过少量初始数据采集迅速缩小后续实验范围",
+                "Alpöge 称大量借助 Claude 得到 abc、有效 Mordell 等结果",
+                "Astra 把冷冻电镜图像解析从几周缩到几小时，和 Mazda 用 Astra 优化零件（局部压力亏损降 12.8%）"
+              ]
+            },
+            {
+              "source": "硬件优化",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "OAI：四个月内软件更新让单次查询用水降 49%、用电降 27%",
+                "GOOGL 把 Neon 在 Antigravity 里的缓存未命中从约 80% 的运行成本降到约 40%",
+                "MiniMax 开源把 KV cache 放到 SSD 的方案，SSD 每 GB 成本 $1.25，HBM $220。"
+              ]
+            },
+            {
+              "source": "竞争与定价",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "OAI给用户提供永久3X周额度使用GPT 6.3 Astra，抢夺市场份额"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "融资",
+          "entries": [
+            {
+              "source": "OAI",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "OAI老股转让低于一级估值，OAI想要27上半年IPO",
+                "TMTB有人称OAI老股转让 $1.20T 找到买家，二级价格已在估值锚（$1.25T）下方",
+                "OAI向投行表示有望 2027 上半年 IPO"
+              ]
+            },
+            {
+              "source": "Softbank",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "CDS 升至 2009 年以来最高；All-In Podcast也点名信用传染风险"
+              ]
+            },
+            {
+              "source": "Neocloud",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "Neocloud融资环境进一步恶化",
+                "Nscale停工给ANT的Virginia Monarch园区，详情见post",
+                "CRWV向Jane Street卖$3B股权, 详情见post",
+                "BX，Coatue 放弃投资 Lambda"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "监管",
+          "entries": [
+            {
+              "source": "密码学",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "NSA 考虑要求做 AI 密码学研究的人持政府安全许可、重大破译成果先交 NSA 审阅"
+              ]
+            },
+            {
+              "source": "算力限制",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "州立法限制头部公司研发算力上限，联邦政府预计明年1月可能会跟进",
+                "加州提出限制头部公司研发算力占比、新模型训练后需等待才能开发下一代的法案；多份州法案把前沿模型算力门槛从 10^26 降到 10^25 FLOPs，叠加收入门槛（其一为 $1B/年）",
+                "*门槛下降加强合规成本，如之前分析最利好ANT"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "交易主线",
+          "entries": [
+            {
+              "source": "整体",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "本周SOX盘面上震荡为主。消息面上neocloud融资恶化，周五GPT 6.3 Astra发布可能带来短期情绪上的提振"
+              ]
+            },
+            {
+              "source": "ANT",
+              "source_type": "",
+              "important": false,
+              "points": [
+                "本周略有alpha，基本面无太多变化，资金面上有12/11 Russell纳入实际影响很小",
+                "盘面上关注下周12/15解禁1.7%（占流通盘～20%），12/18 NDX指数买入（占流通盘～10%）"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "市场热点",
+          "entries": [
+            {
+              "source": "市场热点",
+              "source_type": "",
+              "important": true,
+              "points": [
+                "市场热点见GPT 6.3 Astra"
+              ]
+            }
+          ]
+        }
+      ],
+      "tickers": [
+        "META",
+        "GOOGL",
+        "CRWV",
+        "BX"
+      ],
+      "date": "2026-12-23"
+    }
+  ],
+  "_archive": {
+    "source": "notion",
+    "notion_theme_date": "2026-12-21",
+    "source_hash": "90b60df2eae91ef90295cf7cb11ae90a255f3cb0bb6faa583a8c1ea12878103f",
+    "fetched_at": "2026-12-24T01:44:09.024617+00:00",
+    "raw_text": "### AI应用信息流总结 12/7-12/13\n本周OAI发布GPT 6.3 Astra扭转悲观情绪，3D/多模态和长任务能力提升明显但幻觉率偏高；网安成为产业新主线，ANT份额继续上升而OAI停滞；Neocloud融资环境进一步恶化，Softbank CDS创2009年以来新高。\n- 关注: META  GOOGL  CRWV  BX\n产业主线\n- [ARR-官方] ANT无新增，市场12月ARR预期～$92B\n- [ARR-官方] OAI：ARR无新增数据，WSJ披露细分业务增长平平\n- [ARR-官方] WSJ报道OAI企业收入11月环比+1%，消费者业务+6%，整体+3%\n- [ARR-第三方] ANT 份额继续上升、OAI 停滞，GOOGL 抢的主要是 OAI 和长尾的份额\n- [ARR-第三方] Yipit/Tickertrends/FundaAI无新增ARR数据\n- [Ramp] Ramp企业样本中，11月token花费环比：OAI −6.2%，ANT +5.5%\n- [Ramp] 用 AI 满一年的企业占 token 花费约 90%，放缓主要来自这批老客户\n- [需求] 企业需求：市场倾向于认为2028 Capex不增长，重点看1月hyperscaler tone\n- [SA] META 2028 年净新增 GW 比 2027 年的 7GW 低约 35%\n- [网安-Dell] OAI 用 GPT-6.2 Cyber 做硬件设备二进制扫描，Dell 已用于出货前扫描\n- [网安-Funda AI] 预计2027年 ANT 网安收入～ $23.5B、OAI ～ $6B\n- [网安-Funda AI] 前 10 大银行签为期2-3年的$10M-500M的 AI 网安协议已普遍，部分银行单月支出$10M+美元\n- [网安-Funda AI] 当前网安预算约 10–15% 流向 AI labs、约 40% 流向独立安全厂商\n- [网安-Funda AI] 2027 年网安 token 支出从 2026 年约 $2.5B 到 $42B\n- [网安-Funda AI] 网安首次全量扫描后用量会回落到峰值的 50–70%，FUNDA 认为更像 S 曲线而不是 coding 的 J 曲线，也可能挤占其他IT预算\n- [网安-Funda AI] *Funda对网安估计过于乐观，另外Funda认为ANT占网安更多份额和Kenny说法相反，整体网安收入没人真的清楚，更多作为量级参考\n- [金融/法律/医药] 本周暂无新增\n供给\n- [模型-OAI] OAI发布GPT 6.3 Astra，扭转OAI悲观情绪\n- [模型-OAI] 能力跑分接近Fable 5.2, 单任务成本约为 1/4。本次能力提升主要在3D/多模态和长任务，但较Claude较高的幻觉率可能阻碍其企业份额增长\n- [模型-OAI] 初步用户反馈认为3D视觉创作偏好astra，代码仍然更信任claude，文字更偏好Neon\n- [模型-OAI] 3D/多模态：只拍手和笔就读出写的内容、看打字视频还原输入\n- [模型-OAI] Blender 复原建筑、浏览器里的全局光照场景\n- [模型-OAI] 听音转谱、物理模拟吉他 solo\n- [模型-OAI] *部分多头认为多模态能大幅提高token用量，但没有考虑这部分专业用户人数太少，拉不动总量\n- [模型-ANT] 发布风险报告称ANT内部Model 7能力进步明显，相同结果所需token更少，市场解读为利空半导体\n- [模型-ANT] 网安：ANT 禁止用 Claude 研究破解常用密码学，称影响不到 0.006% 的 Opus 会话\n- [模型-ANT] AI4S：AI目前加速需物理验证的项目时可通过少量初始数据采集迅速缩小后续实验范围\n- [模型-ANT] Alpöge 称大量借助 Claude 得到 abc、有效 Mordell 等结果\n- [模型-ANT] Astra 把冷冻电镜图像解析从几周缩到几小时，和 Mazda 用 Astra 优化零件（局部压力亏损降 12.8%）\n- [硬件优化] OAI：四个月内软件更新让单次查询用水降 49%、用电降 27%\n- [硬件优化] GOOGL 把 Neon 在 Antigravity 里的缓存未命中从约 80% 的运行成本降到约 40%\n- [硬件优化] MiniMax 开源把 KV cache 放到 SSD 的方案，SSD 每 GB 成本 $1.25，HBM $220。\n- [竞争与定价] OAI给用户提供永久3X周额度使用GPT 6.3 Astra，抢夺市场份额\n融资\n- [OAI] OAI老股转让低于一级估值，OAI想要27上半年IPO\n- [OAI] TMTB有人称OAI老股转让 $1.20T 找到买家，二级价格已在估值锚（$1.25T）下方\n- [OAI] OAI向投行表示有望 2027 上半年 IPO\n- [Softbank] CDS 升至 2009 年以来最高；All-In Podcast也点名信用传染风险\n- [Neocloud] Neocloud融资环境进一步恶化\n- [Neocloud] Nscale停工给ANT的Virginia Monarch园区，详情见post\n- [Neocloud] CRWV向Jane Street卖$3B股权, 详情见post\n- [Neocloud] BX，Coatue 放弃投资 Lambda\n监管\n- [密码学] NSA 考虑要求做 AI 密码学研究的人持政府安全许可、重大破译成果先交 NSA 审阅\n- [算力限制] 州立法限制头部公司研发算力上限，联邦政府预计明年1月可能会跟进\n- [算力限制] 加州提出限制头部公司研发算力占比、新模型训练后需等待才能开发下一代的法案；多份州法案把前沿模型算力门槛从 10^26 降到 10^25 FLOPs，叠加收入门槛（其一为 $1B/年）\n- [算力限制] *门槛下降加强合规成本，如之前分析最利好ANT\n交易主线\n- [整体] 本周SOX盘面上震荡为主。消息面上neocloud融资恶化，周五GPT 6.3 Astra发布可能带来短期情绪上的提振\n- [ANT] 本周略有alpha，基本面无太多变化，资金面上有12/11 Russell纳入实际影响很小\n- [ANT] 盘面上关注下周12/15解禁1.7%（占流通盘～20%），12/18 NDX指数买入（占流通盘～10%）\n市场热点\n- [市场热点] 市场热点见GPT 6.3 Astra",
+    "model": "claude-opus-4-8",
+    "usage": {
+      "input_tokens": 2669,
+      "cache_creation_input_tokens": 2431,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 2431,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 2740,
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    },
+    "carried_from": "2026-12-22"
+  }
+}
