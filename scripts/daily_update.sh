@@ -8,10 +8,8 @@
 #   4. movers_autofill.py   (best-effort — Supabase industry/reason suggestions)
 #
 # Schedule (via com.panoramichills.daily-update.plist):
-#   Tue-Sat 05:30 BJT — 30 min after US close.
-#     EDT (Mar-Nov): close 16:00 ET = 04:00 BJT → +30min run @ 04:30 → we run @ 05:30 (60min late, fine)
-#     EST (Nov-Mar): close 16:00 ET = 05:00 BJT → +30min run @ 05:30 (exact)
-#   05:30 BJT works for both DST states; max delay vs "+30min" is 60 min in EDT.
+#   Tue-Sat 07:00 BJT — 2h after US close in EST, 3h in EDT. Moved from 05:30
+#   (user 2026-12-25) so Polygon's daily volume has settled before screening.
 #
 # Idempotency: per-NY-date marker `data_archive/daily_update/.published_{NY-date}`.
 # A successful polygon_snapshot.py touches it. If polygon fails the marker is

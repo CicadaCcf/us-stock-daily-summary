@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-25T01:40:01+00:00",
+  "source": "polygon.io + claude",
+  "ref_date": "2026-12-24",
+  "filter": {
+    "min_dollar_volume_usd": 300000000,
+    "min_d1_pct": 15.0,
+    "min_w1_pct": 40.0,
+    "min_market_cap_usd": 1000000000,
+    "universe_size": 12446,
+    "partial_pass": 1,
+    "with_carryover": 4,
+    "after_full_check": 1
+  },
+  "rows": [
+    {
+      "tk": "XIFR",
+      "nm": "XPLR Infrastructure, LP",
+      "industry": "",
+      "days_remaining": 1,
+      "initial_days": 1,
+      "d1": 95.6,
+      "w1": 101.1,
+      "market_cap_bn": 1.02,
+      "dollar_vol_bn": 0.3,
+      "w1_avg_dollar_vol_bn": 0.08,
+      "reason": "",
+      "main_business": "持有运营北美风能太阳能及天然气管道基础设施"
+    }
+  ]
+}

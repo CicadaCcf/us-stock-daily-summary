@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "tag": "并购要约",
+      "tagCls": "hot",
+      "title": "Ares每股11美元要约收购XPLR公众单位 股价近翻倍",
+      "body": "Ares旗下基金同意以每股11美元现金收购XPLR Infrastructure公众单位，股价单日接近翻倍。市场关注交易对单位持有人与普通合伙人之间的价值分配，而非单纯涨幅。",
+      "tickers": [
+        "XIFR"
+      ]
+    },
+    {
+      "tag": "国防订单",
+      "tagCls": "hot",
+      "title": "Ondas获美军反无人机合同 上限约5亿美元",
+      "body": "Ondas披露与美军相关的反无人机合同，金额至2029年最高约5亿美元，股价当日大涨。订单能见度改善，但机构提示硬件结构下移对毛利率与稀释的约束。",
+      "tickers": [
+        "ONDS"
+      ]
+    },
+    {
+      "tag": "消费数据",
+      "tagCls": "",
+      "title": "Visa创历史新高 假日零售同比+5.7%",
+      "body": "Visa创历史新高并有望录得相对标普自2008年以来最佳单季。Mastercard SpendingPulse显示美假日零售在11/1–12/20同比增长5.7%，支付网络成为消费韧性的高频映射。",
+      "tickers": [
+        "V",
+        "MA"
+      ]
+    },
+    {
+      "tag": "LNG长约",
+      "tagCls": "",
+      "title": "美国规划对欧约450亿美元LNG长约供应",
+      "body": "报道称美国计划在未来13年向欧洲出售约450亿美元液化天然气，填补欧洲禁运俄气后的缺口，并挂钩既有美欧能源采购框架。欧洲冬季库存叙事强化美LNG出口商长约逻辑。",
+      "tickers": [
+        "LNG",
+        "VG"
+      ]
+    },
+    {
+      "tag": "另类资产",
+      "tagCls": "",
+      "title": "Blackstone预计二级市场2030年超4000亿美元",
+      "body": "Blackstone预计私募二级市场规模到2030年超过4000亿美元，反映LP流动性需求上升。另类资产管理人与二级策略成为久期与退出主题的核心载体。",
+      "tickers": [
+        "BX"
+      ]
+    },
+    {
+      "tag": "网络安全",
+      "tagCls": "",
+      "title": "AI攻击加速 机构持续看好网络安全需求",
+      "body": "机构强调AI驱动漏洞发现与攻击面扩大推升安全开支，CrowdStrike等被描述为平台型受益者，但估值已较充分反映较高增长假设。安全股被视作AI配套而非独立算力主线。",
+      "tickers": [
+        "CRWD",
+        "PANW"
+      ]
+    }
+  ],
+  "_archive": {
+    "source": "notion",
+    "fetched_at": "2026-12-25T00:11:08.171270+00:00",
+    "raw_text": "### 美中贸易休战再延六个月至2027年7月\n美中将贸易休战再延长六个月，新期限指向2027年7月10日前后，美方维持高关税冻结安排的同时短期缓和全球贸易担忧。风险资产与新兴市场股汇随之走强，稀土中断叙事降温。\n- MP  MP Materials\n- USAR  USA Rare Earth\n### 特朗普称将签署AI芯片出口管制一揽子法案\n特朗普对NBC表示将很快签署限制高端AI半导体获取的出口管制相关立法，尽管担忧贸易摩擦升级；国会此前高票推进使其更难否决。芯片板块情绪受压，与休战延长形成对冲定价。\n- NVDA  NVIDIA\n- AVGO  Broadcom\n- AMD  AMD\n### Ares要约收购XPLR公众单位致股价近翻倍\nAres旗下基金同意以每股11美元现金收购XPLR Infrastructure公众单位，股价单日接近翻倍。买方关注交易对单位持有人与普通合伙人之间的价值分配，而非单纯涨幅。\n- XIFR  XPLR Infrastructure\n### 标普进入圣诞行情窗口并录得强劲连涨\n标普500录得自2025年4月以来最佳七个交易日涨势，道指站上50000，圣诞-年初季节性窗口开启。薄量环境下技术面突破50日与200日均线等关口被买方用于确认短线修复。\n- SPY  SPDR S&P 500\n- QQQ  Invesco QQQ\n### 特朗普签署新农业法案并扩大全年E15销售\n特朗普签署约1.4万亿美元量级的2026农业法案，允许全年销售E15、提高农业贷款额度并涉及牛肉标识与SNAP成本安排。乙醇与农业信贷相关链条获得明确政策边际。\n### 美国柴油均价7月来首次跌破每加仑5美元\n美国零售柴油均价降至4.99美元/加仑，为7月以来首次跌破5美元，供应改善、产量上升、暖冬需求与出口变化共同作用。对运输成本与通胀预期构成缓和信号，但仍高于部分地缘冲突前水平。\n- UPS  联合包裹\n- FDX  联邦快递\n### Ondas获美军反无人机合同上限约5亿美元\nOndas披露与美军相关的反无人机合同，金额至2029年最高约5亿美元，股价当日大涨。订单能见度改善，但机构仍提示硬件结构下移对毛利率与稀释的约束。\n- ONDS  Ondas\n### Visa股价创新高支付数据印证假日消费\nVisa创历史新高并有望录得相对标普2008年以来最佳单季；Mastercard SpendingPulse显示美假日零售同比+5.7%（11/1–12/20）。支付网络成为消费韧性的高频映射。\n- V  Visa\n- MA  Mastercard\n### 比特币近90亿美元圣诞期权到期抬升波动\n约90亿美元比特币期权于圣诞前后到期，假期流动性稀薄或放大价格摆动；币价年内仍大幅回撤后出现反弹再回吐。Coinbase等指出短期回报指标偏弱且AI/科技融资分流风险资本。\n- COIN  Coinbase\n- MSTR  Strategy\n### 美国规划对欧约450亿美元LNG长约供应\n报道称美国计划在未来13年向欧洲出售约450亿美元液化天然气，填补欧洲禁运俄气后的缺口，并挂钩既有美欧能源采购框架。欧洲冬季库存与替代供应叙事强化美LNG出口商长约逻辑。\n- LNG  Cheniere Energy\n- VG  Venture Global\n### Blackstone预计二级市场2030年超4000亿美元\nBlackstone预计私募二级市场（secondaries）规模到2030年超过4000亿美元，反映LP流动性需求上升。另类资产管理人与二级策略成为“久期与退出”主题的核心载体。\n- BX  Blackstone\n### 网络安全需求受AI攻击加速机构持续看好\n机构强调AI驱动漏洞发现与攻击面扩大推升安全开支，CrowdStrike等被描述为平台型受益者，但估值已 fort 反映较高增长假设。假期行情中安全股仍是“AI配套”而非纯算力的独立主线。\n- CRWD  CrowdStrike\n- PANW  Palo Alto Networks",
+    "model": "claude-opus-4-8",
+    "usage": {
+      "input_tokens": 3678,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 886,
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  }
+}
