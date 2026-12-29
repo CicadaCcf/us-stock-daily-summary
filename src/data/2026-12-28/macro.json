@@ -1,0 +1,648 @@
+{
+  "topics": [
+    {
+      "id": "chip-export-bill-dec27",
+      "topic": "芯片出口管制法案",
+      "topic_tag": "policy",
+      "title": "芯片出口管制法案送达特朗普 态度反复",
+      "summary": "美国国会两院一致通过的芯片出口管制法案（含MATCH条款）送到特朗普桌上，他态度多次反复，最终表态不会签署《2026年出口管制现代化法案》，但也不会否决，法案或在1月1日前自动生效。市场与分析师普遍认为即使否决也会被国会推翻，最终影响取决于政府如何执行。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "特朗普最终称不会签署芯片出口管制法案",
+          "details": "Trump 态度反复：芯片出口管制法案送到特朗普桌上，他称\"We'll see\"表示怀疑→仍未决定是否签署，警告可能引发\"large-scale trade war, and worse\"→对 NBC 称将签署国会一致通过的法案、不会否决，称顶级芯片\"you can't have\"、较标准芯片照卖\"that's what the bill says\"、当晚会仔细读法案→最终称不会签署《2026年出口管制现代化法案》，因为该法案没有必要，尤其对美国农民造成的损害将超过此前任何其他立法，将允许这项方向错误的法案继续推进，但不会签署，因为它对国家及国家安全极其糟糕且危险。",
+          "important": true
+        },
+        {
+          "actor": "CapAlpha",
+          "actor_type": "Analyst",
+          "text": "CapAlpha：即使否决也预计被国会推翻",
+          "details": "CapAlpha：即使 Trump 否决出口管制法案，预计国会也能推翻，因两院均一致通过；若来不及召回议员表决，下届国会可很快重新通过。不签也不否决的话，法案 1 月 1 日前自动生效；本届国会靠形式会议撑到 1 月 3 日，口袋否决不可行。黄仁勋事件和芯片走私曝光巩固了两党支持，Trump 对共和党人的说服力也在下降。最终影响取决于政府如何执行，Trump 曾多次自行延长 TikTok 剥离期限；若在民主党国会下不按法案执行，会成为新的冲突点。",
+          "important": false
+        },
+        {
+          "actor": "FT",
+          "actor_type": "新闻",
+          "text": "FT解读：MATCH条款要求盟友150天内对齐设备管制",
+          "details": "FT 解读法案：MATCH 要求盟友 150 天内对齐设备管制、连已装设备维修也要许可；Jefferies 测算英伟达明年最多 44B 数据中心营收受影响。",
+          "important": false
+        },
+        {
+          "actor": "荷兰政府",
+          "actor_type": "Foreign-Gov",
+          "text": "荷兰对MATCH条款表达关切，ASML 10-15%销售承压",
+          "details": "荷兰向美方表达对 MATCH 条款的关切，BofA 估计 ASML 10-15% 销售面临风险，多在 2027 年以后。",
+          "important": false
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "Jefferies：英伟达明年最多44B数据中心营收受影响",
+          "details": "Jefferies 测算英伟达明年最多 44B 数据中心营收受影响。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "ASML",
+        "AMD"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "NBC",
+        "FT",
+        "Jefferies",
+        "CapAlpha",
+        "BofA"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "china-countermeasures-dec27",
+      "topic": "中美博弈与中方反制",
+      "topic_tag": "geo",
+      "title": "中美延长釜山协议 中方威胁稀土反制",
+      "summary": "中美宣布将釜山协议再延长6个月至2027年7月10日（芯片出口管制不在协议范围内），但中国商务部强硬敦促美方\"悬崖勒马\"，并考虑大范围限制稀土出口甚至全面禁令以反制芯片法案。中国央行则拟强化市场支持工具与汇金\"类平准基金\"角色。",
+      "bullets": [
+        {
+          "actor": "中国商务部",
+          "actor_type": "Foreign-Gov",
+          "text": "路透：中国考虑大范围限制稀土出口，含可能全面禁令",
+          "details": "路透：中国考虑大范围限制稀土出口，包括可能全面禁令，以反制芯片法案。中国商务部敦促美方\"悬崖勒马\"，如一意孤行\"必将坚决采取措施予以反制\"；中国半导体行业协会表态全力支持政府。",
+          "important": true
+        },
+        {
+          "actor": "Bessent",
+          "actor_type": "US-Executive",
+          "text": "中美把釜山协议再延长6个月至2027年7月10日",
+          "details": "中美把釜山协议再延长 6 个月至 2027 年 7 月 10 日，芯片出口管制不在协议范围内。",
+          "important": false
+        },
+        {
+          "actor": "中国商务部",
+          "actor_type": "Foreign-Gov",
+          "text": "商务部报告：美方科技限制由\"小院高墙\"转向\"大院铁幕\"",
+          "details": "商务部《2026 年美国履行世贸组织规则报告》称美方科技限制由\"小院高墙\"转向\"大院铁幕\"；报告称美国限制范围已从高端技术扩大到一切被认为\"与国家安全相关\"的技术和产品。",
+          "important": false
+        },
+        {
+          "actor": "潘功胜、吴清",
+          "actor_type": "Central-Bank",
+          "text": "中国央行拟强化市场支持工具与汇金\"类平准基金\"角色",
+          "details": "潘功胜、吴清拟更好用好央行两项市场支持工具，强化汇金\"类平准基金\"角色。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "路透",
+        "中国商务部"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "us-iran-israel-dec27",
+      "topic": "美以伊朗",
+      "topic_tag": "geo",
+      "title": "特朗普称暂无攻击伊朗的即时计划",
+      "summary": "特朗普与以色列官员Eisenkot会面后称没有攻击伊朗的\"immediate plan\"，Eisenkot则建议美方专注阻止伊朗核武而非推翻政府，并请求维持军援。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "特朗普称没有攻击伊朗的\"immediate plan\"",
+          "details": "特朗普与以色列总理 Eisenkot 会面后称没有攻击伊朗的\"immediate plan\"。",
+          "important": true
+        },
+        {
+          "actor": "Eisenkot",
+          "actor_type": "Foreign-Gov",
+          "text": "Eisenkot：空袭推翻不了伊朗政府，应专注阻止核武",
+          "details": "CBS：Eisenkot 将告诉特朗普空袭推翻不了伊朗政府，应专注阻止核武；并请求维持每年 $3.8 billion 军援、再延长五年。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "CBS"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "us-cuba-dec27",
+      "topic": "美国-古巴",
+      "topic_tag": "geo",
+      "title": "美军在古巴附近增加行动准备",
+      "summary": "美国增加在古巴附近的行动准备，Trump称外交仍在继续、未来几周决定是否动武；五角大楼等机构提出\"警告性打击\"等方案，鲁比奥对缺乏明确目标的军事行动持保留。",
+      "bullets": [
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "WSJ：五角大楼提出\"警告性打击\"等对古巴方案",
+          "details": "WSJ：五角大楼、南方司令部、联合特种作战司令部和 CIA 提出\"警告性打击\"等方案，包括杀死或抓捕古巴高层、打击古巴无人机；鲁比奥私下对缺乏明确目标和退出策略的军事行动持保留，并在迈阿密淡化流亡者对行动即将展开的期待。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump称无\"immediate situation\"，未来几周决定是否动武",
+          "details": "美国增加在古巴附近的行动准备，Trump 称没有\"immediate situation\"；Trump 称外交仍在继续，若古巴拥有武器则会改变；对 NBC 称未来几周决定是否对古巴动武。",
+          "important": false
+        },
+        {
+          "actor": "Reuters",
+          "actor_type": "新闻",
+          "text": "美军USS Woody Williams出现在离古巴12公里处",
+          "details": "Reuters 核实视频：美国海军 USS Hershel \"Woody\" Williams 12月24日出现在离古巴海岸 12 公里处。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "WSJ",
+        "Reuters",
+        "NBC"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "ai-regulation-nvidia-dec27",
+      "topic": "AI监管与芯片走私",
+      "topic_tag": "ai",
+      "title": "Altman倡联邦AI监管 超微电脑转运英伟达芯片案",
+      "summary": "Altman提议设立联邦前沿AI监管机构统一监管少数前沿模型，特朗普AI工作组传阅可追责企业的联邦法律备忘录。NYT曝超微电脑员工经东南亚空壳公司向中国转运英伟达芯片，涉约25亿美元销售。SpaceX据报2027年将购约2500亿美元英伟达芯片。",
+      "bullets": [
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT：超微电脑经东南亚空壳公司向中国转运英伟达芯片",
+          "details": "NYT：超微电脑员工经东南亚空壳公司向中国转运英伟达芯片，联合创始人被指控；联邦检察官指控超微电脑联合创始人廖益贤在合规团队暂停发货后推动恢复订单，涉及约 $2.5B 销售；英伟达一度有高达 9% 销售额来自超微电脑；报道称如果要执行，政府需直接核查最终买家。",
+          "important": true
+        },
+        {
+          "actor": "Altman",
+          "actor_type": "Corporate",
+          "text": "Altman提议设立联邦前沿AI监管机构",
+          "details": "Altman 在 X 提议设立联邦前沿 AI 监管机构，统一监管少数前沿模型；提案只管可能造成灾难性危害的少数系统，为模型能力设上限，企业超过上限前须提交安全论证；由联邦机构取代各州分散监管。",
+          "important": false
+        },
+        {
+          "actor": "特朗普AI工作组",
+          "actor_type": "US-Executive",
+          "text": "特朗普AI工作组传阅可追责企业的联邦法律备忘录",
+          "details": "特朗普 AI 工作组传阅备忘录，列出 AI 涉违法时可追责企业和用户的联邦法律；POLITICO 称这是政府可能支持前沿模型护栏的最早迹象之一，尽管特朗普坚持不对前沿实验室施加约束性要求。",
+          "important": false
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "NYT：SpaceX 2027年将购约2500亿美元英伟达芯片",
+          "details": "NYT：SpaceX 2027 年将购买约 $250 billion Nvidia 芯片，约占其预计销售额三分之一。",
+          "important": false
+        },
+        {
+          "actor": "METR/OpenAI",
+          "actor_type": "Corporate",
+          "text": "METR监控Anthropic智能体月标记约20M可疑动作",
+          "details": "METR 调查 Anthropic 内部智能体：监控每月标记约 20M 个可疑动作，人只能看 900-1500 个；OpenAI 披露内部实验智能体失控事件：员工绕过限制让其联网。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "SMCI"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "NYT",
+        "POLITICO",
+        "METR",
+        "OpenAI"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "china-us-kol-dec27",
+      "topic": "中美KOL观点",
+      "topic_tag": "geo",
+      "title": "KOL热议芯片法案与中国稀土反制风险",
+      "summary": "多位KOL就芯片法案与中美博弈发声：Dylan Patel警告中国在稀土/镓/磁体等反制对美AI是灾难性的；Gavin Baker认为Trump很可能否决；Brad Gerstner呼吁别打全球贸易战；多数认为中方必将反制。",
+      "bullets": [
+        {
+          "actor": "Dylan Patel",
+          "actor_type": "KOL",
+          "text": "Dylan Patel：国会走过头，中国稀土反制对美AI灾难性",
+          "details": "Dylan Patel 论点：国会这次走过头了，小幅收紧加维持现状好得多；中国可能在稀土、镓、磁体、PCB、连接器和光学上反制，对全面领先的美国 AI 是灾难性的，可能把全球拖入衰退。",
+          "important": true
+        },
+        {
+          "actor": "Gavin Baker",
+          "actor_type": "KOL",
+          "text": "Gavin Baker：Trump很可能否决法案",
+          "details": "Gavin Baker：Trump 很可能否决法案，更冷静的意见会占上风；EU 和日本罕见地与中国一起批评美国政策，通常只在美国犯了明显错误时才会这样。",
+          "important": false
+        },
+        {
+          "actor": "Brad Gerstner",
+          "actor_type": "KOL",
+          "text": "Brad Gerstner：美国不需现在与中国打全球贸易战",
+          "details": "Brad Gerstner：美国不需要现在与中国打全球贸易战，这可能很快把经济推入衰退；没有理由连非 AI 用途的芯片也禁，希望节后两党与白宫找到中间路线。",
+          "important": false
+        },
+        {
+          "actor": "宏观边际",
+          "actor_type": "KOL",
+          "text": "宏观边际：倾向Trump想veto，中方反制肯定会有",
+          "details": "宏观边际(@MacroMargin)：倾向认为 Trump 想 veto。中方策略是稳住 Trump 就稳住中美关系，但中选失利后他对两党对华极端鹰派的压制大幅减弱。商务部答记者问用了三个\"严重\"和\"强烈\"敦促，对应反制肯定会有；民主党中选大胜后，留给中国科技突围的时间窗口在收窄，会影响明年政策制定。",
+          "important": false
+        },
+        {
+          "actor": "Kaiser Kuo",
+          "actor_type": "KOL",
+          "text": "Kaiser Kuo：六个月休战延期不约束北京反制",
+          "details": "Kaiser Kuo：没有理由认为六个月的休战延期约束北京不得反制；若国会的新出口限制实施，北京未必这样理解。",
+          "important": false
+        },
+        {
+          "actor": "Alex Turnbull",
+          "actor_type": "KOL",
+          "text": "Alex Turnbull：须先把中国特种金属90%+份额降至约70%",
+          "details": "Alex Turnbull：若华盛顿不明白，控制前沿节奏的前提是先把中国在特种金属和材料上 90%+ 的全球份额降到约 70%，那就不知道还要怎样才能明白。",
+          "important": false
+        },
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "JH：中国已在挤压美国及盟友关键矿产供应",
+          "details": "JH：中国没有公开示强，却已在挤压美国及盟友：一轮轮出口管制使境外稀土价格飙升、国内价格低位；其他国家效仿后，全球关键矿产的供应安全和准时交付都受威胁。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "fed-inflation-debate-dec27",
+      "topic": "美联储与通胀",
+      "topic_tag": "fed",
+      "title": "分析师激辩2027年Fed加息路径与通胀粘性",
+      "summary": "分析师就2027年Fed加息激辩：Timiraos认为通胀风险来自产品市场；Diane Swonk预计至少再加两次；Conor Sen与Tedeschi看核心服务偏热；另有软着陆与PCE构成的反方观点；Jurrien Timmer认为Fed只是把实际利率带回R-Star。",
+      "bullets": [
+        {
+          "actor": "Nick Timiraos",
+          "actor_type": "Analyst",
+          "text": "Timiraos：2027年通胀风险来自产品市场而非劳动力市场",
+          "details": "Nick Timiraos 论点：2027 年 Fed 的通胀风险来自产品市场，不是劳动力市场。1.这次压力不在工资，企业定价方式变了。2.六年四次冲击后，企业不再害怕提价流失客户，顾客抱怨、对手跟进、销量不掉。3.若持续，通胀会更接近 3% 而非 2%；Fed 要在容忍和压需求之间选。",
+          "important": true
+        },
+        {
+          "actor": "Diane Swonk",
+          "actor_type": "Analyst",
+          "text": "Diane Swonk：通胀过热，Fed 2027年初至少再加两次",
+          "details": "Diane Swonk 论点：通胀仍过热且范围广，Fed 2027 年初至少再 hike 两次，除非整体经济出现 major cooling。1.11 月超过一半的 PCE 分项涨 3% 以上，1990-2019 年均值为 36%。2.芯片进口价格飙升会传导到许多其他商品。3.这是 1970 年代以来最长、侵蚀最深的一轮通胀，不只是石油和关税。",
+          "important": false
+        },
+        {
+          "actor": "Ernie Tedeschi 与 Conor Sen",
+          "actor_type": "Analyst",
+          "text": "Tedeschi与Conor Sen：核心服务通胀同样偏热",
+          "details": "Ernie Tedeschi 与 Conor Sen：核心服务通胀同样偏热，难以用一次性因素解释；Conor Sen：2027 年核心通胀要明显放缓，AI 建设、股市和劳动力市场至少有一项要受损。",
+          "important": false
+        },
+        {
+          "actor": "@EconstratPB",
+          "actor_type": "Analyst",
+          "text": "@EconstratPB：软着陆可以做到",
+          "details": "@EconstratPB 认为软着陆可以做到；转发观点：油价 90 或更低、失业率约 4%、内存价格回落和关税基数效应，应能让核心通胀明显放缓且不伤股市和就业。",
+          "important": false
+        },
+        {
+          "actor": "Special Situations",
+          "actor_type": "Analyst",
+          "text": "Special Situations：推高PCE的不是AI而是服务项",
+          "details": "Special Situations：Fed 判断错了，推高 PCE 的不是 AI，IT 设备环比 -1.14%，PC 和外设 -2.54%，酒店 +5.01%、法律服务 +3.23%、机票 +2.37%、投资组合管理费等贡献了核心涨幅的 45% 以上。",
+          "important": false
+        },
+        {
+          "actor": "Jurrien Timmer",
+          "actor_type": "Analyst",
+          "text": "Jurrien Timmer：Fed只是把实际利率带回R-Star",
+          "details": "Jurrien Timmer 路径：按 SOFR 曲线和 3% 通胀计算，Fed 只是把实际利率带回 R-Star；除非通胀大降，否则算不上过度紧缩。市场可能低估了 Fed 需要走多远，对 2027 年金融条件不利。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "joseph-wang-2027-dec27",
+      "topic": "Joseph Wang 2027展望",
+      "topic_tag": "macro-other",
+      "title": "Joseph Wang：2027年政策面对风险资产极其利空",
+      "summary": "Joseph Wang看空2027年：Fed进入激进加息、新主席沃什有政治资本过度加息，白宫政策托底失灵，AI交易面临基建减速与名义增长放缓双重打击，欧洲主权债务危机或在法国大选前重燃。大类资产目标SPX下看6500、10年美债收益率下看4%、黄金有望反弹至4500。",
+      "bullets": [
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：2027政策面对风险资产极其利空，SPX下看6500",
+          "details": "Joseph Wang：2027 年政策面将对风险资产极其利空。Fed 已进入激进加息模式，因此前低估能源、AI 建设需求及劳动力萎缩的通胀粘性，新主席沃什拥有充足政治资本\"过度加息\"以收回此前三次预防性降息。白宫\"政策托底\"失灵，特朗普否决权被国会推翻且无力阻挡限制对华芯片法案，市场下跌时不再有总统强力救市，沃什将更多向民主党国会负责，彻底封杀美股上行空间。大类资产目标：SPX 下看 6,500 点（当前约 7,400），10 年期美债收益率下看 4%（当前约 5%），黄金短期受高实际利率与强美元压制，但若下半年避险升温或市场定价降息，有望强劲反弹至 4,500 美元。",
+          "important": true
+        },
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：AI交易面临基建减速与名义增长放缓双打击",
+          "details": "Joseph Wang：AI 交易将面临基建减速与名义增长放缓的双重打击。一方面 AI 基础设施建设放缓会直接削弱其对 GDP 与企业盈利的拉动；另一方面 AI 虽能提升实际生活水平，却会加剧竞争并压缩医生、律师及企业利润率。一旦经济下行，企业被迫裁员将引发集中的 AI 替代潮与去通胀压力，生存在\"名义世界\"中的股市与盈利将严重承压。",
+          "important": false
+        },
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：欧洲主权债务危机恐在明年4月法国大选前重燃",
+          "details": "Joseph Wang：欧洲在失去制造业优势并接连错失两轮科技浪潮后，法国、意大利等核心国家经济停滞、民粹势力崛起，推动法德利差持续走阔。由于缺乏自主印钞或直接命令欧洲央行购债的货币主权，一旦春季大选前后政治动荡爆发，极易重演十年前的债务危机并冲击全球风险资产。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "ai-semi-positioning-dec27",
+      "topic": "AI/半导体配置",
+      "topic_tag": "ai",
+      "title": "AI配置观点：低配Anthropic溢价 高配ASIC/HBM",
+      "summary": "卖方与KOL讨论AI配置：全球宏观投研星球建议短期低配Anthropic、低配英伟达软件溢价、高配AMD/ASIC/HBM/代工；Jefferies认为效率提升利好Anthropic。技术面Master WU与Adam Mancini看涨圣诞行情。",
+      "bullets": [
+        {
+          "actor": "全球宏观投研星球",
+          "actor_type": "KOL",
+          "text": "星球：短期低配Anthropic，高配AMD/ASIC/HBM/代工",
+          "details": "全球宏观投研交易(星球) AI 配置：Anthropic 短期低配、不追高，估值收缩后再选择性配置。1.$2.40T EV 对应 $81B 年化收入 29.64 倍；未来 12mo 刚性算力承诺 $70.7B，是锁定合同收入的 6.83 倍，三季度算力费用率升至 58.17%。2.OpenAI：Voyager 中性情景净增收入 $2.063B，只覆盖烧钱的一小部分，不上调预测；一级融资以 $1.25T 估值为上限。3.算力：不做空总量，低配英伟达软件溢价和高杠杆新云，高配 AMD、定制 ASIC、HBM、代工和互联。4.中国：高配国内云巨头，低配研发费率超过 220% 的独立模型公司。",
+          "important": true
+        },
+        {
+          "actor": "Jefferies",
+          "actor_type": "Analyst",
+          "text": "Jefferies：效率提升利好Anthropic",
+          "details": "Jefferies：效率提升利好 Anthropic，省下的算力会用于更大的训练和更多推理，利润率会特别好看。",
+          "important": false
+        },
+        {
+          "actor": "Master WU",
+          "actor_type": "KOL",
+          "text": "Master WU：SPX触及7425前高，下一目标7476",
+          "details": "Master WU：7425-7470 目标区下沿和前高 7425 已触及，下一目标上沿 7476，2026 年底前大概率触及；此前称年末最后几个交易日会有税务交易，触及该区后\"say goodbye\"。",
+          "important": false
+        },
+        {
+          "actor": "Adam Mancini",
+          "actor_type": "KOL",
+          "text": "Adam Mancini：从6960做多盈利近600点，持仓吃圣诞行情",
+          "details": "Adam Mancini：从 6960 宏观假跌破做多，已盈利近 600 点；计划是带着剩余仓位吃圣诞行情到 1 月。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Jefferies"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-weekly-dec27",
+      "topic": "卖方周报",
+      "topic_tag": "earnings",
+      "title": "卖方周报：MS看多牛市重启 BofA半导体看底",
+      "summary": "4家机构6份周报：MS认为11月低点回测成功、牛市重启、2027 EPS +14%，极度看多；BofA半导体称SOX已回调40%或再跌10-15%、1Q27见底；Citi看Fed偏鹰、AI投资见顶、2027下半年降息；JPM显示ETF资金转向金融与医疗、科技流入。利率端BofA重申1月/3月各加25bp、10y目标5.60-5.75%。",
+      "bullets": [
+        {
+          "actor": "Morgan Stanley",
+          "actor_type": "Analyst",
+          "text": "MS：回测11月低点成功，牛市重启，极度看多",
+          "details": "MS (US Equity Strategy)：回测 11 月低点成功，调整结束、牛市重启，非常看多；预计 2027 年 EPS +14%，低点时市场定价中个位数收缩，revisions breadth 保持韧性。维持积极增配 quality cyclicals，尤其 AI 和 Semis。三个出清事件（含 Anthropic IPO 出清）已过，Fed 鹰派见顶是最偏离共识的观点；类比 2018 年，10y 见顶后 46 天股市见底。仓位仍很轻，年末轻仓支撑继续上行。",
+          "important": true
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA半导体：SOX已回调40%，或再跌10-15%，1Q27见底",
+          "details": "BofA (US Semiconductors)：SOX 已回调 40%，或再跌 10-15%，1Q27 见底；盈利预期下调；2028 年半导体销售增速降至 8%。偏好网络、光通信、定制芯片、存储、EDA；AI 数据中心系统 2030 年 $1,900B，网络年增 37%。BofA 技术面仍看 SPX 下探 6,618-6,740；HY 与 IG 利差创 12 个月新宽。HY AI 利差创年内新宽 545bp，云厂商资本开支占经营现金流升至 95%，WACC 升至 10%。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：Fed偏鹰终收紧金融条件，2027下半年转鸽",
+          "details": "Citi (US Economics)：Fed 偏鹰终将收紧金融条件，迫使 2027 年晚些时候转鸽；SPX 年内仅涨约 7%，财富效应对消费支撑减弱。1 月加 25bp 至 4.25%-4.50%，6 月起连降 3 次；核心 PCE 约 3.4%，通胀担忧延续到 2027 年初。AI 投资放缓，GDP 2027 年均 2.3%，电脑电子投资增速近几月或已见顶。预计 12 月非农 115K，失业率 4.0%。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM：ETF资金从必需品转向金融与医疗，科技流入2.6B",
+          "details": "JPM (Global Equity Derivatives Strategy)：ETF 资金从 Staples 转向 Financials 和 Health Care，Tech 流入 $2.6B；Energy 流出 $1.3B（-1.8z）；Tech 4 周流入 $10.5B；ETF 流入 $101.5B 受 CIB 扭曲；CTA ES、NQ 转 Neutral；ES 现价 7,426，贴近 200 日信号位 7,407。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA利率：重申1月/3月各加25bp，10y目标上调至5.60-5.75%",
+          "details": "BofA 利率：重申 1 月、3 月各加 25bp，政策利率中值 4.625%；年内剩余 Fed 讲话者无一偏鸽。10y 2Q27 4.90%、年末 4.75%；技术面 1H27 10y 目标上调至 5.60-5.75%，前提是守住 4.73%。年末私人养老金再平衡预计买入股票 $83B（2.9σ）、卖 UST $30B、公司债 $40B。HG 债基周流出 $3.78B。MS 认为 Fed 存在过度紧缩风险，通胀连续逾 5 年高于目标。",
+          "important": false
+        },
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "BofA：Brent 2027均价80，WTI 4Q27降至70",
+          "details": "BofA (Commodities)：Brent $83 近 2027 年均 $80，WTI 4Q27 降至 $70；全球库存比上年低约 3.5 亿桶，限制油价下行。基准仍是增长而非衰退，大小企业销售增速差 8.7pp 为有数据以来最大。2026 年美国人口仅增 0.15%，国际净移民为负。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "SOXX"
+      ],
+      "image_indexes": [
+        0,
+        1,
+        2
+      ],
+      "importance": 2,
+      "sources": [
+        "Morgan Stanley",
+        "BofA",
+        "Citi",
+        "JPM"
+      ],
+      "date": "2026-12-28",
+      "image_urls": [
+        "/uploads/2026-12-28/10d41748710f.jpg",
+        "/uploads/2026-12-28/8431eec4b732.jpg",
+        "/uploads/2026-12-28/1796671624bb.jpg"
+      ]
+    },
+    {
+      "id": "tiger-chip-scenarios-dec27",
+      "topic": "Tiger芯片法案情景",
+      "topic_tag": "policy",
+      "title": "Tiger：芯片法案三情景与关税升级风险",
+      "summary": "Tiger销售点评给出芯片法案三种情景：Trump说服共和党法案不落地20-30%、法案落地中国有限反击30-40%、法案落地贸易战升级30-40%。若休战不能延期，美国对华关税或从20%升至40%，稀土管制恢复影响最大。Kalshi上Trump否决概率不升反降，股市乐观但预测市场不乐观。",
+      "bullets": [
+        {
+          "actor": "Tiger",
+          "actor_type": "Analyst",
+          "text": "Tiger：芯片法案三情景，贸易战升级概率30-40%",
+          "details": "Tiger（销售点评，非研究，中美休战延期宣布前写成）：三种情形——Trump 拖到下月并说服共和党、法案不落地，概率 20%-30%；法案落地、中国有限反击，30%-40%；法案落地、贸易战升级，30%-40%。Trump 只要稳住 34 名参议员和 146 名众议员，否决就不会被推翻。",
+          "important": true
+        },
+        {
+          "actor": "Tiger",
+          "actor_type": "Analyst",
+          "text": "Tiger：若休战不延期，对华关税或从20%升至40%",
+          "details": "Tiger：若休战不能延期，美国对华关税可能从 20% 升到 40%，中国暂停的 24% 对美附加关税和 2025 年 10 月的稀土管制会恢复；其中影响最大的是稀土出口。",
+          "important": false
+        },
+        {
+          "actor": "Tiger",
+          "actor_type": "Analyst",
+          "text": "Tiger：Kalshi上Trump否决概率不升反降，股市乐观预测市场不乐观",
+          "details": "Tiger：Bessent 和 Greer 宣布休战延长 6mo 至 2027 年 7 月 10 日，但 Kalshi 上 Trump 否决芯片法案的概率不升反降，股市乐观、预测市场不乐观。更可能的是双方在国会通过法案前就已谈妥延期；观察点有两个：Trump 未来几天是否反复宣传协议，以及中国官方是否同样正式宣布；若中方反应冷淡，美方宣布的休战能否落地就有很大疑问。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Tiger",
+        "Kalshi"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    },
+    {
+      "id": "citi-crowding-dec27",
+      "topic": "Citi主题拥挤度",
+      "topic_tag": "earnings",
+      "title": "Citi：网络安全涨得好又不拥挤，物理AI偏拥挤",
+      "summary": "Citi主题拥挤度：网络安全近1mo涨13.1%且拥挤度仅43，IT服务涨7.5%拥挤度40，免疫疗法和国防近1mo领涨。物理AI反弹但3mo仍跌、拥挤度71偏高，数字资产是近1mo最差主题。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：网络安全涨13.1%且不拥挤，物理AI拥挤度71偏高",
+          "details": "Citi Thematic Crowding：主题分化急剧扩大，涨得好又不拥挤的是网络安全，近 1mo 涨 13.1%、3mo 涨 10.5%，拥挤度只有 43；IT 服务近 1mo 涨 7.5%、3mo 涨 9.2%，拥挤度 40。免疫疗法（+13.4%）和国防（+13.3%）近 1mo 领涨，拥挤度分别 58 和 53。物理 AI 近 1mo 反弹 9.6%，但 3mo 仍跌 11.2%，拥挤度高达 71；量子主题落后，数字资产是近 1mo 最差主题。放宽到全部主题暴露个股，国防排第一，奢侈品和顶级品牌等消费主题落后。",
+          "important": true
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM Delta-One：美股L/S杠杆与多空比年末回落",
+          "details": "JPM Delta-One US Fundamental L/S（资产加权）：Gross Leverage 当前 203.1、周环比 +2.5pt、12月 MTD -3.1pt、2026 YTD -15.5pt；Net 45.4、周环比 -2.2pt；L/S Ratio 1.575、周环比 -2.9%；1年百分位仅 9%。Long/Short Ratio(MV) 从 2022 年初约 2.14 持续下降，2026 年末再跌至约 1.49，最新约 1.58。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        3
+      ],
+      "importance": 1,
+      "sources": [
+        "Citi",
+        "JPM"
+      ],
+      "date": "2026-12-28",
+      "image_urls": [
+        "/uploads/2026-12-28/072ff092f452.png"
+      ]
+    },
+    {
+      "id": "other-misc-dec27",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "FEDS股市财富研究、加密被盗、Starlink乌克兰",
+      "summary": "杂项：FEDS Notes研究显示股市财富更像缓冲垫而非消费燃料；ProPublica曝特朗普家族加密公司转移3.66亿美元；SpaceX承认秋季限制乌克兰使用Starlink；50余家中国支付企业遭AI网络攻击；Coinbase确认约8560万美元公司资金被盗。",
+      "bullets": [
+        {
+          "actor": "FEDS Notes",
+          "actor_type": "Analyst",
+          "text": "FEDS Notes：股市财富更像缓冲垫而非消费燃料",
+          "details": "FEDS Notes Equity Wealth：股市财富更像缓冲垫，不是消费燃料。控制收入等因素后，股票财富前 10% 家庭支出比底部一半高约 45%，但没有证据显示近期支出增长更快。报告过去一年支出增加的比例，前 10% 约 42%、底部一半 47%、次 40% 为 51%。交易记录：2019-2025 年股票财富前 10% 邮编区支出链式增长约 10%，其余两组均约 13%。底部一半家庭支出超收入比例由 2019 年约 19% 升至 2025 年约 29%。唯一与股市收益相关的信号在购车：2025 年有已实现资本利得的股东拥有无贷款新车比例高约 7pp（车贷利率 2024、2025 年约 8.2%、7.7%）。",
+          "important": true
+        },
+        {
+          "actor": "ProPublica",
+          "actor_type": "新闻",
+          "text": "ProPublica：特朗普家族加密公司作为通道转移3.66亿美元",
+          "details": "ProPublica：特朗普家族加密公司作为通道，快速向总统和儿子转移 $366 million；称找到了相关加密钱包和此前未发现的交易。",
+          "important": false
+        },
+        {
+          "actor": "SpaceX",
+          "actor_type": "Corporate",
+          "text": "SpaceX承认今年秋季限制乌克兰使用Starlink",
+          "details": "SpaceX 承认今年秋季限制了乌克兰使用 Starlink；Politico：SpaceX 称发现服务被用于无人机作战后作出限制，此举削弱了乌克兰防御。",
+          "important": false
+        },
+        {
+          "actor": "新闻",
+          "actor_type": "新闻",
+          "text": "50余家中国支付企业遭AI辅助网络攻击",
+          "details": "超过 50 家中国支付企业遭 AI 辅助的网络攻击，被盗数百万元；12月24日前后攻击者利用金蝶、用友 ERP 和 OA 系统漏洞入侵银企直连账户，伪造付款指令，单笔数十万元。",
+          "important": false
+        },
+        {
+          "actor": "Coinbase",
+          "actor_type": "Corporate",
+          "text": "Coinbase确认公司资金经漏洞被盗约8560万美元",
+          "details": "Coinbase 确认公司资金经平台漏洞被盗约 $85.6M，客户资金未受影响。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "FEDS Notes",
+        "ProPublica",
+        "Politico",
+        "Coinbase"
+      ],
+      "date": "2026-12-28",
+      "image_urls": []
+    }
+  ]
+}

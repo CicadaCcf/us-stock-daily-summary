@@ -167,8 +167,11 @@ async def read_rows(page, scrolls, verbose=False):
     # post, then collect from the bottom upward.
     for _ in range(4):
         await page.evaluate(
+            # The message pane's scroller — NOT the first .c-scrollbar__hider
+            # on the page, which is the left sidebar.
             """() => {
-                const sc = document.querySelector(
+                const m = document.querySelector('[data-qa="message_container"]');
+                const sc = (m && m.closest('.c-scrollbar__hider')) || document.querySelector(
                   '.c-scrollbar__hider, [data-qa="slack_kit_list"], .p-workspace__primary_view_body');
                 if (sc) sc.scrollTop = sc.scrollHeight;
             }"""
@@ -190,7 +193,8 @@ async def read_rows(page, scrolls, verbose=False):
         try:
             await page.evaluate(
                 """() => {
-                    const sc = document.querySelector(
+                    const m = document.querySelector('[data-qa="message_container"]');
+                    const sc = (m && m.closest('.c-scrollbar__hider')) || document.querySelector(
                       '.c-scrollbar__hider, [data-qa="slack_kit_list"], .p-workspace__primary_view_body');
                     if (sc) sc.scrollBy(0, -1200);
                 }"""

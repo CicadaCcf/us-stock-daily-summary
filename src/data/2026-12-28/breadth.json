@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-28T23:01:26+00:00",
+  "source": "polygon.io + yahoo",
+  "ref_date": "2026-12-28",
+  "universe_size": 12331,
+  "advancers": 4157,
+  "decliners": 7719,
+  "unchanged": 455,
+  "adUpPct": 33.7,
+  "adDownPct": 62.6,
+  "adUncPct": 3.7,
+  "volUpPct": 35.3,
+  "volDownPct": 64.7,
+  "vix": 15.43,
+  "new52wHigh": 170,
+  "new52wLow": 314,
+  "new52wApprox": false,
+  "pctAbove50dma": 33.9,
+  "pctAbove200dma": 29.7,
+  "putCall": 0.71
+}
