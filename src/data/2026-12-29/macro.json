@@ -1,0 +1,339 @@
+{
+  "topics": [
+    {
+      "id": "us-cuba-strike-dec29",
+      "topic": "美国-古巴危机",
+      "topic_tag": "geo",
+      "title": "美军空袭古巴哈瓦那军事设施，古巴宣布断交",
+      "summary": "美军F-35向哈瓦那港军事设施与海军造船厂投下32枚精确制导弹药，击中4个仓库。Trump称可能'all the way'但不明确是否政权更迭，古巴宣布与美断交并停止接收遣返航班。WSJ称这是Trump施压一年未果后的折中性'警告打击'，民主党要求官员作证并威胁断拨款。",
+      "bullets": [
+        {
+          "actor": "Hegseth",
+          "actor_type": "US-Executive",
+          "text": "美军F-35投32枚精确弹药击中哈瓦那4仓库",
+          "details": "美军F-35向哈瓦那港军事设施和海军造船厂投下32枚精确制导弹药，击中4个仓库；美方称里面存放空中和海上攻击无人机及导弹系统，行动由SOUTHCOM主导。任何报复都会遭「overwhelming force」。",
+          "important": true
+        },
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump称古巴事先收到警告，暗示可能'all the way'",
+          "details": "Trump称古巴事先收到警告，起初说不打算再打；随后说「We may go 'all the way'」，对POLITICO称古巴「want to talk」，但不肯说是否要政权更迭。",
+          "important": false
+        },
+        {
+          "actor": "古巴政府",
+          "actor_type": "Foreign-Gov",
+          "text": "古巴称仅1人受伤，宣布与美断交",
+          "details": "古巴称只有1人受伤，宣布与美国断交、不再接收遣返航班。",
+          "important": false
+        },
+        {
+          "actor": "Schumer/Warner/Himes",
+          "actor_type": "US-Congress",
+          "text": "民主党称政府说不出迫近威胁，威胁断拨款",
+          "details": "情报委Gang of 8电话Rubio出席，非涉密；会后Warner和Himes称没有迫近威胁，Schumer称1小时通话里政府说不出任何直接或迫近的威胁，民主党要求Rubio、Hegseth作证并威胁断拨款。",
+          "important": false
+        },
+        {
+          "actor": "WSJ",
+          "actor_type": "新闻",
+          "text": "WSJ：施压一年未果后选'警告性打击'折中方案",
+          "details": "WSJ：Trump施压一年未果后选了「警告性打击」这一折中方案，Rubio推动的秘密谈判陷入僵局；Rubio等官员提醒大规模干预会把美国拖入长期冲突；白宫至今没有公开要古巴做哪些让步；美国情报机构内部也不支持「政权即将垮台」的判断。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "POLITICO",
+        "WSJ"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "cuba-energy-metals-kol-dec29",
+      "topic": "古巴能源金属风险",
+      "topic_tag": "oil",
+      "title": "KOL：古巴打击对能源流与镍钴供应风险被夸大",
+      "summary": "Rory Johnston与JH认为古巴打击对美湾能源流与关键金属供应的风险被夸大。古巴占全球钴约1%、镍不足1.5%，两金属全球市场合计$65B-$80B，不及2026年铜的四分之一。古巴是原油净进口国，'为油入侵'说不通。",
+      "bullets": [
+        {
+          "actor": "JH",
+          "actor_type": "KOL",
+          "text": "古巴镍钴占全球不足2%，'为金属入侵'说不通",
+          "details": "JH：Trump不会为了镍和钴入侵古巴。1. 古巴2024至2025年占全球钴约1%(2024年1.1%)、镍不到1.5%；钴2024年约3,800吨，2025年因停电降至约2k吨。2. 2026年燃料和电力短缺加制裁使Moa停产，Q3 2026精炼镍钴为零。3. 两种金属全球市场合计约$65B-$80B，不到2026年铜(约$300B)的四分之一。4. 真正的瓶颈是中国掌握精炼、刚果(金)出口管制，解法是一揽子协议而不是出兵。古巴是原油净进口国，'为油入侵'说不通，对美国LNG无威胁，打击后零风险溢价。",
+          "important": true
+        },
+        {
+          "actor": "Rory Johnston",
+          "actor_type": "KOL",
+          "text": "佛罗里达/尤卡坦海峡比霍尔木兹宽4-5倍，能源风险被夸大",
+          "details": "Rory Johnston：古巴打击对能源流的风险被夸大。1. 佛罗里达海峡和尤卡坦海峡分别比霍尔木兹宽4-5x，哈瓦那资源远不及德黑兰。2. 古巴、格陵兰的战略价值在位置，不在地下资源，不赞同「为了钴」的说法。3. 但他「really don't want」再去想古巴对美湾能源流的风险，调侃别人画佛罗里达海峡能源流图。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "chip-bill-trade-war-dec29",
+      "topic": "芯片出口管制法案",
+      "topic_tag": "policy",
+      "title": "出口管制法案1/2自动生效，Trump不签不否决",
+      "summary": "出口管制(芯片)法案将于1/2自动生效，Trump表态不签署也不否决，把后果甩给国会。白宫代Trump发信警告芯片法案会使中国武力攻台'不可避免'、可能演变成三战，要求两院紧急会议。Tiger押中国出台严厉框架性反制，稀土限制不会马上启动。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump不签不否决，出口管制法案1/2自动生效",
+          "details": "Tiger Chip Bill：Trump表态不签署也不否决，出口管制法案1/2自动生效，长文意在把后果甩给国会。上周三种情形里「Trump拖住法案」已排除，剩下中国有限反击、或贸易战升级两种；作者押中国出台严厉的框架性反制，但执行力度视美国政府执行而定，稀土限制不会马上启动。",
+          "important": true
+        },
+        {
+          "actor": "Axios",
+          "actor_type": "新闻",
+          "text": "白宫发信警告芯片法案或致中国攻台'不可避免'",
+          "details": "Axios获得白宫代Trump发给共和党议员的信息：芯片法案会让中国武力攻台「不可避免」，可能演变成第三次世界大战，并要求与两院议员开紧急会议。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "Axios"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "oil-2027-outlook-dec29",
+      "topic": "2027原油展望",
+      "topic_tag": "oil",
+      "title": "卖方2027原油展望：JPM看过剩，BofA/Barclays分歧",
+      "summary": "JPM预计2027年全球液体过剩1.6M b/d、Brent上半年$70+、下半年$60+。BofA维持Brent $80、三情景$70-$130。Barclays维持Brent 2027年$85，继续做多2027年9-12月价差。",
+      "bullets": [
+        {
+          "actor": "JPM (Kaneva)",
+          "actor_type": "Analyst",
+          "text": "JPM：2027年原油过剩1.6M b/d，Brent上半年$70+",
+          "details": "JPM（Kaneva）：全球液体产量由2026年101M b/d增至2027年109M b/d；需求理论上可反弹4.5M b/d，但炼厂负荷只能增3.3M b/d，需求恢复限于3.5M b/d。计入中国补库近700K b/d、OECD 400K b/d后，2027年仍过剩1.6M b/d、2028年1.4M b/d；Brent 2027上半年在$70/bbl上方高位、下半年回到$60/bbl上方高位。航煤裂解Q1 $60-70/bbl、Q2 $40-50/bbl。",
+          "important": true
+        },
+        {
+          "actor": "BofA (Blanch)",
+          "actor_type": "Analyst",
+          "text": "BofA：维持2027 Brent $80，三情景$70-$130",
+          "details": "BofA（Blanch）：维持2027年Brent $80/bbl、WTI $74/bbl，市场转为过剩约1.5M b/d；三情景为和平协议约$70、脆弱现状约$100、战争升级约$130（峰值或超$150）。ICE柴油裂解均值$43/bbl、RBOB $22/bbl；Henry Hub $3.35/MMBtu，TTF €55/MWh（欧洲冷冬可能突破€120/MWh），纽卡斯尔煤$125/t。",
+          "important": false
+        },
+        {
+          "actor": "Barclays (Singh)",
+          "actor_type": "Analyst",
+          "text": "Barclays：维持Brent 2027 $85，做多9-12月价差",
+          "details": "Barclays（Singh）：维持Brent 2026年$100/bbl、2027年$85/bbl，高于远期隐含的$94、$78；继续做多Brent 2027年9月-12月价差，入场$3.4/bbl、最新$2.4/bbl。WTI-WCS价差由10/19的$35/bbl收窄至11/23的$23/bbl，主因是质量价差收敛。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "JPM",
+        "BofA",
+        "Barclays"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "sellside-equity-macro-dec29",
+      "topic": "卖方股市宏观",
+      "topic_tag": "earnings",
+      "title": "卖方：MS年末调仓、BofA Fed纪要与Q1季节性",
+      "summary": "MS预计年末window dressing下能源电信延续强势、金融可选消费走弱。BofA关注周三Fed纪要与12/31 SPX 7245-7250 put到期，市场定价1月加息22bps；总统周期第三年Q1 NDX历史10次全涨平均+13.82%。",
+      "bullets": [
+        {
+          "actor": "BofA Macro Call",
+          "actor_type": "Analyst",
+          "text": "BofA：关注Fed纪要与12/31 SPX大额put到期",
+          "details": "BofA Macro Call：关注周三Fed纪要和12/31 SPX 7245-7250附近的大额put到期，有观点认为跌破7200会因gamma加速下行（引Bloomberg）。市场定价Fed 1月加息约22bps、3月再18bps；SPX自12/15低点反弹约7%，回到200dma上方，距历史高点5.6%。Q1季节性（美国总统周期第三年）：NDX 10次全涨、平均+13.82%；RTY跑赢概率83%、平均+9.08%；US 5s30s偏陡，8次里6次走陡、平均+9bp；WTI所有Q1上涨概率72%、平均+5.05%；USDJPY是G10里唯一偏多的美元交叉盘。",
+          "important": true
+        },
+        {
+          "actor": "MS US Equity Snapshot",
+          "actor_type": "Analyst",
+          "text": "MS：年末调仓下能源电信强、金融可选消费弱",
+          "details": "MS US Equity Snapshot：年末window dressing（基金在报告期末卖出落后行业、买入领涨行业）若出现，能源和电信将延续强势，YTD落后最多的金融和可选消费继续走弱到12/31；数据截至12/24。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Morgan Stanley",
+        "BofA"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "defense-budget-fy27-dec29",
+      "topic": "国防预算FY27",
+      "topic_tag": "policy",
+      "title": "CapAlpha：FY27国防预算基准$1.15T",
+      "summary": "CapAlpha预计FY27国防可自由支配预算基准$1.15T（区间$1.1T-$1.2T），国会总额内重新分配要春季才明朗。全年按持续决议拨款概率仅25%，原计划FY28 $1.23T很可能下调。",
+      "bullets": [
+        {
+          "actor": "CapAlpha",
+          "actor_type": "Analyst",
+          "text": "FY27国防预算基准$1.15T，CR拨款概率仅25%",
+          "details": "CapAlpha Defense 2027：FY27国防可自由支配预算基准$1.15T（区间$1.1T-$1.2T），国会如何在总额内重新分配要到春季才清楚；全年按持续决议（FY26的$858B加$27B）拨款的概率仅25%。政府原计划FY28为$1.23T、其中投资$549B，很可能下调；1月看民主党的非国防支出要价和信用市场对赤字扩大的反应。",
+          "important": true
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "部分2028民主党潜在参选人提$25联邦最低工资",
+          "details": "NYT：部分2028年民主党潜在参选人提出$25联邦最低工资；现行联邦最低工资$7.25/小时，部分州约$17。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "CapAlpha",
+        "NYT"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    },
+    {
+      "id": "inflation-growth-outlook-dec29",
+      "topic": "通胀与增长展望",
+      "topic_tag": "macro-other",
+      "title": "KOL：2027通胀风险来自商品定价，增长已过峰",
+      "summary": "EconstratPB等认为2027通胀风险来自商品市场定价行为而非劳动力市场，六年四次冲击后企业不再怕涨价，通胀或接近3%。Bob Elliott称美国经济已过增长峰值，平滑后实际家庭支出近三月仅约1%。GS预计AI价格压力对核心PCE的拖累未来数月维持在接近0.5pp。",
+      "bullets": [
+        {
+          "actor": "EconstratPB",
+          "actor_type": "KOL",
+          "text": "2027通胀风险来自商品定价，或接近3%",
+          "details": "EconstratPB等：2027年通胀风险来自商品市场定价行为，不在劳动力市场。六年四次冲击后企业不再怕涨价，若持续，通胀更接近3%。",
+          "important": true
+        },
+        {
+          "actor": "Bob Elliott",
+          "actor_type": "KOL",
+          "text": "Bob Elliott：美国经济已过增长峰值",
+          "details": "Bob Elliott：平滑后实际家庭支出过去三个月接近1%，美国经济已过增长峰值。",
+          "important": false
+        },
+        {
+          "actor": "Goldman Sachs",
+          "actor_type": "Analyst",
+          "text": "GS：AI价格压力对核心PCE拖累维持接近0.5pp",
+          "details": "GS预计AI价格压力对同比核心PCE通胀的影响未来数月维持在接近0.5pp，到2027年底降至0.15pp、2028年底-0.05pp。贡献分解含软件与配件（误测+真实影响）、其他消费电子、电力、工业金属。[图0] 另[图1]显示2026年11月GS核心通胀度量：美国传统核心同比3.41%、GS Summary 2.30%，多数DM传统核心月度环比放缓。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0,
+        1
+      ],
+      "importance": 1,
+      "sources": [
+        "Goldman Sachs"
+      ],
+      "date": "2026-12-29",
+      "image_urls": [
+        "/uploads/2026-12-29/34e294bc483f.jpg",
+        "/uploads/2026-12-29/40375ac043e5.png"
+      ]
+    },
+    {
+      "id": "ai-buildout-pqc-dec29",
+      "topic": "AI基建与PQC",
+      "topic_tag": "ai",
+      "title": "AI build-out占GDP 3.6%创史上最大，PQC迁移市场2035达$22bn",
+      "summary": "FT图表显示2025-32 AI build-out占GDP 3.6%，为史上最大资本支出潮，远超铁路(2.2%)、公路(1.1%)等。Nomura预计PQC迁移市场2025年约$1.2bn、2035年$22bn，CAGR 33.8%。",
+      "bullets": [
+        {
+          "actor": "FT / Van Nieuwerburgh",
+          "actor_type": "新闻",
+          "text": "AI build-out占GDP 3.6%，史上最大资本支出潮",
+          "details": "FT 2026年度图表：2025-32 AI build-out占GDP 3.6%（粉色），超过铁路1870-90的2.2%、公路1956-73的1.1%、电信光纤1996-2003的1.1%、运河1836-41的0.7%、电气化1905-25的0.5%。来源Van Nieuwerburgh—'Financing the AI Buildout'(Brookings, 2026)。[图2]",
+          "important": true
+        },
+        {
+          "actor": "Nomura",
+          "actor_type": "Analyst",
+          "text": "Nomura：PQC迁移市场2035年达$22bn，CAGR 33.8%",
+          "details": "Nomura：PQC迁移市场2025年约$1.2bn，2035年$22bn，2026-2035年CAGR 33.8%。",
+          "important": false
+        },
+        {
+          "actor": "Anthropic",
+          "actor_type": "Corporate",
+          "text": "Anthropic为Claude Desktop设备指纹检查道歉",
+          "details": "Anthropic为Claude Desktop里未披露的设备指纹检查道歉，测试已全部关闭。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        2
+      ],
+      "importance": 2,
+      "sources": [
+        "Financial Times",
+        "Nomura"
+      ],
+      "date": "2026-12-29",
+      "image_urls": [
+        "/uploads/2026-12-29/ef6f1ea93d9a.jpg"
+      ]
+    },
+    {
+      "id": "other-misc-dec29",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "中国头部银行拟上调网络安全与AI安全预算",
+      "summary": "路透报道工行、农行、建行计划2027年将网络安全预算提高10%-15%，另有一家头部银行准备把AI安全预算从低基数上调超50%。",
+      "bullets": [
+        {
+          "actor": "路透",
+          "actor_type": "新闻",
+          "text": "工农建行拟2027年提高网络安全预算10%-15%",
+          "details": "路透：工行、农行、建行计划2027年把网络安全预算提高10%到15%，另有一家头部银行准备把AI安全预算从低基数上调超50%。",
+          "important": true
+        },
+        {
+          "actor": "NYT",
+          "actor_type": "新闻",
+          "text": "现行联邦最低工资$7.25，部分州约$17",
+          "details": "NYT：现行联邦最低工资$7.25/小时，部分州约$17（背景数据，与2028民主党$25最低工资提案相关）。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "路透"
+      ],
+      "date": "2026-12-29",
+      "image_urls": []
+    }
+  ]
+}
