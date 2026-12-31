@@ -1,0 +1,496 @@
+{
+  "topics": [
+    {
+      "id": "us-cuba-strait-dec30",
+      "topic": "美古危机/佛州海峡",
+      "topic_tag": "geo",
+      "title": "Trump对古巴「尚未结束」，白宫以LNG航运为打击理由",
+      "summary": "Trump 在 Mar-a-Lago 称对古巴行动「phase one is not the end」，承认没截获古巴袭击计划的情报，下一步取决于古巴领导人回应。白宫以佛罗里达海峡 LNG 航运安全为打击理由，但 LNG 业内此前从未讨论过该风险。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "Trump称对古巴「not finished」，承认无袭击情报",
+          "details": "Trump 称对古巴「not finished」，承认没有截获古巴计划袭击的信息。WP：Trump 在 Mar-a-Lago 称下一步取决于古巴领导人回应，「phase one is not the end」。",
+          "important": true
+        },
+        {
+          "actor": "白宫",
+          "actor_type": "US-Executive",
+          "text": "白宫以佛州海峡LNG航运为打击理由",
+          "details": "白宫以佛罗里达海峡 LNG 航运为打击理由，LNG 记者称业内此前从未讨论过这一风险。",
+          "important": false
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "KOL：代理冲突会提高另一超级大国附近冲突概率",
+          "details": "Trade_the_Matrix：历史与战略评估显示，一个超级大国附近发生代理冲突，会提高另一超级大国附近发生代理冲突的概率。",
+          "important": false
+        },
+        {
+          "actor": "政经鲁社长",
+          "actor_type": "KOL",
+          "text": "KOL：古巴本可成为美洲「香港+澳门」",
+          "details": "政经鲁社长：古巴本可以成为美洲的「香港+澳门」，可惜选错了道路。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "WP"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "us-congress-committees-dec30",
+      "topic": "第120届国会委员会",
+      "topic_tag": "policy",
+      "title": "第120届国会委员会改组，民主党进步派阵容增强",
+      "summary": "第 120 届国会委员会调整：参院军事委员会新增 4 名民主党人，财政委员会进步派阵容增强。",
+      "bullets": [
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "参院军事委员会新增4名民主党人",
+          "details": "第 120 届国会委员会：参院军事委员会新增 4 名民主党人，军事委员会新增 Alsobrooks、Cooper、Talarico、Morrison，民主党多数 15 人，财政委员会进步派阵容增强。",
+          "important": true
+        },
+        {
+          "actor": "美国国会",
+          "actor_type": "US-Congress",
+          "text": "财政委员会进步派阵容增强",
+          "details": "财政委员会进步派阵容增强，民主党多数 15 人。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "ai-sector-news-dec30",
+      "topic": "AI行业动态",
+      "topic_tag": "ai",
+      "title": "Gemini代码被黑客复制、Meta首席AI官争议言论、AI公司CDS创纪录",
+      "summary": "Alphabet 披露 Gemini 4 Hydrogen/Carbon 代码被黑客从云测试环境复制，FBI 介入。NYT 曝 Meta 首席 AI 官 Wang 称科技巨头将「掏空人类社会与经济」。AI 公司 CDS 创纪录，Oracle 5Y 超 420bp，MS 估 2026 年 AI 债务发行约 6500 亿美元、2027 年约 9400 亿美元。",
+      "bullets": [
+        {
+          "actor": "FT/McDonough",
+          "actor_type": "新闻",
+          "text": "AI公司CDS创纪录，Oracle 5Y超420bp",
+          "details": "FT（经 McDonough）：Oracle 五年期信用违约互换本月首次超过 420bp，之后小幅回落；Alphabet、Amazon、Meta、Broadcom、Nvidia 的保护成本也创新高。Morgan Stanley 估计 2026 年 AI 相关债务发行约 $650B，2027 年约 $940B。",
+          "important": true
+        },
+        {
+          "actor": "Alphabet",
+          "actor_type": "Corporate",
+          "text": "Gemini 4代码12/24-25被黑客复制，FBI介入",
+          "details": "Alphabet 披露 12月24-25日黑客从独立云测试环境复制走 Gemini 4 Hydrogen 和 Carbon 的代码，FT 称 FBI 介入调查。",
+          "important": false
+        },
+        {
+          "actor": "Alexandr Wang",
+          "actor_type": "Corporate",
+          "text": "Meta首席AI官称科技巨头将「掏空人类社会与经济」",
+          "details": "NYT 曝光 Meta 首席 AI 官 Alexandr Wang 去年夏天私下活动的讲话，Wang 称 Meta 和其他科技巨头将「hollow out the entirety of human society and economy」，Wang 道歉但称被断章取义。",
+          "important": false
+        },
+        {
+          "actor": "Addy Osmani",
+          "actor_type": "Corporate",
+          "text": "Anthropic员工就Claude系统指纹检查道歉",
+          "details": "Anthropic 员工 Addy Osmani 就 Claude 应用的系统指纹检查道歉，测试已全部关闭；Axios 称部分用户退订。",
+          "important": false
+        },
+        {
+          "actor": "陈子昂",
+          "actor_type": "Analyst",
+          "text": "东南亚数据中心大量挂牌出售，泰国报价仅建设成本一半",
+          "details": "台湾分析师陈子昂称东南亚数据中心大量挂牌出售，泰国一处报价只有建设成本的一半。",
+          "important": false
+        },
+        {
+          "actor": "Google专家",
+          "actor_type": "Corporate",
+          "text": "Google模型递归自我改进加快，预训练pipeline增至17条",
+          "details": "Google 专家谈递归自我改进：9月到10月起模型能回看员工任务、自己找出错误，迭代明显加快；并行预训练 pipeline 从 Gemini 3 时约 6 条增至 17 条，其中 6 条是 Loop Transformer；Carbon 发布两个月内前沿模型内部 AA 评测提高七八分；另有一个大教师模型领先约 20 分暂不发布；绝大部分数据可合成，下半年 Google 采购数据金额明显下降。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "GOOGL",
+        "META",
+        "ORCL",
+        "AMZN",
+        "AVGO",
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "FT",
+        "NYT",
+        "Axios"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "us-ai-chip-controls-dec30",
+      "topic": "AI芯片管制与中国反制",
+      "topic_tag": "policy",
+      "title": "国会推更严AI芯片管制，中国备有镓锗锑稀土反制",
+      "summary": "国会推动更严 AI 芯片管制，中国已有针锋相对反制体系，可限制镓、锗、锑和稀土。特朗普不签也不否决该法案，被视作「2029 年法律」；CSIS 预计若美方年中认真执行，中国将全力报复。",
+      "bullets": [
+        {
+          "actor": "兔主席的宝藏",
+          "actor_type": "KOL",
+          "text": "国会推更严AI芯片管制，中国可反制镓锗锑稀土",
+          "details": "兔主席的宝藏：国会推动更严 AI 芯片管制，中国已有针锋相对的反制体系，可限制镓、锗、锑和稀土；首先看贸易谈判如何推进，其次看特朗普政府是否执行；特朗普不签也不否决，许多人把它看作「2029 年法律」。",
+          "important": true
+        },
+        {
+          "actor": "CSIS/Ghiretti",
+          "actor_type": "Analyst",
+          "text": "CSIS：若美方年中认真执行，中国将全力报复",
+          "details": "CSIS 的 Ghiretti 预计若美方年中认真执行，中国将全力报复。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "CSIS"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "china-fiscal-subsidy-dec30",
+      "topic": "中国财政与国补",
+      "topic_tag": "macro-other",
+      "title": "中国贷款贴息延至2027年底，2027国补收窄退坡",
+      "summary": "中国把四项贷款贴息政策延长到 2027 年底，覆盖中小微、设备更新、服务业和个人消费贷款。2027 年国补收窄：手机电脑家电退出全国补贴，重点转向新能源车、家装、清洁机器人和北方壁挂炉。",
+      "bullets": [
+        {
+          "actor": "新华社",
+          "actor_type": "Foreign-Gov",
+          "text": "四项贷款贴息政策延长到2027年底",
+          "details": "中国把四项贷款贴息政策延长到 2027 年底；新华社：覆盖中小微企业贷款、设备更新贷款、服务业经营主体贷款和个人消费贷款。",
+          "important": true
+        },
+        {
+          "actor": "中国政府",
+          "actor_type": "Foreign-Gov",
+          "text": "2027国补收窄：手机电脑家电退出全国补贴",
+          "details": "2027 年国补收窄：手机、电脑、家电退出全国补贴，重点转向新能源车、家装、清洁机器人和北方壁挂炉。",
+          "important": false
+        },
+        {
+          "actor": "宏观边际MacroMargin",
+          "actor_type": "KOL",
+          "text": "KOL：国补退坡转向机器人和新能源车",
+          "details": "宏观边际MacroMargin：明年国补如期退坡，普通耐用品退出，转向机器人和新能源车，以减少汽车对社零的拖累；另向适老、煤改气等民生方向倾斜。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "新华社"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "fed-yields-rates-dec30",
+      "topic": "Fed与国债收益率",
+      "topic_tag": "rates",
+      "title": "发达市场国债收益率同步跳升，10Y一度触及5.1%",
+      "summary": "发达市场国债收益率早盘普遍跳升，美 10Y 上行 7bps 一度触及 5.1%，日美债期货放量下跌。市场归因于 Fed 纪要偏鹰、古巴打击后财政/通胀代价、芯片出口限制、月末及技术面。多位 KOL/分析师讨论 Fed 2027 年鹰派路径与债券对冲有效性。",
+      "bullets": [
+        {
+          "actor": "BofA",
+          "actor_type": "Analyst",
+          "text": "UST 10Y上行7bps一度触及5.1%，成交放量",
+          "details": "BofA call：早盘焦点是 UST 10Y 上行 7bps、一度触及 5.1%，没有明确原因但成交放量，ct10 较 10 日均量高 50%、ct30 高 100%，市场归因于月末、技术面、地缘焦虑和潜在的企业发行锁利。",
+          "important": true
+        },
+        {
+          "actor": "El-Erian",
+          "actor_type": "Analyst",
+          "text": "El-Erian：收益率跳升归因Fed偏鹰、古巴代价、芯片限制",
+          "details": "El-Erian：发达经济体国债收益率早盘普遍跳升，市场归因于 Fed 纪要可能偏鹰、古巴打击后的财政和通胀代价、芯片出口限制收紧。收益率跳升的几个理由单独都不够解释全面行情，组合起来再加上年末流动性稀薄「MAY」更合理；美国 10-year 收益率多数日子仍预计在 5.00%–5.25% 区间。",
+          "important": false
+        },
+        {
+          "actor": "Warren Pies",
+          "actor_type": "Analyst",
+          "text": "Pies：2027年初Fed会牺牲市场巩固信誉（Fed Collar）",
+          "details": "Warren Pies 论点：2027 年初 Fed 会牺牲市场来巩固信誉，「Fed Collar」，远期利率市场里会出现真正的鹰派顶点；这段时间市场「choppy and risky」。",
+          "important": false
+        },
+        {
+          "actor": "Ed Bradford",
+          "actor_type": "Analyst",
+          "text": "Bradford：债券只在恐慌日才是对冲",
+          "details": "Ed Bradford 论点：债券只在恐慌日才是对冲。每次 risk-off 反弹都被抛，没有真正的破位，供给和期限溢价会把收益率继续推高。",
+          "important": false
+        },
+        {
+          "actor": "Yuto Haga",
+          "actor_type": "Analyst",
+          "text": "日美债期货放量下跌，日债期货成交为圣诞4倍",
+          "details": "Yuto Haga：日美债券期货跌幅扩大，日中成交量为圣诞节的 4 倍、前一天的 2 倍；次日日本国债买入期货、卖出现货，5Y 迎来转折性变化。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        3
+      ],
+      "importance": 3,
+      "sources": [
+        "BofA"
+      ],
+      "date": "2026-12-30",
+      "image_urls": [
+        "/uploads/2026-12-30/e4880e60cff8.png"
+      ]
+    },
+    {
+      "id": "rates-auctions-flows-dec30",
+      "topic": "拍卖与债券资金流",
+      "topic_tag": "rates",
+      "title": "7Y拍卖疲软，年末资金从政府债转向信用",
+      "summary": "440 亿美元 7Y 拍卖需求疲软，中标 4.985%、尾部 1.5bps，Citi 强度指数仅 42%。Barclays：年末资金从政府债转向信用，长端企业债需求百分位跳至 87%。银行和海外需求偏软，日本投资者净卖出外国债约 84 亿美元。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "440亿7Y拍卖需求疲软，强度指数仅42%",
+          "details": "Citi 7Y Auction：$44B 7Y 拍卖需求疲软，中标 4.985%、尾部 1.5bps，Citi 拍卖强度指数仅 42%。投标倍数 2.30 处过去 12 次第 0 百分位（过去 7 次均值 2.44），间接 50.5% 同为第 0 百分位（均值 58.9%）；直接 34.0%（均值 29.1%）和交易商 15.5%（均值 12.0%）均处第 100 百分位，终端需求偏弱、交易商被动承接。",
+          "important": true
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "年末资金从政府债转向信用，长端IG需求跳至87%",
+          "details": "Barclays US Rates Flows：年末资金从政府债转向信用，截至 12/24 的 5d 固收 ETF 和共同基金流入 $7.3B（前一周 $0.1B，前四周均值 $2.4B），总流入百分位由 6% 升至 32%，YTD $598B；长端企业债需求百分位由 48% 跳至 87%、HY 由底部反弹至 79%，政府债短/中/长端降至 34%/44%/44%，通胀保护降至 11% 并小幅流出，MBS 和总回报基金继续流出。",
+          "important": false
+        },
+        {
+          "actor": "Barclays",
+          "actor_type": "Analyst",
+          "text": "银行海外需求偏软，日本投资者净卖外债约84亿",
+          "details": "银行和海外需求偏软：H.8 显示 12/16 当周银行证券持有 -$13B（前周 +$14B），其中 UST -$9B、主要为外国银行减持，估值调整后基础需求更弱；日本投资者 12/18 当周净卖出外国债券约 $8.4B，Fed 托管 UST 截至 12/23 +$5B（前周 +$29B）。共同基金、宏观和 CTA 基金久期均接近中性。",
+          "important": false
+        },
+        {
+          "actor": "JPM",
+          "actor_type": "Analyst",
+          "text": "JPM：美元IG对外吸引力FAB指数周降7bps至70bps",
+          "details": "JPM Credit Daily：外国本地国债收益率和对冲成本上升令美元 IG 对外吸引力（FAB 指数）周降 7bps 至 70bps、自两年高点回落，前瞻缺口 -18bps 预示进一步走弱，仅新台币投资者因对冲成本降 11bps 至 2.76% 而吸引力改善、TWD ETF 流入 $40M/夜创 12wk 新高。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "Citi",
+        "Barclays",
+        "JPM"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "ubs-outlook-2027-dec30",
+      "topic": "UBS 2027-29展望",
+      "topic_tag": "macro-other",
+      "title": "UBS：2027增长温和放缓、高度依赖AI，FOMC或加息至4.75%",
+      "summary": "UBS 展望：2027 年 Q4/Q4 实际 GDP 2.2%，失业率升至 4.3%，扩张高度依赖 AI，超大规模企业 AI/科技 capex 近 1.75 万亿。预计 FOMC 2027 年 1 月和 3 月各加 25bps 至 4.50%-4.75% 后暂停，2028 年降息。财政与货币自 2021 年以来首次同向抑制增长。",
+      "bullets": [
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：2027扩张高度依赖AI，科技capex近1.75万亿",
+          "details": "UBS US Outlook 2027-29：2027 年增长温和放缓、扩张高度依赖 AI；Q4/Q4 实际 GDP 2.2%（2026 年 2.4%），失业率升至 4.3%；超大规模企业 AI/科技 capex 接近 $1.75T，过去四个季度 AI 建设贡献实际 GDP 增长约 1.2pp、占过去六个季度增长的三分之二，乘数约 1.5x，若无 AI 和股市财富效应美国可能已陷入衰退。分化明显：AI/科技相关设备投资 +29%，其余设备 -1.7%，AI 资本品进口令净出口成为结构性拖累。",
+          "important": true
+        },
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：FOMC 2027年1、3月各加25bps至4.75%后暂停",
+          "details": "UBS 预计 FOMC 在 2027 年 1 月和 3 月各加 25bps 至 4.50%-4.75% 后暂停，2028 年 3 月、6 月各降 25bps；风险双向，增长和通胀保持韧性则加息更多，AI 投资和财富收益受挫则快速转向降息，新主席 Warsh 更鹰派的反应函数增加错误定价风险。通胀晚春至夏季明显回落，核心 PCE 晚夏前仍接近 3%，2027Q4 整体/核心 PCE 降至 2.1%/2.5%（2026 年 3.7%/3.3%）。",
+          "important": false
+        },
+        {
+          "actor": "UBS",
+          "actor_type": "Analyst",
+          "text": "UBS：财政货币自2021年首次同向抑制增长",
+          "details": "财政与货币政策自 2021 年以来首次同向抑制增长：财政脉冲由 2026 年 +0.5pp（OBBBA）转为 2027 年 -0.2pp，债务上限预计 2027Q1 触发，计入约 $250B 关税收入后赤字仍超 GDP 6%；股票财富占家庭财富 2026Q2 达 38% 历史高位，支撑消费持续快于收入。结构增速上调至接近 3%，非农生产率 2027-2029 年 2.2%/2.5%/2.8%；AI 在已宣布裁员原因中的占比从 2025 年 6% 升至 21%。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "UBS"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "buyside-kol-views-dec30",
+      "topic": "买方/KOL观点",
+      "topic_tag": "macro-other",
+      "title": "PTJ警告美股最差资金环境，多位KOL谈AI/消费/金价",
+      "summary": "Paul Tudor Jones 认为美股面临 2002 年以来最差资本流动环境，美元走强抽走全球流动性、Fed 愈发鹰派、新股发行潮争夺缩水资金。多位买方/KOL 讨论消费 K 型交易、金价逆转、AGI 概率及 AI 开源防御。",
+      "bullets": [
+        {
+          "actor": "Paul Tudor Jones",
+          "actor_type": "Analyst",
+          "text": "PTJ：美股面临2002年以来最差资本流动环境",
+          "details": "Paul Tudor Jones 认为美股面临 2002 年以来最差的资本流动环境，dollar 走强抽走全球 dollar 流动性，Fed 愈发鹰派抬高资本成本，新股发行潮争夺缩小的投资资金；流动性收紧时估值会压缩。",
+          "important": true
+        },
+        {
+          "actor": "全球宏观投研交易",
+          "actor_type": "KOL",
+          "text": "KOL：消费K型交易须三条件同时成立",
+          "details": "全球宏观投研交易：消费 K 型交易只在三条件同时成立时做，不能长期持有。1. 条件：财富效应主导消费、通胀对低收入累退、中产既无财富缓冲又无补贴；收入前 20% 家庭拥有 73% 净财富。2. 做空中产腿只空纯价格竞争型；麦当劳 Q2 美国同店 0.8%、星巴克 Q3 美国同店 7.9% 是反例。3. 做多底层腿（硬折扣、必选）须盯油价运费；做多顶奢只限硬奢和顶级 HNWI 品牌。4. 退出信号：底层收入增速反超顶层、股市回撤 20% 以上、中产公司完成重定位。",
+          "important": false
+        },
+        {
+          "actor": "Mohamed A. El-Erian",
+          "actor_type": "Analyst",
+          "text": "El-Erian：金价逆转因利率预期转向加息、美元走强",
+          "details": "Mohamed A. El-Erian：金价逆转原因：利率预期从多次 cuts 转向 hikes、US dollar 走强、投机仓位拥挤、央行买入变得不稳；长期看 Gold 有吸引力，但波动会很大。",
+          "important": false
+        },
+        {
+          "actor": "Peter Berezin",
+          "actor_type": "Analyst",
+          "text": "Berezin：明年情景从AI capex崩溃到技术奇点",
+          "details": "Peter Berezin：明年情景从 AI capex 崩溃引发股灾，到技术奇点让股价飙升，而长期 VIX 期货在说「more of the same」。",
+          "important": false
+        },
+        {
+          "actor": "P Equity Research",
+          "actor_type": "KOL",
+          "text": "Kalshi显示OpenAI明年AGI概率近40%",
+          "details": "P Equity Research：Kalshi 显示 OpenAI 明年实现 AGI 概率近 40%；认为 2027 年是 0%，甚至永远不会到来，发起投票。",
+          "important": false
+        },
+        {
+          "actor": "Ernie Tedeschi",
+          "actor_type": "Analyst",
+          "text": "Tedeschi：大众对就业市场感受更贴近招聘流量",
+          "details": "Ernie Tedeschi：疫情后改变的看法，大众对就业市场的感受更贴近流量（招聘）而不是水平（失业率、壮年就业率）。引用 GS：工人认为「低招聘、低解雇」的就业市场比失业率显示的更弱，并担心被 AI 替代。",
+          "important": false
+        },
+        {
+          "actor": "Joseph Wang / Yet another commodity guy / Andy Constan",
+          "actor_type": "KOL",
+          "text": "KOL：创作者经济承压，AI开源是最简单防御",
+          "details": "Joseph Wang：创作者经济面临巨大挑战，自己也越来越多让 AI 总结 YouTube 视频而不是看。Yet another commodity guy：应对闭源威胁最简单的防御是开源，商业模式改为按行业微调模型。Andy Constan：无仓位，提问若 Anthropic 的模型被完全公开，股票值多少，故事是不是假的。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0,
+        1,
+        2
+      ],
+      "importance": 2,
+      "sources": [],
+      "date": "2026-12-30",
+      "image_urls": [
+        "/uploads/2026-12-30/567e0a8e5319.png",
+        "/uploads/2026-12-30/480b3b8d8d6a.jpg",
+        "/uploads/2026-12-30/05ee14fc0055.jpg"
+      ]
+    },
+    {
+      "id": "options-equity-flows-dec30",
+      "topic": "期权大单与能源股背离",
+      "topic_tag": "earnings",
+      "title": "ANT/NDX/NVDA期权大单，XLE与原油背离",
+      "summary": "Cheddar Flow 追踪 ANT、NDX、NVDA 等大单期权。XLE 与原油价格明显背离，多只能源股反弹至下行 50 日均线，但原油期货仓位支持上行，技术面与仓位冲突。",
+      "bullets": [
+        {
+          "actor": "Cheddar Flow",
+          "actor_type": "KOL",
+          "text": "ANT May 185C大单1750万美元，配合卖出125P",
+          "details": "Cheddar Flow：ANT May 185C call block $17.5 MILLION，配合 sold $12.1M 125P；ANT 在 $160 Call Wall 下回落，Gamma Flip ~$153。NDX Feb 26000P 与 24500P 共 $17.1M；NVDA Jan '28 125C $6M+；MSFT Feb $480 calls $5.5M+；META 主要 Jan 8 calls $2M+。INTC calls $2.8M（Jan '27 60C 开仓 $1M）；AVGO Jan 380P/395P 等 $1.9M 随后 lost 400 Call Wall；MU Dec 30 700P 成交为未平仓 11x。",
+          "important": true
+        },
+        {
+          "actor": "Ariel Hernandez",
+          "actor_type": "Analyst",
+          "text": "XLE与原油背离，能源股反弹至下行50日均线",
+          "details": "Ariel Hernandez：原油价格与 XLE 明显背离，多只能源股反弹至下行的 50 日均线；原油期货仓位支持上行。想做空一批反弹到下行 50 日均线的能源股，但原油期货仓位支持原油上涨，技术面与仓位冲突，决定先观望。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "META",
+        "INTC",
+        "AVGO",
+        "MU",
+        "XLE"
+      ],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "Cheddar Flow"
+      ],
+      "date": "2026-12-30",
+      "image_urls": []
+    },
+    {
+      "id": "china-infosec-pqc-dec30",
+      "topic": "中国信创与PQC安全",
+      "topic_tag": "macro-other",
+      "title": "银企直连事件暴露通道薄弱，国资委要求2027底完成信创替换",
+      "summary": "银企直连事件暴露银企通道薄弱，AI 时代 0day 从公示到被利用远小于一天。金融机构 2027-2028 年 IT 投入持续走高，国资委 79 号文要求 2027 年底央国企完成信创替换。AI 让 RSA、国密 SM2 承压，需尽快进入 PQC 调研选型。",
+      "bullets": [
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "国资委79号文要求2027底央国企完成信创替换",
+          "details": "银企直连事件暴露银企通道是薄弱环节；AI 时代 0day 从公示到被利用远小于一天，传统中位数约 30 天。金融机构 2027、2028 年 IT 投入持续走高，商业软件采购占比下降；深交所已下线全部美国备份技术栈。国资委 79 号文要求 2027 年底央国企完成信创替换，2027 大概率是「从大变成中」。",
+          "important": true
+        },
+        {
+          "actor": "2030FY",
+          "actor_type": "KOL",
+          "text": "AI让RSA、国密SM2承压，需尽快进入PQC选型",
+          "details": "AI 让 RSA、国密 SM2 承压；如果不做准备，问题会非常大，若无 PQC，钥匙可能交到别人手里，需尽快进入调研选型。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-30",
+      "image_urls": []
+    }
+  ]
+}
