@@ -1,0 +1,527 @@
+{
+  "topics": [
+    {
+      "id": "us-iran-crisis-dec31",
+      "topic": "美伊危机",
+      "topic_tag": "geo",
+      "title": "NYT称Trump认真考虑恢复大规模打击伊朗",
+      "summary": "NYT报道Trump正认真考虑恢复对伊朗的大规模打击，白宫当晚开会讨论伊朗。分析认为Trump惯于放狠话威胁打击但常在最后以勉强的外交进展收手，但其也爱在1月采取激进行动。",
+      "bullets": [
+        {
+          "actor": "Trump/白宫",
+          "actor_type": "US-Executive",
+          "text": "NYT：Trump认真考虑恢复对伊朗大规模打击",
+          "details": "NYT：Trump 认真考虑恢复对伊朗的大规模打击；白宫当晚开会讨论伊朗。",
+          "important": true
+        },
+        {
+          "actor": "Rory Johnston",
+          "actor_type": "Analyst",
+          "text": "分析：Trump常放狠话但最后收手，1月易冲动",
+          "details": "Rory Johnston·伊朗：对伊朗的两个经验判断互相打架——Trump 爱放狠话威胁打击，最后一刻总以勉强的外交进展为由收手；但他也爱在 1月 干疯狂的事。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "NYT"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "trump-copper-tariff-dec31",
+      "topic": "铜关税",
+      "topic_tag": "policy",
+      "title": "美国1月1日起对精炼铜征15%关税",
+      "summary": "美国将于1月1日起对精炼铜征收15%关税，一年后升至30%。",
+      "bullets": [
+        {
+          "actor": "Trump",
+          "actor_type": "US-Executive",
+          "text": "1月1日起对精炼铜征15%关税，一年后升30%",
+          "details": "美国 1月1日 起对精炼铜征 15% 关税，一年后升至 30%。",
+          "important": true
+        },
+        {
+          "actor": "Goldman",
+          "actor_type": "Analyst",
+          "text": "GSCI再平衡铜目标权重上调",
+          "details": "BCOM 和 S&P GSCI 年度再平衡在 1月8–14日；Goldman 估计目标权重增加的是 gold、copper、silver；CME 铜 +$1B。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "NYT"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "fed-hike-hawkish-dec31",
+      "topic": "美联储",
+      "topic_tag": "fed",
+      "title": "纪要偏鹰，1月加息成基准情形引KOL论战",
+      "summary": "多位KOL围绕Fed鹰派纪要展开讨论：El-Erian和Joseph Wang认为1月加息仍是基准情形、暂停门槛很高；Diane Swonk、THE SHORT BEAR等警告Fed过度踩刹车、AI退潮后政策会突然转紧；James Thorne则认为AI通胀担忧是基数效应、会自行消失。",
+      "bullets": [
+        {
+          "actor": "Mohamed El-Erian",
+          "actor_type": "KOL",
+          "text": "El-Erian：1月加息仍是基准，暂停门槛很高",
+          "details": "El-Erian：hike 仍是 1月 的基准情形，暂停的门槛很高，纪要里几乎没有内容显示 Fed 会在 1月 停手；除非未来几周通胀和就业数据都有实质变化。",
+          "important": true
+        },
+        {
+          "actor": "Joseph Wang",
+          "actor_type": "KOL",
+          "text": "Joseph Wang：纪要很鹰，需更多加息，别与Fed对抗",
+          "details": "Joseph Wang：纪要很鹰，普遍担心通胀，连油价走低或 AI 建设放慢能否起到足够作用都没把握。需要更多 hikes，可能比市场预期还多，「Don't fight the Fed!」",
+          "important": false
+        },
+        {
+          "actor": "Diane Swonk",
+          "actor_type": "KOL",
+          "text": "Swonk：风险是Fed一直踩刹车，AI退潮后政策突变紧",
+          "details": "Diane Swonk：风险不只是加过头，而是 Fed 一直踩刹车，最后发现最强的增长引擎已经熄火；纪要显示鹰派主导，企业学会了转嫁成本；Fed 上调中性利率部分因 AI 投资让经济更强；AI 估值可能远早于资本开支见顶，在建项目会撑住投资，2000 年科技泡沫破裂后衰退到 2001 年才来；若 AI 热潮退去，推高中性利率的力量会反转，政策会突然变得更紧；就业缓冲也比 2022 年熊市时薄；财政也能压通胀，但她不抱期望，赤字扩大得比一年前还快。",
+          "important": false
+        },
+        {
+          "actor": "Nick G.",
+          "actor_type": "KOL",
+          "text": "Nick G.：该像当年一个周末加200bp，别玩措辞游戏",
+          "details": "Nick G.：他们若真学到教训，该像当年那位主席一样一个周末加 200bp；只要加 50bp 然后闭嘴就行，现在却在玩措辞游戏。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "THE SHORT BEAR：Fed只担心通胀是本轮下跌主因",
+          "details": "THE SHORT BEAR：Fed 只担心通胀、不太在意放缓，是个错误，也是这轮下跌的主因；经济放缓而利率上升，会先恐慌、后进入快速的 cutting cycle；日线上收益率还没有突破，债市自己也不确定。",
+          "important": false
+        },
+        {
+          "actor": "Lance Roberts",
+          "actor_type": "KOL",
+          "text": "Roberts：需求破坏已现刷卡数据，2027 Capex放缓有收紧风险",
+          "details": "Lance Roberts：高油价、关税和更高的 Fed funds rates 造成的需求破坏已出现在刷卡数据里；2027 年 Capex 放缓时，Fed 有收得过紧、放缓超出意愿的风险。",
+          "important": false
+        },
+        {
+          "actor": "James E. Thorne",
+          "actor_type": "KOL",
+          "text": "Thorne：AI通胀是基数效应会自行消失，Fed错判",
+          "details": "James E. Thorne：AI 通胀的担忧放错了地方，是基数效应；存储价格较一年前 +86.2%、电脑设备 +29.4%，跳涨发生在 2026 年中；就算价格从现在起不动，到 2027年7月 存储通胀降到 4.0%、电脑设备降到 6.9%；Fed 正要为一场会自行消失的通胀惊吓 hike。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        1
+      ],
+      "importance": 3,
+      "sources": [],
+      "date": "2026-12-31",
+      "image_urls": [
+        "/uploads/2026-12-31/f15dee354441.png"
+      ]
+    },
+    {
+      "id": "ai-congress-testimony-dec31",
+      "topic": "AI行业",
+      "topic_tag": "ai",
+      "title": "五大科技CEO赴众院就AI作证，Anthropic监管争议发酵",
+      "summary": "五大科技公司负责人2月9日赴众院能源商务委员会就AI作证，名单含Amodei、Altman、Musk、Zuckerberg、Pichai。同时Anthropic被指训练数据争议、封号、推动监管垄断；Suleyman发表2027 AI超人类论；SpaceX被指用Claude训练Grok被切断访问、Musk否认。",
+      "bullets": [
+        {
+          "actor": "众院能源商务委员会",
+          "actor_type": "US-Congress",
+          "text": "五大科技CEO 2月9日赴众院就AI作证",
+          "details": "五大科技公司负责人 2月9日 赴众院能源商务委员会作证，议题是 AI；POLITICO：Anthropic 的 Amodei、OpenAI 的 Altman、SpaceX 的 Musk、Meta 的 Zuckerberg 和 Google 的 Pichai 都在名单上。",
+          "important": true
+        },
+        {
+          "actor": "SpaceX/Anthropic",
+          "actor_type": "Corporate",
+          "text": "NYT：SpaceX用Claude训练Grok被Anthropic切断，Musk否认",
+          "details": "NYT 称 SpaceX 用 Claude 训练 Grok、被 Anthropic 切断访问；Musk 否认，称是自己先停用。",
+          "important": false
+        },
+        {
+          "actor": "Anthropic",
+          "actor_type": "Corporate",
+          "text": "路透：Anthropic挫败类似Google的入侵，无数据失窃",
+          "details": "路透：Anthropic 挫败与 Google 类似的入侵，没有数据失窃迹象；Amodei 称新年首要任务是安全。",
+          "important": false
+        },
+        {
+          "actor": "Adam Thierer",
+          "actor_type": "KOL",
+          "text": "Thierer：Anthropic是35年来最积极推监管建垄断的公司",
+          "details": "Adam Thierer：Anthropic 是他做科技政策 35 years 来见过最积极推动监管的公司，花钱比谁都快，想借监管建立自己掌控的 AI 垄断，还雇人对付右翼批评者；另有帖子讽刺 Anthropic 偷数据、装间谍软件、无故封号、削弱模型、最后说声对不起（含 malware 和道歉视频转帖）。",
+          "important": false
+        },
+        {
+          "actor": "Mustafa Suleyman",
+          "actor_type": "KOL",
+          "text": "Suleyman：2027底AI或远超人类，列14点预测",
+          "details": "Mustafa Suleyman 论点：到 2027 年底 AI 可能远超任何人类，安全要放在商业利益之上。1.前沿实验室靠 100 倍算力优势甩开对手，前三大训练功率至少 3-4 吉瓦，年运行成本约 $30B-$40B；2.递归自我改进引发智能爆发；3.开源模型落后，头部实验室打击蒸馏；4.前沿 API 按风险做 KYC 管控；5.生物学持续突破，瓶颈转向实验验证；6.AI 诊断超过最好的医生；7.逾 100K 台人形机器人交付，多数中国制造；8.关键基础设施遭网络攻击；9.一场灾难后各国领导人同意暂停 AI；10.出现能自己赚钱付算力的自我维持型智能体；11.发生严重失控事件；12.AI 权利成为政治运动；13.中美首次启用 AI 热线；14.到 2027年8月 数字知识工作者大部分任务可自动化，岗位流失分五年以上发生；15.对 token 征税，劳动税率约 25%、软件约 5% 应倒过来。",
+          "important": false
+        },
+        {
+          "actor": "Richard Ho (OpenAI)",
+          "actor_type": "Corporate",
+          "text": "OpenAI硬件副总裁：不排除自建晶圆厂",
+          "details": "OpenAI 硬件副总裁 Richard Ho：不排除自建晶圆厂。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "META",
+        "GOOGL",
+        "TSLA"
+      ],
+      "image_indexes": [],
+      "importance": 3,
+      "sources": [
+        "POLITICO",
+        "NYT",
+        "路透"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "cybersecurity-theme-dec31",
+      "topic": "网络安全主题",
+      "topic_tag": "ai",
+      "title": "网安成顶级主题，实验室需求台阶与期权异动",
+      "summary": "网安板块涨势接近抛物线，成为实验室的下一级需求台阶，Q4末实验室网安ARR达mid-to-high single-digit billions。当日期权异动集中在网安长期calls，PANW单笔逾$24M。国内网安专家则对银企直联叙事和预算增量给出谨慎判断。",
+      "bullets": [
+        {
+          "actor": "期权Flow",
+          "actor_type": "新闻",
+          "text": "网安长期calls集中，PANW单笔逾$24M",
+          "details": "当日异常期权集中在网安长期 calls，PANW 单笔逾 $24M：PANW Jun '28 530C $24 MILLION+（为未平仓的 13x）；CRWD Jun '28 310C 共 $21.1M；AMZN Jun '28 340C $6.75M；AAPL Mar/Jan '27 calls $4.6M；META Jan '27 705C $1.9M；TSM April $370 calls $1.4M+；SPCX Dec '28 185P $2.9M。",
+          "important": true
+        },
+        {
+          "actor": "P Equity Research / SemiAnalysis",
+          "actor_type": "Analyst",
+          "text": "SemiAnalysis：网安是实验室下一级需求台阶",
+          "details": "SemiAnalysis 的 Joey Brookhart：网安是实验室的下一级需求台阶；Q4 末实验室网安 ARR 在 mid to high single-digit billions；单子从 9月初的 $20-50 million 做到 Q4 金融机构的 $100-200 million，比写代码更黏、要反复运行；客户怕漏常常两家都买；first half of '27 还在测试期，长期赢家和经常性支出没有定论。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "网安涨势接近抛物线，关注资金是否轮出至硬件",
+          "details": "THE SHORT BEAR：网安涨势接近抛物线；关键是资金从网安轮出后，会不会回到硬件等板块；多数板块在消化 NVDA 见底以来的反弹。",
+          "important": false
+        },
+        {
+          "actor": "2030FY 国内网安专家",
+          "actor_type": "Analyst",
+          "text": "国内网安专家：银企直联是软件漏洞，预算不会临时增加",
+          "details": "一位国内网安专家（2030FY 发布的访谈）：1.银企直联攻击更可能是软件漏洞被利用后横向渗透，不是银行缺产品，事件不会让预算临时增加；2.国内安全投入占 IT 约 3%-4%，靠政策驱动，2024 年后从合规转向效果；3.2027 年增量在安全运营服务和 AI 模块，涨价 5%-8%，作用主要是带动老设备更换；4.公司安全业务 2027 年增速约 12%，毛利率接近 80%，全面订阅化难，因为集成商和客户都不愿意。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "AMZN",
+        "AAPL",
+        "META",
+        "TSM"
+      ],
+      "image_indexes": [
+        2
+      ],
+      "importance": 2,
+      "sources": [
+        "Bloomberg"
+      ],
+      "date": "2026-12-31",
+      "image_urls": [
+        "/uploads/2026-12-31/8c16957d5b18.jpg"
+      ]
+    },
+    {
+      "id": "ai-chip-financing-dec31",
+      "topic": "AI芯片与存储",
+      "topic_tag": "ai",
+      "title": "Oracle借$16B买OpenAI芯片，三星SK缩减NAND扩产",
+      "summary": "Oracle向Broadcom借约$16B购买OpenAI的Jalapeño芯片，与Nvidia的融资谈判因结构问题卡住。三星、SK Hynix据报缩减2027年NAND扩产、转向制程升级。",
+      "bullets": [
+        {
+          "actor": "Oracle",
+          "actor_type": "Corporate",
+          "text": "Oracle向Broadcom借$16B买OpenAI Jalapeño芯片",
+          "details": "Oracle 向 Broadcom 借约 $16B 买 OpenAI 的 Jalapeño 芯片，利率 5.5%；The Information：Oracle 可能直接持有芯片再租给 OpenAI；Oracle 与 Nvidia 的融资谈判卡在结构上，Oracle 要供应商直接融资，Nvidia 要外部投资者出钱、自己做信用担保。",
+          "important": true
+        },
+        {
+          "actor": "三星/SK Hynix",
+          "actor_type": "Corporate",
+          "text": "三星SK据报缩减2027 NAND扩产，转向制程升级",
+          "details": "三星、SK Hynix 据报缩减 2027 年 NAND 扩产，转向制程升级；台湾经济日报。",
+          "important": false
+        }
+      ],
+      "tickers": [
+        "ORCL",
+        "AVGO",
+        "NVDA"
+      ],
+      "image_indexes": [],
+      "importance": 2,
+      "sources": [
+        "The Information",
+        "台湾经济日报"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "citi-spx-outlook-2027-dec31",
+      "topic": "卖方观点",
+      "topic_tag": "earnings",
+      "title": "Citi 2027展望：SPX基准8300，盈利增速低于一致预期",
+      "summary": "Citi 2027年底SPX目标基准8300/熊市6900/牛市8800，2027年盈利增速11.3%低于一致预期16.1%，差距主要来自半导体和能源下修。超配信息技术、通信服务等，低配工业材料能源金融。Levkovich指数0.51处亢奋区，历史此后1年SPX中位数回报-7.4%。",
+      "bullets": [
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：2027底SPX基准8300，盈利增速11.3%低于一致预期",
+          "details": "Citi US Equity Outlook 2027：2027年底 SPX 目标基准 8300、熊市 6900、牛市 8800，基准对应前瞻 P/E 约 18.4x。2027/2028年 EPS 预测 $415/$450，低于一致预期；2027年盈利增速 11.3%，一致预期 16.1%，差距主要来自半导体和能源可能下修。2026年盈利增长的三分之二来自半导体、能源和超大市值资产减记，2027年半导体单独贡献三分之二，路径更窄。",
+          "important": true
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：半导体权重从20%峰值回落，超配科技低配工业金融",
+          "details": "半导体权重从约 20% 的峰值回落，价格回撤接近 40%，但远期盈利预期没有大变化，跌的主要是估值；成长股估值已压到历史第 30 百分位，周期和防御相对自身历史偏贵。SPX 除金融外资本开支2027年预计 +28%、Mag 8 +47%，超大规模企业自由现金流转负、净利息由顺风转逆风，融资压力利好资产负债表强的公司。超配信息技术、通信服务、非必需消费、医疗保健，低配工业、材料、能源、金融、必需消费。",
+          "important": false
+        },
+        {
+          "actor": "Citi",
+          "actor_type": "Analyst",
+          "text": "Citi：Levkovich指数0.51处亢奋区，宏观假设1月加息后暂停",
+          "details": "仓位和资金：Levkovich 指数 0.51，处于亢奋区（≥0.38），历史上此后 1y SPX 回报中位数 -7.4%、上涨概率 40%；四季度回调期间美股基金仍有流入，SPX 滚动 12mo 回购约 $1.1T、yoy +7%，成长股和 Mag 8 回购停滞。宏观假设是 Fed 1月加息后暂停，6月、9月、12月各降 25bps，2027年 GDP 2.3%、核心 PCE 2.9%。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        3
+      ],
+      "importance": 2,
+      "sources": [
+        "Citi"
+      ],
+      "date": "2026-12-31",
+      "image_urls": [
+        "/uploads/2026-12-31/be9bfe509d6f.jpg"
+      ]
+    },
+    {
+      "id": "usd-fx-commodity-rebalance-dec31",
+      "topic": "美元与商品",
+      "topic_tag": "rates",
+      "title": "DXY触及107创新高，欧元全年跌近10%，GSCI再平衡临近",
+      "summary": "DXY触及107再创新高，欧元全年跌近10%为2015年以来对美元最差一年。BCOM和S&P GSCI年度再平衡在1月8-14日，Goldman估计原油被动卖盘-$6.5B、贵金属+$7B。商品市场极端交易日今年大增。",
+      "bullets": [
+        {
+          "actor": "外汇市场",
+          "actor_type": "新闻",
+          "text": "DXY触及107创新高，欧元全年跌近10%",
+          "details": "DXY 触及 107，再创新高；EURUSD 全年跌近 10%。El-Erian：yen 走强的同时 DXY 仍在 107；Shane Oliver 报 +0.2%。euro 从 2026 年初约 $1.17 跌到约 $1.06，是 2015 年以来对 dollar 最差的一年（Phoenix 帖）。",
+          "important": true
+        },
+        {
+          "actor": "Goldman",
+          "actor_type": "Analyst",
+          "text": "GSCI再平衡1月8-14日，原油被动卖盘-$6.5B",
+          "details": "BCOM 和 S&P GSCI 年度再平衡在 1月8–14日；Goldman 估计 crude 被动卖盘 $6.5B；Goldman 估计（JH 转）：crude -$6.5B（2026年为 +$4.7B），成品油 -$3.8B+，贵金属 +$7B（2026年为 -$10B+），CME 铜 +$1B，Henry Hub +$2B；目标权重增加的是 gold、copper、silver，减少的是农产品和 WTI。",
+          "important": false
+        },
+        {
+          "actor": "FT/LSEG",
+          "actor_type": "新闻",
+          "text": "商品极端交易日今年大增，白银达217天",
+          "details": "FT/LSEG 数据：金属极端交易日（盘中振幅超开盘价 3%）数量今年大增，白银 2026 年约 217 天（创新高，超过 2008 金融危机的 189），黄金约 68、铜约 32、铝约 36。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [
+        0
+      ],
+      "importance": 2,
+      "sources": [
+        "Goldman",
+        "FT",
+        "LSEG"
+      ],
+      "date": "2026-12-31",
+      "image_urls": [
+        "/uploads/2026-12-31/9866712bd48a.jpg"
+      ]
+    },
+    {
+      "id": "us-ai-global-financing-dec31",
+      "topic": "美国国际收支",
+      "topic_tag": "macro-other",
+      "title": "Setser：美国AI热潮和赤字仍靠全球融资",
+      "summary": "Brad Setser指出美国AI热潮和财政赤字都依赖全球融资，国际收支仍然重要，目前存在chip顺差和中国两个大顺差。Trade_the_Matrix预计2027年小盘股环境比2026年更差。",
+      "bullets": [
+        {
+          "actor": "Brad Setser",
+          "actor_type": "KOL",
+          "text": "Setser：AI热潮和赤字靠全球融资，国际收支仍重要",
+          "details": "Brad Setser：大家只谈 AI，但美国 AI 热潮和财政赤字都靠全球融资，国际收支仍然重要；现在有两个大顺差——chip 顺差和中国；剔除 gold 和 pharma，2025 年初的进口激增就消失；剔除 chips 和 computers，2026 年底的激增也大体消失。",
+          "important": true
+        },
+        {
+          "actor": "Trade_the_Matrix",
+          "actor_type": "KOL",
+          "text": "2027年小盘股环境比2026更差，预期要放低",
+          "details": "Trade_the_Matrix：2027 年小盘股的环境会比 2026 年更差，预期要放低。",
+          "important": false
+        },
+        {
+          "actor": "THE SHORT BEAR",
+          "actor_type": "KOL",
+          "text": "市场很弱、广度低，是缓慢有序卖出非V形底",
+          "details": "THE SHORT BEAR：市场很弱、广度低，是缓慢有序的卖出，不是多数人习惯的 V 形底。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "china-anti-espionage-dec31",
+      "topic": "中国反间谍法",
+      "topic_tag": "policy",
+      "title": "《反间谍法实施条例》公布，2027年2月1日起施行",
+      "summary": "中国《反间谍法实施条例》公布，2027年2月1日起施行，李强签署国务院第855号令。第五条界定间谍组织代理人，国安部可单独或联合其他部门采取反制和限制措施。",
+      "bullets": [
+        {
+          "actor": "李强/国务院",
+          "actor_type": "Foreign-Gov",
+          "text": "反间谍法实施条例公布，2027年2月1日起施行",
+          "details": "《反间谍法实施条例》公布，2027年2月1日 起施行；李强签署国务院第 855 号令；第五条把间谍组织代理人界定为受间谍组织或其成员指使、委托、资助从事危害国安活动的人；国安部可单独或联合其他部门采取反制和限制措施。",
+          "important": true
+        },
+        {
+          "actor": "腾讯",
+          "actor_type": "Corporate",
+          "text": "腾讯年终信要求管理层先改、砍掉不必要层级",
+          "details": "腾讯年终信要求管理层先改、砍掉不必要的层级；微信内测聊天记录云备份；马化腾、刘炽平署名，称过去的成功经验有时会限制对新事物的想象力。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "quantum-crypto-security-dec31",
+      "topic": "抗量子加密与网攻",
+      "topic_tag": "macro-other",
+      "title": "NSA促转抗量子加密，比特币secp256k1列需升级类别",
+      "summary": "NSA等五机构促企业加快转向抗量子加密，比特币所用secp256k1被列在需升级类别。比特币开发者就抗量子升级达成自愿选用共识。本月21国至少71家银行因网攻担忧关闭或限制网银，韩国出入境网站遭攻击约39.8万条信息泄露。",
+      "bullets": [
+        {
+          "actor": "NSA等五机构",
+          "actor_type": "US-Executive",
+          "text": "NSA促转抗量子加密，比特币secp256k1列需升级",
+          "details": "NSA 等五机构促企业加快转向抗量子加密，比特币所用 secp256k1 列在需升级的类别；最急的三类是 DSA、旧 Diffie-Hellman 和基于配对的曲线；素数域椭圆曲线（P-384、P-521 除外）也需更换。",
+          "important": true
+        },
+        {
+          "actor": "比特币开发者",
+          "actor_type": "新闻",
+          "text": "比特币开发者就抗量子升级达成自愿选用共识",
+          "details": "比特币开发者就抗量子升级达成一致：用户可自愿选用，不强制迁移；方案含可选的 P2MR 地址、P-521 曲线和基于哈希的 SHRINCS 签名；现有 secp256k1 签名由用户自己选择是否保留。",
+          "important": false
+        },
+        {
+          "actor": "Wall St Engine",
+          "actor_type": "新闻",
+          "text": "本月21国至少71家银行因网攻担忧关闭或限制网银",
+          "details": "本月 21 国至少 71 家银行和信用社因网攻担忧关闭或限制网银；Wall St Engine 的统计。",
+          "important": false
+        },
+        {
+          "actor": "韩联社",
+          "actor_type": "新闻",
+          "text": "韩国出入境网站遭攻击，约39.8万条信息泄露",
+          "details": "韩国出入境网站本月遭攻击，约 398K 条信息泄露，其中 352K 条是赴韩签证申请；韩联社确认；含姓名、护照号、护照资料页和住址。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "Wall St Engine",
+        "韩联社"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    },
+    {
+      "id": "other-misc-dec31",
+      "topic": "其他",
+      "topic_tag": "macro-other",
+      "title": "古巴无人机评估、Bittensor黑客、星链点评",
+      "summary": "CIA评估古巴自制无人机够不到美国本土。Bittensor黑客疑似另用钱包抄底获利约$787K。兔主席点评星链及Musk的困境。",
+      "bullets": [
+        {
+          "actor": "CIA",
+          "actor_type": "US-Executive",
+          "text": "CIA评估：古巴自制无人机够不到美国本土",
+          "details": "CIA 近期评估：古巴自制无人机够不到美国本土，部分古巴官员对研发远程能力有顾虑。",
+          "important": true
+        },
+        {
+          "actor": "Lookonchain",
+          "actor_type": "新闻",
+          "text": "Bittensor黑客疑似另用钱包抄底获利约$787K",
+          "details": "Bittensor 黑客疑似另用钱包抄底，获利约 $787K；Lookonchain：钱包 0x6A06 比黑客钱包早 2 分钟创建，资金来自 TornadoCash。",
+          "important": false
+        },
+        {
+          "actor": "兔主席",
+          "actor_type": "KOL",
+          "text": "兔主席：星链使Musk里外不是人，因产品是关键基建",
+          "details": "兔主席·星链：评星链，Musk 里外不是人，因为美国总统和国会在俄乌问题上意见也不同；别的承包商没有这种困境，一是产品不是各国依赖的关键基础设施，二是经理人低调、不谈政治。",
+          "important": false
+        }
+      ],
+      "tickers": [],
+      "image_indexes": [],
+      "importance": 1,
+      "sources": [
+        "CIA",
+        "Lookonchain"
+      ],
+      "date": "2026-12-31",
+      "image_urls": []
+    }
+  ]
+}
